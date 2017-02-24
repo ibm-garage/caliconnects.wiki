@@ -1,5 +1,5 @@
 # Play 1: Understand What People Need
-| CHECKLIST  | KEY QUESTION | HOW IBM UTILIZED USDS PLAYBOOK |
+| CHECKLIST  | KEY QUESTION | Answer/Notes |
 | ---------- | ------------ | ------------------------------ |
 | Early in the project, spend time with current and prospective users of the service  | Who are your primary users? | How  |
 | Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent | What user needs will this service address? | How |
