@@ -1,1 +1,7 @@
-Welcome to the shiny-fawn wiki!
+![cover](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/general-images/Cover1.png)
+![Introduction](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/general-images/Journey-Introduction.png)
+![Garage Method Graphic](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/Playbook-images/Garage-Method.png)
+![IBM ADPQ Team](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/Playbook-images/IBM-ADPQ-Team.png)
+
+___<p align="center">[Click here for more information on the IBM BlueMix Garage Method](https://www.ibm.com/devops/method)___
+
