@@ -1,1 +1,1 @@
-![Week 2 Tab](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/Journey-Week2.png)
+![Intro Week2](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/Journey-Week2.png)
