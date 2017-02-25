@@ -35,7 +35,7 @@
 | Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed | How long did it take to ship the MVP? If it hasn't shipped yet, when will it? | ???  |
 | Run usability tests frequently to see how well the service works and identify improvements that should be made | How long does it take for a production deployment? | ???  |
 | Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools | How many days or weeks are in each iteration/sprint? | ???  |
-| Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Which version control system is being used? | [Delivery Team](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/playbook-images/IBM-ADPQ-Team.png) ???  |
+| Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Which version control system is being used? | [Delivery Team](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/IBM-ADPQ-Team.png) ???  |
 | Release features and improvements multiple times each month | How are bugs tracked and tickets issued? What tool is used? | ???  |
 | Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog” | How is the feature backlog managed? What tool is used? | ???  |
 | Use a source code version control system | How often do you review and reprioritize the feature and bug backlog? | ??? |
