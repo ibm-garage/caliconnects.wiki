@@ -1,5 +1,5 @@
 ![cover](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/general-images/Cover1.png)
-![Introduction](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/general-images/Journey-Introduction.png)
+![Introduction](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/general-images/Journey-Introduction.png)
 ![Garage Method Graphic](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/Playbook-images/Garage-Method.png)
 ![IBM ADPQ Team](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/Playbook-images/IBM-ADPQ-Team.png)
 
