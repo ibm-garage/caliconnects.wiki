@@ -1,1 +1,1 @@
-placeholder
+![Week 2 Tab](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/Journey-Week2.png)
