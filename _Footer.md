@@ -1,0 +1,1 @@
+![2017 Copyright IBM Corporation](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/general-images/copyright.png)
