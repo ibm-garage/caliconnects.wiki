@@ -16,7 +16,7 @@
 |  **CL.**  Understand the different points at which people will interact with the service – both online and in person <br> KQ. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with? | How  |
 |  **CL.**  Identify pain points in the current way users interact with the service, and prioritize these according to user needs <br> KQ. Where are user pain points in the current way people accomplish the task? | How  |
 |  **CL.**  Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service <br> KQ. Where does this specific project fit into the larger way people currently obtain the service being offered? | How  |
-|  **CL.**  Develop metrics that will measure how well the service is meeting user needs at each step of the service <br> KQ. What metrics will best indicate how well the service is working for its users? | How  |
+|  **CL.**  Develop metrics that will measure how well the service is meeting user needs at each step of the service <br>   **KQ.**   What metrics will best indicate how well the service is working for its users? | How  |
 
 ## Play 3: Make it simple and intuitive
 | CHECKLIST AND/OR KEY QUESTION | ANSWERS/NOTES |
