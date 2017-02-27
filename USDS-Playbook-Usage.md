@@ -1,9 +1,9 @@
 ## Play 1: Understand What People Need
 | CHECKLIST AND/OR KEY QUESTION | ANSWERS/NOTES |
 | ----------------------------- | ------------- | 
-| **CL.**  Early in the project, spend time with current and prospective users of the service <br> KQ. Who are your primary users? | How |
+| **CL.**  Early in the project, spend time with current and prospective users of the service <br>   **KQ.**   Who are your primary users? | How |
 | **CL.**  Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent <br> KQ. What user needs will this service address? | How |
-| **CL.**  Test prototypes of solutions with real people, in the field if possible <br> KQ. Why does the user want or need this service? | How |
+| **CL.**  Test prototypes of solutions with real people, in the field if possible <br>   **KQ.**  Why does the user want or need this service? | How |
 | **CL.**  Document the findings about user goals, needs, behaviors, and preferences <br>  **KQ.**  Which people will have the most difficulty with the service? | How |
 | **CL.**  Share findings with the team and agency leadership <br>  **KQ.**  Which research methods were used? | How |
 | **CL.**  Create a prioritized list of tasks the user is trying to accomplish, also known as “user stories” <br>  **KQ.**  What were the key findings? | How |
@@ -13,19 +13,19 @@
 ## Play 2: Address the whole experience, from start to finish
 | CHECKLIST AND/OR KEY QUESTION | ANSWERS/NOTES |
 | ----------------------------- | ------------- | 
-|  **CL.**  Understand the different points at which people will interact with the service – both online and in person <br> KQ. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with? | How  |
-|  **CL.**  Identify pain points in the current way users interact with the service, and prioritize these according to user needs <br> KQ. Where are user pain points in the current way people accomplish the task? | How  |
-|  **CL.**  Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service <br> KQ. Where does this specific project fit into the larger way people currently obtain the service being offered? | How  |
+|  **CL.**  Understand the different points at which people will interact with the service – both online and in person <br>   **KQ.**   What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with? | How  |
+|  **CL.**  Identify pain points in the current way users interact with the service, and prioritize these according to user needs <br>   **KQ.**   Where are user pain points in the current way people accomplish the task? | How  |
+|  **CL.**  Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service <br>   **KQ.**   Where does this specific project fit into the larger way people currently obtain the service being offered? | How  |
 |  **CL.**  Develop metrics that will measure how well the service is meeting user needs at each step of the service <br>   **KQ.**   What metrics will best indicate how well the service is working for its users? | How  |
 
 ## Play 3: Make it simple and intuitive
 | CHECKLIST AND/OR KEY QUESTION | ANSWERS/NOTES |
 | ----------------------------- | ------------- | 
-|  **CL.**  Create or use an existing, simple, and flexible design style guide for the service <br> KQ. What primary tasks are the user trying to accomplish? | How  |
-|  **CL.**  Use the design style guide consistently for related digital services <br> KQ. Is the language as plain and universal as possible? | How  |
-|  **CL.**  Give users clear information about where they are in each step of the process <br> KQ. What languages is your service offered in? | How  |
-|  **CL.**  Follow accessibility best practices to ensure all people can use the service <br> KQ. If a user needs help while using the service, how do they go about getting it? | How  |
-|  **CL.**  Provide users with a way to exit and return later to complete the process <br> KQ. How does the service’s design visually relate to other government services? | How  |
+|  **CL.**  Create or use an existing, simple, and flexible design style guide for the service <br>   **KQ.**   What primary tasks are the user trying to accomplish? | How  |
+|  **CL.**  Use the design style guide consistently for related digital services <br>   **KQ.**   Is the language as plain and universal as possible? | How  |
+|  **CL.**  Give users clear information about where they are in each step of the process <br>   **KQ.**   What languages is your service offered in? | How  |
+|  **CL.**  Follow accessibility best practices to ensure all people can use the service <br>   **KQ.**   If a user needs help while using the service, how do they go about getting it? | How  |
+|  **CL.**  Provide users with a way to exit and return later to complete the process <br>   **KQ.**   How does the service’s design visually relate to other government services? | How  |
 |  **CL.**  Use language that is familiar to the user and easy to understand | How  |
 |  **CL.**  Use language and design consistently throughout the service, including online and offline touch points | How  |
 
