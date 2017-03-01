@@ -9,23 +9,15 @@
 | CHECKLIST (CL) and/or KEY QUESTION (KQ) |
 | ----------------------------- |
 |  **CL01.**  Understand the different points at which people will interact with the service – both online and in person <br>   **KQ01.**   What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with? |
-|**ANSWER - CL.**  |  
+|**ANSWER - CL01.**  <br>  **ANSWER - KQ01.**  |  
 |  **CL02.**  Identify pain points in the current way users interact with the service, and prioritize these according to user needs <br>   **KQ02.**   Where are user pain points in the current way people accomplish the task? | How  |
-We captured the users pain points and needs/opportunities using the Empathy Maps and Vision Statements based on  the resident (through our personna for Brenda) and the administrator (through our personna for Alan).   The Vision Statements depict their high priority/critical needs.
+|**ANSWER - CL02.**  We captured the users pain points and needs/opportunities using the Empathy Maps and Vision Statements based on  the resident (through our personna for Brenda) and the administrator (through our personna for Alan).   The Vision Statements depict their high priority/critical needs.  <br>  [Brenda's Personna](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/BrendaEmpathyPersonna.png)  <br>  [Alan's Personna](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/AlanEmpathyPersonna.png)  <br>  KQ02.  ??? |  
+|  **CL03.**  Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service <br>   **KQ03.**   Where does this specific project fit into the larger way people currently obtain the service being offered? |
+|**ANSWER - CL03.**  <br>  **ANSWER - KQ03.**  |  
+|  **CL04.**  Develop metrics that will measure how well the service is meeting user needs at each step of the service <br>   **KQ04.**   What metrics will best indicate how well the service is working for its users? |
+|**ANSWER - CL04.**  <br>  **ANSWER - KQ04.**  |  
 
-Brenda's Empathy Map:
-https://ibm.box.com/s/bpdx7p6gi7f9p80ipwxven3bfj3n5wzi
-
-Brenda's vision statement:
-https://ibm.box.com/s/avhzb9yf3d92y3j3ek8osx1v8dbg2xt7
-
-Alan's vision statement:
-https://ibm.box.com/s/e9neca7dzy1j9p1a7cwhjoximqnngzu0
-
-(Refer to assets/photos in Box from Adam)
-|  **CL03.**  Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service <br>   **KQ03.**   Where does this specific project fit into the larger way people currently obtain the service being offered? | How  |
-|  **CL04.**  Develop metrics that will measure how well the service is meeting user needs at each step of the service <br>   **KQ04.**   What metrics will best indicate how well the service is working for its users? | How  |
-
+### Needs formatting to new layout
 ## Play 3: Make it simple and intuitive
 | CHECKLIST AND/OR KEY QUESTION | ANSWERS/NOTES |
 | ----------------------------- | ------------- | 
