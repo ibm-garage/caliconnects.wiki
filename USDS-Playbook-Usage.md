@@ -2,34 +2,29 @@
 
 | CHECKLIST (CL) and/or KEY QUESTION (KQ) |
 | ----------------------------- |
-|  **CL.**  Early in the project, spend time with current and prospective users of the service <br>   **KQ.**  Who are your primary users? |
-|**ANSWER - CL.**    <br> We started interviewing with prospective early in the project by conducting interviews with various users in California.  <br> Group 1  - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contact other users as follows:  <br> Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  Podge works in a completely different group , or business unit in IBM, so he does not have an association with the team developing the prototype <br> Group 3 - We interviewed people on the street in downtown Sacramento. <br> Group 4 - We used Survey Monkey to conduct a survey of potential users in California. <br> Group 5 - We interviewed a manager of an emergency management center in a southern California County.  <br>    **ANSWER - KQ.**  <br>  Our primary users are:  Residents  and State Officials (Administrators).   <br>    We created these two personas as the composites of what we learned based on interviews with users who are California residents, including a California County employee in a role similar to the Admin in Prototype B (Ventura County Admin). |
-
-## # Play 1: Understand What People Need
-
-| CHECKLIST |  KEY QUESTION  |
-| --------- | -------------- |
-| Early in the project, spend time with current and prospective users of the service | Who are your primary users? |
-|**ANSWER**    <br> We started interviewing with prospective early in the project by conducting interviews with various users in California.  <br> Group 1  - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contact other users as follows:  <br> Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  Podge works in a completely different group , or business unit in IBM, so he does not have an association with the team developing the prototype <br> Group 3 - We interviewed people on the street in downtown Sacramento. <br> Group 4 - We used Survey Monkey to conduct a survey of potential users in California. <br> Group 5 - We interviewed a manager of an emergency management center in a southern California County. |**ANSWER**  <br>  Our primary users are:  Residents  and State Officials (Administrators).   <br>    We created these two personas as the composites of what we learned based on interviews with users who are California residents, including a California County employee in a role similar to the Admin in Prototype B (Ventura County Admin). |
-
-
-
-
-|  **CL.**  Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent <br>   |
-|  **CL.**  Test prototypes of solutions with real people, in the field if possible <br>   |
-|  **CL.**  Document the findings about user goals, needs, behaviors, and preferences <br>   |
-|  **CL.**  Share findings with the team and agency leadership <br>   |
-|  **CL.**  Create a prioritized list of tasks the user is trying to accomplish, also known as "user stories" <br>   |
-|  **CL.**  As the digital service is being built, regularly test it with potential users to ensure it meets people’s  needs  <br>  |
-
+|  **CL01.**  Early in the project, spend time with current and prospective users of the service <br>   **KQ01.**  Who are your primary users? |
+|**ANSWER - CL01.**    <br> We started interviewing with prospective early in the project by conducting interviews with various users in California.  <br> Group 1  - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contact other users as follows:  <br> Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  Podge works in a completely different group , or business unit in IBM, so he does not have an association with the team developing the prototype <br> Group 3 - We interviewed people on the street in downtown Sacramento. <br> Group 4 - We used Survey Monkey to conduct a survey of potential users in California. <br> Group 5 - We interviewed a manager of an emergency management center in a southern California County.  <br>    **ANSWER - KQ01.**  <br>  Our primary users are:  Residents  and State Officials (Administrators).   <br>    We created these two personas as the composites of what we learned based on interviews with users who are California residents, including a California County employee in a role similar to the Admin in Prototype B (Ventura County Admin). |
 
 ## Play 2: Address the whole experience, from start to finish
-| :--- CHECKLIST AND/OR KEY QUESTION |
+| CHECKLIST (CL) and/or KEY QUESTION (KQ) |
 | ----------------------------- |
-|  **CL.**  Understand the different points at which people will interact with the service – both online and in person <br>   **KQ.**   What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with? | How  |
-|  **CL.**  Identify pain points in the current way users interact with the service, and prioritize these according to user needs <br>   **KQ.**   Where are user pain points in the current way people accomplish the task? | How  |
-|  **CL.**  Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service <br>   **KQ.**   Where does this specific project fit into the larger way people currently obtain the service being offered? | How  |
-|  **CL.**  Develop metrics that will measure how well the service is meeting user needs at each step of the service <br>   **KQ.**   What metrics will best indicate how well the service is working for its users? | How  |
+|  **CL01.**  Understand the different points at which people will interact with the service – both online and in person <br>   **KQ01.**   What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with? |
+|**ANSWER - CL.**  |  
+|  **CL02.**  Identify pain points in the current way users interact with the service, and prioritize these according to user needs <br>   **KQ02.**   Where are user pain points in the current way people accomplish the task? | How  |
+We captured the users pain points and needs/opportunities using the Empathy Maps and Vision Statements based on  the resident (through our personna for Brenda) and the administrator (through our personna for Alan).   The Vision Statements depict their high priority/critical needs.
+
+Brenda's Empathy Map:
+https://ibm.box.com/s/bpdx7p6gi7f9p80ipwxven3bfj3n5wzi
+
+Brenda's vision statement:
+https://ibm.box.com/s/avhzb9yf3d92y3j3ek8osx1v8dbg2xt7
+
+Alan's vision statement:
+https://ibm.box.com/s/e9neca7dzy1j9p1a7cwhjoximqnngzu0
+
+(Refer to assets/photos in Box from Adam)
+|  **CL03.**  Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service <br>   **KQ03.**   Where does this specific project fit into the larger way people currently obtain the service being offered? | How  |
+|  **CL04.**  Develop metrics that will measure how well the service is meeting user needs at each step of the service <br>   **KQ04.**   What metrics will best indicate how well the service is working for its users? | How  |
 
 ## Play 3: Make it simple and intuitive
 | CHECKLIST AND/OR KEY QUESTION | ANSWERS/NOTES |
