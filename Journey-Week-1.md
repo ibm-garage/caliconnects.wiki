@@ -1,1 +1,6 @@
-placeholder
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/Journey-WK1-Intro.png)
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/Journey-WK1-Team.png)
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1b-Slack.png)
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1b-Slack2.png)
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1d-RFI-release.png)
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1e-meeting1.png)
