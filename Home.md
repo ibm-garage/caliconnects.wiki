@@ -5,7 +5,7 @@ ___<p align="center">![](https://github.com/lisanibm/Test_ADPQ/blob/master/evide
 ![cover](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/general-images/Cover1.png)
 ![Introduction](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/general-images/Journey-Introduction.png)
 ![Garage Method Graphic](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/Garage-Method.png)
-![IBM ADPQ Team](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/IBM-ADPQ-Team.png)
+![IBM ADPQ Team](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/ADPQ-IBM-Team.png)
 
 ___<p align="center">[Click here for more information on the IBM BlueMix Garage Method](https://www.ibm.com/devops/method)___
 
