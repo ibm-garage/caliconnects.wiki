@@ -214,7 +214,71 @@ _We performed the testing with real people during three weeks, once or twice a w
 ***
 
 
-## Play #: ABC
+## Play 2: Address the Whole Experience, from Start to Finish
+
+### CHECKLIST
+
+***
+
+**1. Understand the different points at which people will interact with the service – both online and in person**
+
+There are various touchpoints in the process for the two types of users; resident, and public officials (administrators).  
+
+The resident interacts in the following ways: signing-up (after receiving notice of the application via public education or word of mouth or advertising), managing profile(s), testing SMS alerts, and, ultimately, receiving SMS alerts when the administrator user pushes a notification using our system.  
+
+The administrative interaction with the system is through the log-in to the system when actions may be created:  create alert, view active campaigns, end a campaign, etc.
+
+***
+
+**2. Identify pain points in the current way users interact with the service, and prioritize these according to user needs**
+
+yyy
+
+***
+
+**3. Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service**
+
+yyy
+
+***
+
+**4. Develop metrics that will measure how well the service is meeting user needs at each step of the service**
+
+yyy
+
+***
+
+### KEY QUESTION
+
+***
+
+**1. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?**
+
+yyy
+
+***
+
+**2. Where are user pain points in the current way people accomplish the task?**
+
+yyy
+
+***
+
+**3. Where does this specific project fit into the larger way people currently obtain the service being offered?**
+
+yyy
+
+***
+
+**4. What metrics will best indicate how well the service is working for its users?**
+
+yyy
+
+***
+
+
+
+## Play #: Abc
 
 ### CHECKLIST
 
