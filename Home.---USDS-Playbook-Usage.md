@@ -37,4 +37,44 @@ Understand (1-3), Explore (4), and Define (5-8).
 
 ***
 
+**3. Test prototypes of solutions with real people, in the field if possible**
+
+We used clickable prototypes to further test and validate design direction with the admin and resident users. This was done through task analysis with 3 users for the Brenda sign-up flow, and we validated usefulness with an industry expert and a State Official Administrator for the Alan side of the application.
+
+***
+
+**4. xxx**
+
+yyy
+
+***
+
+**5. xxx**
+
+yyy
+
+***
+
+**6. xxx**
+
+yyy
+
+***
+
+**7. xxx**
+
+yyy
+
+***
+
+
+
+
+**#. xxx**
+
+yyy
+
+***
+
+
 
