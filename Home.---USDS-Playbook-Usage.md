@@ -25,12 +25,20 @@ _Group 5 - We interviewed a manager of an emergency management center in a south
 _We applied design thinking methodology to understand the users’ needs/goals, behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops using the following research methods:_
 
 _1. Ideation of Alert types_
+
+
 _2. Personas + Empathy Maps_
+
 _3. Pain Point Identification_
+
 _4. To-Be Storyboards_
+
 _5. Vision Statements_
+
 _6. Assumptions + Risks_
+
 _7. Hypothesis_
+
 _8. MVP (Minimum viable product) Definition_
 
 _Understand (1-3), Explore (4), and Define (5-8)._
@@ -139,12 +147,19 @@ _A variety of research methods were used including  1) In person interviews 2) S
 _We applied design thinking methodology and conducted workshops using the following research methods:_
 
 _1. Ideation of Alert types (Emergency and Non-Emergency)_
+
 _2. Personas + Empathy Maps_
+
 _3. Pain Point Identification_
+
 _4. To-Be Storyboards_
+
 _5. Vision Statements_
+
 _6. Assumptions + Risks_
+
 _7. Hypothesis_
+
 _8. MVP (Minimum viable product) Definition_
 
 _Understand (1-3), Explore (4), and Define (5-8)._
