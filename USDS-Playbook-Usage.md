@@ -364,7 +364,7 @@ _Users are able to complete process (sign up) at a later time._
 
 _We used conversational UI, that is easy to understand, to guide the users through the process (sign up)._
 
-_The first release will be in English only, and future release could be included in other languages prioritized by the demographics associated with the California population. _ 
+_The first release will be in English only, and future release could be included in other languages prioritized by the demographics associated with the California population._ 
 
 ***
 
@@ -416,6 +416,143 @@ _We are using the federal style guide applied to the State of CA brand guideline
 ***
 
 
+## Play #: Abc
+
+### CHECKLIST
+
+***
+
+**1. Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed**
+
+The initial prototype went live on week 2, with limited features for Alan, the administrator.  We completed the MVP of the prototype in three weeks.
+
+
+***
+
+**2. Run usability tests frequently to see how well the service works and identify improvements that should be made**
+
+We performed build and deploy daily, and did the usability testing (within the team and/or with the external users) more than once a week.
+
+
+***
+
+**3. Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
+
+The team ran daily standups, and used collaboration tools, such as Slack, Box, and Sametime.
+
+***
+
+**4. Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners**
+
+The Product Owner (PO) worked closely with 3 developers and 2 designers on a daily basis.  The PO talked with  them and other team members  on a daily basis.  
+
+
+***
+
+**5. Release features and improvements multiple times each month**
+
+We performed build and deploy daily.
+
+
+***
+
+**6. Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”**
+
+We have feature backlog and listed the priority for each of the features.  We implemented the XP Agile methodology, which presumes bugs to be fixed immediately after testing.  Therefore, we only track features in Trello, which is our Agile tool to manage the product/features backlog.
+
+
+***
+
+**7. Use a source code version control system**
+
+We utilized GitHub to control source code versioning.
+
+
+***
+
+**8. Give the entire project team access to the issue tracker and version control system**
+
+We granted the team access to Git (for version control system) and Trello (for issue tracker).
+
+***
+
+**9. Use code reviews to ensure quality**
+
+Developers performed code reviews during the paired programming session.
+
+***
+
+### KEY QUESTION
+
+***
+
+**1. How long did it take to ship the MVP? If it hasn't shipped yet, when will it?**
+
+The prototype was ready in 3 weeks.
+
+***
+
+**2. How long does it take for a production deployment?**
+
+Running test and deploying to Production using Cloud Foundry takes a few minutes.
+
+***
+
+**3. How many days or weeks are in each iteration/sprint?**
+
+We use XP (extreme programming), which is an Agile methodology.  We have daily deployments and IPMs (Iteration Planning Meetings) two times a week.  Therefore, we have new code reveals on a daily basis.
+
+***
+
+**4. Which version control system is being used?**
+
+We are using Git, as the version control system.
+
+***
+
+**5. How are bugs tracked and tickets issued? What tool is used?**
+
+The XP Agile methodology presumes bugs to be fixed immediately when tested, therefore we only track features in Trello, which is the tool for the product backlog.
+
+***
+
+**6. How is the feature backlog managed? What tool is used?**
+
+We are using Trello tool, to manage the feature backlog, which are prioritized and groomed by Product Owner frequently.  The team provide status of each of the work item on the backlog accordingly.
+
+
+***
+
+**7. How often do you review and reprioritize the feature and bug backlog?**
+
+Daily.  Product Owner will add to the backlog on a daily basis; either via accepting stories and/ or creating new stories.  In addition, the product owner is responsible for updating the backlog, and works with the lead developer to ensure prioritization is taking place on a daily basis, not just in the IPMs.  As a result, we don't have a bug backlog because the bugs have to be addressed immediately (product owner will decline stories in real-time, which the development team will fix asap).
+
+
+***
+
+**8. How do you collect user feedback during development? How is that feedback used to improve the service?**
+
+We conduct usability tests on new wireframes and walk users through the prototype during our playbacks to get feedback from larger team and user testers who are California residents.  One of the testers is from within the company at IBM but work for different business unit (i.e., Podge lives in California and works for Watson Health, which is not our business unit, and he provides weekly feedback on the prototype).
+
+
+***
+
+**9. At each stage of usability testing, which gaps were identified in addressing user needs?**
+
+We conducted a number of usability testing, with the following results:
+
+User Test 1 (Podge)
+- Change language for Brenda account, build in help desk, allow for account creation. 
+
+User Test 2 (Street users from Galvanize office, we tested three users and each provided new insights): 
+- Person 1 - Commented on the need for one screen, even though she enjoyed the conversational UI and thought it was pretty standard.  She also said she didn't like long amounts of text and didn't understand how many steps she would have to go through. 
+- Person 2 - Made comments about social media integration.  Said she would sign-up family members and other loved ones. 
+- Person 3 - Text boxes.  Didn't understand what types of notifications she would receive and the frequency of those notifications. 
+
+User Test 3 (Ventura County Admin)
+- Person 1 - change language for alert types, no need to include event types, simplify the UI, ensure there are some visualizations.
+
+***
 
 
 ## Play #: Abc
