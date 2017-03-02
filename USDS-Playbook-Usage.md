@@ -96,11 +96,11 @@ _We created these two personas as the composites of what we learned based on int
 
 _The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:_
 
-_Persona 1 is "Alan" the System Administrator:_
-_This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.)._
+_Persona 1 is "Alan", the System Administrator:_
+_This user's needs include the ability to refine the alert process, create and publish alerts, manage different types or categories of alerts, set automatic alerts, and measure notifications (penetration or awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.)._
 
 _Persona 2  is "Brenda", a California resident:_
-_This user needs include to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts._
+_This user's needs include the ability to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts._
 
 
 
