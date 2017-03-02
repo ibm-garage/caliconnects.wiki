@@ -14,7 +14,7 @@ _Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San 
 
 _Group 3 - We interviewed people on the street in downtown Sacramento._
 
-_Group 4 - We used Survey Monkey to conduct a survey of potential users in California.  _
+_Group 4 - We used Survey Monkey to conduct a survey of potential users in California._
 
 _Group 5 - We interviewed a manager of an emergency management center in a southern California County._
 
