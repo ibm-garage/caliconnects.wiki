@@ -50,7 +50,7 @@ _We used clickable prototypes to further test and validate design direction with
 
 ***
 
-**4. Document the findings about user goals, needs, behaviors, and preferencesxxx**
+**4. Document the findings about user goals, needs, behaviors, and preferences**
 
 _We posted our findings about user goals, needs, behaviors and preferences on the Github project repository._
 
