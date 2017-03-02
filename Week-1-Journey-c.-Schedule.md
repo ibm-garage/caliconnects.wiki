@@ -1,1 +1,2 @@
-placeholder
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1Sb-garage1.jpg)
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1Sb-garage1.jpg)
