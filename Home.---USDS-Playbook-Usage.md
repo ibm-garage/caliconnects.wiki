@@ -43,15 +43,19 @@ We used clickable prototypes to further test and validate design direction with 
 
 ***
 
-**4. xxx**
+**4. Document the findings about user goals, needs, behaviors, and preferencesxxx**
 
-yyy
+We posted our findings about user goals, needs, behaviors and preferences on the Github project repository.
 
 ***
 
-**5. xxx**
+**5. Share findings with the team and agency leadership**
 
-yyy
+Retrospectives were conducted periodically throughout the prototype.  We learned what worked and what can be improved.
+
+We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used Slack and SameTime (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   We shared our notes with the Ventura County program manager who was a user, as well. 
+
+Also, the team was very direct with each other if something needed to be addressed immediately. 
 
 ***
 
