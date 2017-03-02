@@ -326,45 +326,51 @@ _- The degree to which notifications were received which enabled the resident to
 
 ***
 
-**1. xxxx**
+**1. Create or use an existing, simple, and flexible design style guide for the service**
 
-yyy
+We used a design style guide in addition to the US Web Design Standards.
+We used a design style guide that we created, in addition to the US Web Design Standards.
 
-***
-
-**2. xxxx**
-
-yyy
 
 ***
 
-**3. xxxx**
+**2. Use the design style guide consistently for related digital services**
 
-yyy
-
-***
-
-**4. xxxx**
-
-yyy
+We use the same style guide for both the resident user and the administrator (these were identified by the persona "Brenda" and "Allan").
 
 ***
 
-**5. xxxx**
+**3. Give users clear information about where they are in each step of the process**
 
-yyy
-
-***
-
-**6. xxxx**
-
-yyy
+Our prototypes for User 1 (Brenda) uses breadcrumbs to know where they are on the sign up process.
+For User 2 (Alan), we use sidebar navigation to help them understand where they are in the system.
 
 ***
 
-**7. xxxx**
+**4. Follow accessibility best practices to ensure all people can use the service**
 
-yyy
+We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository
+
+
+***
+
+**5. Provide users with a way to exit and return later to complete the process**
+
+Users are able to complete process (sign up) at a later time.
+
+***
+
+**6. Use language that is familiar to the user and easy to understand**
+
+We used conversational UI, that is easy to understand, to guide the users through the process (sign up).
+
+The first release will be in English only, and future release could be included in other languages prioritized by the demographics associated with the California population.  
+
+***
+
+**7. Use language and design consistently throughout the service, including online and offline touch points**
+
+We are using a Style Guide to keep a consistent language and design throughout the system.
 
 ***
 
@@ -372,33 +378,40 @@ yyy
 
 ***
 
-**1. xxxx**
+**1. What primary tasks are the user trying to accomplish?**
 
-yyy
+We identified the primary tasks based on the personas:
+1 - Brenda (the resident user), needs to be able to create her profile, receive alerts, and click more info links on the alerts
 
-***
+2 - Alan (the admin user) needs to be able to publish alerts, manage and update alerts, track metrics of alert penetration, and use existing data to inform publishing of alerts.
 
-**2. xxxx**
-
-yyy
 
 ***
 
-**3. xxxx**
+**2. Is the language as plain and universal as possible?**
 
-yyy
-
-***
-
-**4. xxxx**
-
-yyy
+We seek input of the language from the Usability testing and made the adjustment according to users' feedback.
 
 ***
 
-**5. xxxx**
+**3. What languages is your service offered in?**
 
-yyy
+Initially we are using English.  Other languages will be in future releases and prioritized based on demographics in the California population:  Chinese, Russian, Spanish, Vietnamese, Arabic, Armenian, Cambodian, Farsi, Hmong, Korean, Lao, and Tagalog.
+
+
+***
+
+**4. If a user needs help while using the service, how do they go about getting it?**
+
+The resident user will be able to send an email, if they have questions about the CaliConnect App.  We tested the help desk feature with users.  When we asked resident users how they would go about getting help, they clicked the "i" (information) icon that displayed on the page.
+
+
+***
+
+**5. How does the service’s design visually relate to other government services?**
+
+We are using the federal style guide applied to the State of CA brand guidelines to make the system feel like it belongs to State of CA.
+
 
 ***
 
