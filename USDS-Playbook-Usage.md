@@ -86,7 +86,7 @@ _We conducted usability and usefulness testing with the users during prototyping
 
 **1. Who are your primary users?**
 
-_Our primary users are:  Residents and State Officials (Administrators)._
+_Our primary users are:  California Residents and State Officials (Administrators)._
 
 _We created these two personas as the composites of what we learned based on interviews with users who are California residents, including a California County employee in a role similar to the Admin in Prototype B (Ventura County Admin)._
 
@@ -99,7 +99,7 @@ _The user needs were identified based on the set of activities the team conducte
 _Persona 1 is "Alan" the System Administrator:_
 _This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.)._
 
-_Persona 2  is "Brenda", a California resident._
+_Persona 2  is "Brenda", a California resident:_
 _This user needs include to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts._
 
 
