@@ -320,19 +320,49 @@ _- The degree to which notifications were received which enabled the resident to
 ***
 
 
-
-## Play #: Abc
+## Play 3: Make it simple and intuitive
 
 ### CHECKLIST
 
 ***
 
-**#. 1xxx**
+**1. xxxx**
 
 yyy
 
 ***
-**#. 2xxx**
+
+**2. xxxx**
+
+yyy
+
+***
+
+**3. xxxx**
+
+yyy
+
+***
+
+**4. xxxx**
+
+yyy
+
+***
+
+**5. xxxx**
+
+yyy
+
+***
+
+**6. xxxx**
+
+yyy
+
+***
+
+**7. xxxx**
 
 yyy
 
@@ -342,12 +372,128 @@ yyy
 
 ***
 
-**#. 1xxx**
+**1. xxxx**
 
 yyy
 
 ***
-**#. 2xxx**
+
+**2. xxxx**
+
+yyy
+
+***
+
+**3. xxxx**
+
+yyy
+
+***
+
+**4. xxxx**
+
+yyy
+
+***
+
+**5. xxxx**
+
+yyy
+
+***
+
+
+
+
+## Play #: Abc
+
+### CHECKLIST
+
+***
+
+**1. xxxx**
+
+yyy
+
+***
+
+**2. xxxx**
+
+yyy
+
+***
+
+**3. xxxx**
+
+yyy
+
+***
+
+**4. xxxx**
+
+yyy
+
+***
+
+**5. xxxx**
+
+yyy
+
+***
+
+**6. xxxx**
+
+yyy
+
+***
+
+**7. xxxx**
+
+yyy
+
+***
+
+### KEY QUESTION
+
+***
+
+**1. xxxx**
+
+yyy
+
+***
+
+**2. xxxx**
+
+yyy
+
+***
+
+**3. xxxx**
+
+yyy
+
+***
+
+**4. xxxx**
+
+yyy
+
+***
+
+**5. xxxx**
+
+yyy
+
+***
+
+**6. xxxx**
+
+yyy
+
+***
+
+**7. xxxx**
 
 yyy
 
