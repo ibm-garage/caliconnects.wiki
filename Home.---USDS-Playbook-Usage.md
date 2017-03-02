@@ -95,30 +95,43 @@ _We created these two personas as the composites of what we learned based on int
 
 **2. What user needs will this service address?**
 
-_The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:_
+The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:
 
-_Persona 1 is "Alan" the System Administrator:_
-_This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.)._
+Persona 1 is "Alan" the System Administrator:
+This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.).
 
-_Persona 2  is "Brenda", a California resident.  _
-_This user needs include to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts._
+Persona 2  is "Brenda", a California resident.  
+This user needs include to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts.
 
-_Based on the prioritization, our prototype MVP is as follows (other features will be for the next releases):_
-_For Alan:_
-_- Login using a valid credential_
-_- Create new alert notification (we call it 'Campaign')_
-_- Send notification for an area (using street, zip, or city level)_
-_- View created alerts (message, date & time, and recipients)_
-_- View alerts events based on alert category_
+Based on the prioritization, our prototype MVP is as follows (other features will be for the next releases):
+For Alan:
+- Login using a valid credential
 
-_For Brenda:_
-_- Sign up or Login (if user has signed up)_
-_- Password setting is validated_
-_- Enter profile info (phone, email, and address)_
-_- Manage profile (edit phone, email, and address)_
-_- Receive alerts via email and phone (based on provided address)_
-_- Can view the alert and click the link provided in email or phone_
-_- Cancel account_
+- Create new alert notification (we call it 'Campaign')
+
+- Send notification for an area (using street, zip, or city level)
+
+- View created alerts (message, date & time, and recipients)
+
+- View alerts events based on alert category
+
+For Brenda:
+- Sign up or Login (if user has signed up)
+
+- Password setting is validated
+
+- Enter profile info (phone, email, and address)
+
+- Manage profile (edit phone, email, and address)
+
+- Receive alerts via email and phone (based on provided address)
+
+- Can view the alert and click the link provided in email or phone
+
+- Cancel account
+
+
+
 
 ***
 
