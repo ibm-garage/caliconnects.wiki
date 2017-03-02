@@ -6,7 +6,7 @@
 
 **1. Early in the project, spend time with current and prospective users of the service**
 
-_We started interviewing with prospective early in the project by conducting interviews with various users in California._
+_We started interviewing with prospective users early in the project by conducting interviews with various user groups in California._
 
 _Group 1 - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contact other users as follows:_
 
