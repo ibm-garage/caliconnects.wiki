@@ -22,7 +22,7 @@ _Group 5 - We interviewed a manager of an emergency management center in a south
 
 **2. Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
 
-_We applied design thinking methodology to understand the users’ needs/goals, behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops using the following research methods:_
+_We applied a design thinking methodology to understand the users’ needs and goals, behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops using the following methods:_
 
 _1. Ideation of Alert types_
 
@@ -46,7 +46,7 @@ _Understand (1-3), Explore (4), and Define (5-8)._
 
 **3. Test prototypes of solutions with real people, in the field if possible**
 
-_We used clickable prototypes to further test and validate design direction with the admin and resident users. This was done through task analysis with 3 users for the Brenda sign-up flow, and we validated usefulness with an industry expert and a State Official Administrator for the Alan side of the application._
+_We used clickable prototypes to test and validate design direction with the admin and resident users. This was done through task analysis with 3 users for the Brenda (resident) sign-up flow, and we validated usefulness with an industry expert and a State Administrator for the Alan (admin) side of the application._
 
 ***
 
