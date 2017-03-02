@@ -58,9 +58,9 @@ _We posted our findings about user goals, needs, behaviors and preferences on th
 
 **5. Share findings with the team and agency leadership**
 
-_Retrospectives were conducted periodically throughout the prototype.  We learned what worked and what can be improved._
+_Retrospectives were conducted periodically throughout the prototype.  We learned what worked and what could be improved._
 
-_We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used Slack and SameTime (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   We shared our notes with the Ventura County program manager who was a user, as well._
+_We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used Slack and SameTime (our online collaboration tools) to share findings with the whole team; then we did daily stands up and team calls.   We shared our notes with the Ventura County program manager who was a user, as well._
 
 _Also, the team was very direct with each other if something needed to be addressed immediately._
 
