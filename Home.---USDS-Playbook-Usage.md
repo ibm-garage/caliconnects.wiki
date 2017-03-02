@@ -95,40 +95,45 @@ _We created these two personas as the composites of what we learned based on int
 
 **2. What user needs will this service address?**
 
-The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:
+_The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:_
 
-Persona 1 is "Alan" the System Administrator:
-This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.).
+_Persona 1 is "Alan" the System Administrator:_
+_This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.)._
 
-Persona 2  is "Brenda", a California resident.  
-This user needs include to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts.
+_Persona 2  is "Brenda", a California resident._
+_This user needs include to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts._
 
-Based on the prioritization, our prototype MVP is as follows (other features will be for the next releases):
-For Alan:
-- Login using a valid credential
 
-- Create new alert notification (we call it 'Campaign')
 
-- Send notification for an area (using street, zip, or city level)
+_Based on the prioritization, our prototype MVP is as follows (other features will be for the next releases):_
 
-- View created alerts (message, date & time, and recipients)
+_For Alan:_
 
-- View alerts events based on alert category
+_- Login using a valid credential_
 
-For Brenda:
-- Sign up or Login (if user has signed up)
+_- Create new alert notification (we call it 'Campaign')_
 
-- Password setting is validated
+_- Send notification for an area (using street, zip, or city level)_
 
-- Enter profile info (phone, email, and address)
+_- View created alerts (message, date & time, and recipients)_
 
-- Manage profile (edit phone, email, and address)
+_- View alerts events based on alert category_
 
-- Receive alerts via email and phone (based on provided address)
+_For Brenda:_
 
-- Can view the alert and click the link provided in email or phone
+_- Sign up or Login (if user has signed up)_
 
-- Cancel account
+_- Password setting is validated_
+
+_- Enter profile info (phone, email, and address)_
+
+_- Manage profile (edit phone, email, and address)_
+
+_- Receive alerts via email and phone (based on provided address)_
+
+_- Can view the alert and click the link provided in email or phone_
+
+_- Cancel account_
 
 
 
@@ -184,6 +189,7 @@ _Understand (1-3), Explore (4), and Define (5-8)._
 _We interviewed users from both an administrative and resident perspective to solicit their understanding of what constitutes notifications, emergency & non-emergency, as well as their pain points and opportunities._
 
 _Our key findings:_
+
 _- Brenda (resident user):  would like to be educated more on California alert system (who sends it, why, and what steps to be taken).  For example, some of the users do not know what Amber Alert is, when they get the notification on their phone from the state iPAWS (Integrated Public Alert and Warning System).  Residents would also like to be able to see alerts for their loved ones, who lives separately in other parts of California.  They would like to be able to have the option to opt-in or opt-out on various methods (e.g., opt to receive via email only, via phone numbers only, or both)._
 
 _- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see maps of all alert types, and maintain historical data of the alerts.  In addition, able to see the penetration rate of the alerts for analysis (e.g.,  confirmation rates, or number of unreachable users due to invalid phone numbers).  Currently, it is hard to get accurate penetration rate, since phone numbers may be landlines, which have to be removed._ 
