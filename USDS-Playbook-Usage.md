@@ -104,7 +104,7 @@ _This user's needs include the ability to control the alerts that she receives, 
 
 
 
-_Based on the prioritization, our prototype MVP is as follows (other features will be for the next releases):_
+_Based on the prioritization, our prototype MVP is as follows (other features will be for the future releases):_
 
 _For Alan:_
 
@@ -130,7 +130,7 @@ _- Manage profile (edit phone, email, and address)_
 
 _- Receive alerts via email and phone (based on provided address)_
 
-_- Can view the alert and click the link provided in email or phone_
+_- Can view the alert and click the link provided in email or text_
 
 _- Cancel account_
 
@@ -141,7 +141,7 @@ _- Cancel account_
 
 **3. Why does the user want or need this service?**
 
-_We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our empathy map, it also represents a group of users or customer segment.  The four quadrants on the empathy map include what the customers says, thinks, feels and does.  Each member of their team used sticky notes to identify their perspectives regarding the customer.  Then, the team group these into similar categories._
+_We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our empathy map, it also represents a group of users or customer segment.  The four quadrants of the empathy map include what the customers say, think, feel, and do.  Each member of the team used sticky notes to identify their perspectives regarding the customer.  Then, the team grouped these into similar categories._
 
 _For Alan:_
 _This user needs the service to publish concise event based alerts to engage California residents and continuously improve communication for safety and awareness._
@@ -153,15 +153,15 @@ _This user needs the service to subscribe to receive alerts from the state based
 
 **4. Which people will have the most difficulty with the service?**
 
-_Users who do not have access/own a computer or phone capable of receiving text messages, and users whose devices are offline would have the most difficulty with the service and would not be able to use the service._
+_Users who do not have access to a computer or a phone capable of receiving text messages, and users whose devices are offline would have the most difficulty with the service and would not be able to use the service._
 
 ***
 
 **5. Which research methods were used?**
 
-_A variety of research methods were used including  1) In person interviews 2) Surveys 3) Phone interviews with California County emergency management staff and residents.  We engaged users during the design and development of the prototype, and conducted usability and usefulness testing using clickable prototype.  Using their feedback, we made ongoing adjustment to the prototype._
+_A variety of research methods were used including  1) In person interviews 2) Surveys 3) Phone interviews with California County emergency management staff and residents.  We engaged users during the design and development of the prototype, and conducted usability and usefulness testing using a clickable prototype.  Using their feedback, we made ongoing adjustments to the prototype._
 
-_We applied design thinking methodology and conducted workshops using the following research methods:_
+_We applied our design thinking methodology and conducted workshops using the following methods:_
 
 _1. Ideation of Alert types (Emergency and Non-Emergency)_
 
@@ -179,7 +179,7 @@ _7. Hypothesis_
 
 _8. MVP (Minimum viable product) Definition_
 
-_Understand (1-3), Explore (4), and Define (5-8)._
+_These methods map to the Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8)._
 
 ***
 
