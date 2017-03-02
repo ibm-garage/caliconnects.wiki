@@ -8,9 +8,9 @@
 
 _We started interviewing with prospective users early in the project by conducting interviews with various user groups in California._
 
-_Group 1 - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contacted other users_
+_Group 1 - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contacted other users._
 
-_Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  This person (Podge) works in a completely different group, or business unit in IBM, so he does not have an association with the team developing the prototype_
+_Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  This person (Podge) works in a completely different group, or business unit in IBM, so he does not have an association with the team developing the prototype._
 
 _Group 3 - We interviewed people on the street in downtown Sacramento._
 
