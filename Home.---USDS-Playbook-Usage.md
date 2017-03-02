@@ -59,15 +59,15 @@ Also, the team was very direct with each other if something needed to be address
 
 ***
 
-**6. xxx**
+**6. Create a prioritized list of tasks the user is trying to accomplish, also known as “user stories”**
 
-yyy
+User stories were created in Trello, and were prioritized during backlog grooming with the Product Owner.
 
 ***
 
-**7. xxx**
+**7. As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs**
 
-yyy
+We conducted usability and usefulness testing with the users during prototyping.
 
 ***
 
@@ -81,4 +81,15 @@ yyy
 ***
 
 
+## Play #: ABC
+
+### CHECKLIST
+
+***
+
+**#. xxx**
+
+yyy
+
+***
 
