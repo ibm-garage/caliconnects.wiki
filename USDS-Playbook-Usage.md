@@ -6,47 +6,46 @@
 
 **1. Early in the project, spend time with current and prospective users of the service**
 
-_We started interviewing with prospective users early in the project by conducting interviews with various user groups in California._
+We started interviewing with prospective users early in the project by conducting interviews with various user groups in California.
+Group 1 - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contacted other users.
 
-_Group 1 - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contacted other users._
+Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  This person (Podge) works in a completely different group, or business unit in IBM, so he does not have an association with the team developing the prototype.
 
-_Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  This person (Podge) works in a completely different group, or business unit in IBM, so he does not have an association with the team developing the prototype._
+Group 3 - We interviewed people on the street in downtown Sacramento.
 
-_Group 3 - We interviewed people on the street in downtown Sacramento._
+Group 4 - We used Survey Monkey to conduct a survey of potential users in California.
 
-_Group 4 - We used Survey Monkey to conduct a survey of potential users in California._
-
-_Group 5 - We interviewed a manager of an emergency management center in a southern California County._
+Group 5 - We interviewed a manager of an emergency management center in a southern California County.
 
 ***
 
 **2. Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
 
-_We applied a design thinking methodology to understand the users’ needs and goals, behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops using the following methods:_
+We applied a design thinking methodology to understand the users’ needs and goals, behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops using the following methods:
 
-_1. Ideation of Alert types_
+1. Ideation of Alert types
 
-_2. Personas + Empathy Maps_
+2. Personas + Empathy Maps
 
-_3. Pain Point Identification_
+3. Pain Point Identification
 
-_4. To-Be Storyboards_
+4. To-Be Storyboards
 
-_5. Vision Statements_
+5. Vision Statements
 
-_6. Assumptions + Risks_
+6. Assumptions + Risks
 
-_7. Hypothesis_
+7. Hypothesis
 
-_8. MVP (Minimum viable product) Definition_
+8. MVP (Minimum viable product) Definition
 
-_Understand (1-3), Explore (4), and Define (5-8)._
+Understand (1-3), Explore (4), and Define (5-8).
 
 ***
 
 **3. Test prototypes of solutions with real people, in the field if possible**
 
-_We used clickable prototypes to test and validate design direction with the admin and resident users. This was done through task analysis with 3 users for the Brenda (resident) sign-up flow, and we validated usefulness with an industry expert and a State Administrator for the Alan (admin) side of the application._
+We used clickable prototypes to test and validate design direction with the admin and resident users. This was done through task analysis with 3 users for the Brenda (resident) sign-up flow, and we validated usefulness with an industry expert and a State Administrator for the Alan (admin) side of the application.
 
 ***
 
