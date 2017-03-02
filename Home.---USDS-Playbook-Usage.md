@@ -232,19 +232,39 @@ The administrative interaction with the system is through the log-in to the syst
 
 **2. Identify pain points in the current way users interact with the service, and prioritize these according to user needs**
 
-yyy
+The users pain points that we identified are based on our interviews with the users, the Empathy Maps and Vision Statements through our persona Brenda (the resident), and Alan (the administrator).
+
+For Brenda, the pain points are:
+- Need better education on the state alert/notification system.  For example, currently there is a Federal system to send alert/notification through IPAWS (integrated Public Alert and Warning System) for AMBER alert.  However, many users are not aware of what AMBER alert is, why it was sent, and who sent it.  Also, it is not clear what steps that need to be taken upon receiving alert.
+
+For Alan, the pain points are:
+- Current process of notifications could be simpler
+- Number of character limit on the text message, means shorter message may not be as clear as longer ones
+- Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)
+- Time consuming when analyzing penetration rate, since some #s are unreachable due to landlines, which have to be removed
+
 
 ***
 
 **3. Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service**
 
-yyy
+The prototype is a fully online product and there is no offline capability in the prototype, it is a responsive web application.  The administrative user must be online for access to the web application.  The resident user must be online when using the web application either when signing up for alerts, viewing or alerts or managing or view other information.  The resident user must have a cell phone capable of receiving text alerts.  In the future, the application could be expanded beyond the Minimum Viable Product, so that those users who are not capable of receiving alerts on a cell phone capable of text alerts, through other means, such as a phone call or other notification approach.  
+
+We considered a few offline scenarios, such as a user seeing an incident and reporting it through our application for a System Administrator to be able to draft alerts or analyze data offline.  These offline scenarios are a nice-to-haves, but due to time constraints we are not implementing offline features at this time in the Minimum Viable Product (MVP).
+
 
 ***
 
 **4. Develop metrics that will measure how well the service is meeting user needs at each step of the service**
 
-yyy
+Defined metrics are as follows (to be monitored after deployment):
+
+Quantitatively:
+Saved time for admin user.  Penetration metrics for admin user (% of user response).
+
+Qualitatively:
+How CA residents feel the safeness by using this system.
+
 
 ***
 
@@ -254,25 +274,49 @@ yyy
 
 **1. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?**
 
-yyy
+From talking with users, we learned that public education is a big deal.  Based on our interview with a California County Emergency Management Center, we learned that some residents do not know who is sending the alerts or why they are receiving them (i.e. Amber alerts).  Many residents learn of emergency and non-emergency from radio, TV, and other news media.  Some users are willing to sign up / opt-in to receiving weather alerts, as well as sign up for MyHazards/Cal Fires apps that send Emergency and Non-Emergency alert.
+
+Currently, the Admin user buys data from wireless telephone companies, receive data from white pages and yellow pages, then they send notifications.  The admin users have the ability to use Everbridge / Nixle (Emergency Notification System focusing on public safety), EAS (Emergency Alert System), IPAWS (Integrated Public Alert and Warning System), and other custom systems.
+
 
 ***
 
 **2. Where are user pain points in the current way people accomplish the task?**
 
-yyy
+For Brenda, the pain points are:
+- Need better education on the state alert/notification system.  For example, currently there is a Federal system to send alert/notification through IPAWS (integrated Public Alert and Warning System) for AMBER alert.  However, many users are not aware of what AMBER alert is, why it was sent, and who sent it.  Also, it is not clear what steps that need to be taken upon receiving alert.
+
+For Alan, the pain points are:
+- Current process of notifications could be simpler
+- # of character limit on the text message, means shorter message may not be as clear as longer ones
+- Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)
+- Time consuming when analyzing penetration rate, since some #s are unreachable due to landlines, which have to be removed
+
 
 ***
 
 **3. Where does this specific project fit into the larger way people currently obtain the service being offered?**
 
-yyy
+The state has multiple tools it uses to provide emergency and non-emergency notifications.  For example, EAS (Emergency Alert System), WEA/Wireless Emergency Alerts (IPAWs/Integrated Public Alert & Warning System), Radio, Web, and Phone.  In addition, specific agencies have their own custom tools.  This app is more about public education for resident the user and simplifying the send features for the admin user.  However, the tools the state is currently using are pretty sophisticated.
+
 
 ***
 
 **4. What metrics will best indicate how well the service is working for its users?**
 
-yyy
+Defined metrics as follows (to be monitored after deployment) that would identify how well the service is meeting the user needs at each step.
+
+For Administrative user:
+- The amount of time saved by the administrative user (as a result of having an electronic means of notification and relying on that as a primary means of notification)  
+- The number of notifications that did not reach the intended users (failed delivery attempts) 
+- The degree to which the notification service reaches residents as measured by penetration metrics targeted by the various geographic areas (such as a street level, zip code level, etc.).  Contacting residents through the Notification system will save time for the administrator and potentially save time and lives for the resident. 
+
+For Resident users:
+- Whether Californians feel safer as a result of using the system (for emergency notifications) 
+- Whether Californians feel the notifications are received in such a manner (timeliness and level of detail) that they are able to receive just the information they need 
+- Whether Californians have acted on the notifications (percentage of time) 
+- The degree to which notifications were received which enabled the resident to not take any action 
+
 
 ***
 
