@@ -3,9 +3,9 @@
 | CHECKLIST|
 | ----------------------------- |
 |  **01. Early in the project, spend time with current and prospective users of the service** |
-| _We started interviewing with prospective early in the project by conducting interviews with various users in California._  <br> _Group 1  - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contact other users as follows:_  <br> _Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  Podge works in a completely different group , or business unit in IBM, so he does not have an association with the team developing the prototype_ <br> Group 3 - We interviewed people on the street in downtown Sacramento. <br> Group 4 - We used Survey Monkey to conduct a survey of potential users in California. <br> Group 5 - We interviewed a manager of an emergency management center in a southern California County. | 
-| **02.**  Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent <br> KQ02. What user needs will this service address? |
-|**ANSWER.**  | 
+| _We started interviewing with prospective early in the project by conducting interviews with various users in California._  <br> _Group 1  - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contact other users as follows:_  <br> _Group 2 -  We interviewed an IBM employee who moved from Dublin Ireland to San Francisco within the last five years.  Podge works in a completely different group , or business unit in IBM, so he does not have an association with the team developing the prototype_ <br> _Group 3 - We interviewed people on the street in downtown Sacramento. <br> Group 4 - We used Survey Monkey to conduct a survey of potential users in California. <br> Group 5 - We interviewed a manager of an emergency management center in a southern California County._ | 
+| **02.**  _Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent <br> KQ02. What user needs will this service address? |_
+_|**ANSWER.**_  | 
 | **03.**  Test prototypes of solutions with real people, in the field if possible   |
 |**ANSWER.**  | 
 | **04.**  Document the findings about user goals, needs, behaviors, and preferences  |
