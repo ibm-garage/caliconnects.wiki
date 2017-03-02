@@ -53,9 +53,9 @@ _We posted our findings about user goals, needs, behaviors and preferences on th
 
 _Retrospectives were conducted periodically throughout the prototype.  We learned what worked and what can be improved._
 
-_We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used Slack and SameTime (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   We shared our notes with the Ventura County program manager who was a user, as well. _
+_We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used Slack and SameTime (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   We shared our notes with the Ventura County program manager who was a user, as well._
 
-_Also, the team was very direct with each other if something needed to be addressed immediately. _
+_Also, the team was very direct with each other if something needed to be addressed immediately._
 
 ***
 
@@ -81,7 +81,7 @@ _We conducted usability and usefulness testing with the users during prototyping
 
 _Our primary users are:  Residents and State Officials (Administrators)._
 
-_We created these two personas as the composites of what we learned based on interviews with users who are California residents, including a California County employee in a role similar to the Admin in Prototype B (Ventura County Admin). _
+_We created these two personas as the composites of what we learned based on interviews with users who are California residents, including a California County employee in a role similar to the Admin in Prototype B (Ventura County Admin)._
 
 ***
 
@@ -116,19 +116,19 @@ _- Cancel account_
 
 **3. Why does the user want or need this service?**
 
-_We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our empathy map, it also represents a group of users or customer segment.  The four quadrants on the empathy map include what the customers says, thinks, feels and does.  Each member of their team used sticky notes to identify their perspectives regarding the customer.  Then, the team group these into similar categories.  _
+_We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our empathy map, it also represents a group of users or customer segment.  The four quadrants on the empathy map include what the customers says, thinks, feels and does.  Each member of their team used sticky notes to identify their perspectives regarding the customer.  Then, the team group these into similar categories._
 
 _For Alan:_
-_This user needs the service to publish concise event based alerts to engage California residents and continuously improve communication for safety and awareness. _
+_This user needs the service to publish concise event based alerts to engage California residents and continuously improve communication for safety and awareness._
 
 _For Brenda:_
-_This user needs the service to subscribe to receive alerts from the state based, on the location that she cares about and appropriately act on the alerts. _
+_This user needs the service to subscribe to receive alerts from the state based, on the location that she cares about and appropriately act on the alerts._
 
 ***
 
 **4. Which people will have the most difficulty with the service?**
 
-_Users who do not have access/own a computer or phone capable of receiving text messages, and users whose devices are offline would have the most difficulty with the service and would not be able to use the service. _
+_Users who do not have access/own a computer or phone capable of receiving text messages, and users whose devices are offline would have the most difficulty with the service and would not be able to use the service._
 
 ***
 
@@ -153,12 +153,12 @@ _Understand (1-3), Explore (4), and Define (5-8)._
 
 **6. What were the key findings?**
 
-_We interviewed users from both an administrative and resident perspective to solicit their understanding of what constitutes notifications, emergency & non-emergency, as well as their pain points and opportunities. _
+_We interviewed users from both an administrative and resident perspective to solicit their understanding of what constitutes notifications, emergency & non-emergency, as well as their pain points and opportunities._
 
 _Our key findings:_
 _- Brenda (resident user):  would like to be educated more on California alert system (who sends it, why, and what steps to be taken).  For example, some of the users do not know what Amber Alert is, when they get the notification on their phone from the state iPAWS (Integrated Public Alert and Warning System).  Residents would also like to be able to see alerts for their loved ones, who lives separately in other parts of California.  They would like to be able to have the option to opt-in or opt-out on various methods (e.g., opt to receive via email only, via phone numbers only, or both)._
 
-_- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see maps of all alert types, and maintain historical data of the alerts.  In addition, able to see the penetration rate of the alerts for analysis (e.g.,  confirmation rates, or number of unreachable users due to invalid phone numbers).  Currently, it is hard to get accurate penetration rate, since phone numbers may be landlines, which have to be removed. _ 
+_- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see maps of all alert types, and maintain historical data of the alerts.  In addition, able to see the penetration rate of the alerts for analysis (e.g.,  confirmation rates, or number of unreachable users due to invalid phone numbers).  Currently, it is hard to get accurate penetration rate, since phone numbers may be landlines, which have to be removed._ 
 
 ***
 
@@ -175,7 +175,7 @@ _This information is posted in GitHub._
 
 **8. How often are you testing with real people?**
 
-_We performed the testing with real people during three weeks, once or twice a week.  We interviewed the IBM employee from a different business unit in IBM to get his feedback on our initial prototype, conducted usability testing from people on the street, and regularly have playbacks with manager of an emergency management center in a southern California County as well as with  the IBM employee.  _
+_We performed the testing with real people during three weeks, once or twice a week.  We interviewed the IBM employee from a different business unit in IBM to get his feedback on our initial prototype, conducted usability testing from people on the street, and regularly have playbacks with manager of an emergency management center in a southern California County as well as with  the IBM employee._
 
 ***
 
@@ -188,12 +188,12 @@ _We performed the testing with real people during three weeks, once or twice a w
 
 **#. 1xxx**
 
-_yyy_
+yyy
 
 ***
 **#. 2xxx**
 
-_yyy_
+yyy
 
 ***
 
@@ -203,11 +203,11 @@ _yyy_
 
 **#. 1xxx**
 
-_yyy_
+yyy
 
 ***
 **#. 2xxx**
 
-_yyy_
+yyy
 
 ***
