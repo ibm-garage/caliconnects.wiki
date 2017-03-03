@@ -7,6 +7,7 @@
 **Play 6.Checklist 1 - A product owner has been identified**
 
 Marquis Cabrera is the team Product Owner for the ADPQ Prototype.
+startups in the social good space.  Before joining IBM, he was CEO of Foster Skills, a public sector innovation consultancy, and also founded RateMyFosterHome.com and Physiocare.io. Prior to that, he worked in the White House Chief of Staff’s Office, Y-Combinator’s Wefunder, and current ADPQ vendor Case Commons.  At 16 years-old, he engineered a computer program that produced IDs used to increase school district security in Middletown, NY.  Marquis has won numerous awards: Boston Globe’s Massachusetts Innovator of the Year, Microsoft YouthSpark Changemaker, and tied for 1st place in McKinsey’s Agility Hackathon.  Marquis was nominated by Honorable Hillary Clinton to attend the Air Force Academy, but studied under Massachusetts Governor Michael Dukakis and Chief Justice of the Massachusetts Supreme Judicial Court Roderick Ireland at Northeastern University.  He deferred Harvard to join IBM because he wanted to see modularity in action in the government sector. 
 
 ***
 
