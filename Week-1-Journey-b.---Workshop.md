@@ -10,3 +10,7 @@
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1o-wireframe=exercise.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1p-assumptions-a.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1q-risks.jpg)
+
+***
+
+___<p align="center">[Click here additional information about IBM Design Thinking](https://www.ibm.com/design/thinking/)___
