@@ -2,5 +2,5 @@
 ![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/W4-Intro.jpg)
 ![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/W4a_Metrics.png)
 ![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/Wk4b_playback1.jpg)
-![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/Wk4c_play2.jpg)
+![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/Wk4c_play2a.jpg)
 ![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/Wk4d_play3.jpg)
