@@ -1,1 +1,1 @@
-![Intro Week3](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/Journey-Week3.png)
+![Intro Week3](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/general-images/W3-Heading.jpg)
