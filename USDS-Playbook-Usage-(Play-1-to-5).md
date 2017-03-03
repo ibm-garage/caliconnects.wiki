@@ -43,7 +43,7 @@ We applied a design thinking methodology to understand the users’ needs and go
 
 7. [Hypothesis](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
 
-8. MVP (Minimum viable product) Definition
+8. [MVP (Minimum viable product) definition](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_MVP.JPG)
 
 These methods map to the IBM Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
@@ -51,7 +51,7 @@ These methods map to the IBM Garage process as follows:  Understand (1-3), Explo
 
 **Play 1.Checklist 3 - Test prototypes of solutions with real people, in the field if possible**
 
-We used clickable prototypes to test and validate design direction with the admin and resident users. This was done through task analysis with 3 users for the Brenda (resident) sign-up flow, and we validated usefulness with an industry expert and a State Administrator for the Alan (admin) side of the application.
+We used clickable prototypes to test and validate [design](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/playbook-artifacts/Initial_Alan_Landing.png) direction with the admin and [resident users](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/playbook-artifacts/Usability_Testing_Brenda.JPG) [(notes)](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/Prototype%20Testing/Usability_Testing_Brenda_Notes.JPG https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/Prototype%20Testing/Usability_Test_Brenda_Notes.pdf). This was done through task analysis with 3 users for the Brenda (resident) sign-up flow, and we validated usefulness with an industry expert and a State Administrator for the Alan (admin) side of the application.
 
 ***
 
