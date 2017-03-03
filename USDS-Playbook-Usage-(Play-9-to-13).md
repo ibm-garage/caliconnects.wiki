@@ -1,3 +1,5 @@
+[Go to Play 1 - 8](ibm.com)
+
 ## Play 9: Deploy in a flexible hosting environment
 
 ### CHECKLIST
