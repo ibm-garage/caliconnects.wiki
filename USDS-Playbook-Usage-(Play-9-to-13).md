@@ -453,83 +453,113 @@ Not applicable in prototype phase.  Theoretically we could set this up when depl
 
 ***
 
-**Play 12.Key Question 1 - XYZ**
+**Play 12.Key Question 1 - What are the key metrics for the service?**
 
-yyy
+A variety of key metrics are available for the service.  These include, for example: 
+
+- how long it takes for users to sign up for the notification service
+- the number of emergency and non-emergency notifications sent in various time intervals (e.g., weekly, monthly, annually)  
+
+- the number of notifications sent via geographic area (e.g., weekly, monthly, annually) 
+
+- the number of notifications that did not reach the intended users (failed delivery attempts) 
+
+- the number of notifications by type (e.g., emergency - earthquake, flood, etc. and/or non-emergency, civic actions, etc.) 
+
+- how many sign up via a conversion approach for other emergency management systems vs. visit to the application
+
+- how long does the average page take to respond.  
+
+We would establish metrics to evaluate the usage of the application when deploying the system in production.
+
+For the prototype, the super admin user (developer team) is able to see the number of sign-ups.
+
 
 ***
 
-**Play 12.Key Question 2 - XYZ**
+**Play 12.Key Question 2 - How have these metrics performed over the life of the service?**
 
-yyy
+The prototype timeframe was only four weeks.  We did not evaluate this metric during the life of the prototype.  As indicated from the previous question, however, various metrics would be collected related to the notification service and measured over time when deploying the system in production.  
+
 
 ***
 
-**Play 12.Key Question 3 - XYZ**
+**Play 12.Key Question 3 - Which system monitoring tools are in place?**
 
-yyy
+We have set up new relic, Bluemix service, ELK stack logging, and the Bluemix autoscale service for monitoring system performance.
+
 
 ***
 
-**Play 12.Key Question 4 - XYZ**
+**Play 12.Key Question 4 - What is the targeted average response time for your service? What percent of requests take more than 1 second, 2 seconds, 4 seconds, and 8 seconds?
+**
 
-yyy
+We use new relic tool that can provide the average response time for the service.  Theoretically we could define the targeted average response time for the service requests when deploying the system in production.
+
 
 ***
 
-**Play 12.Key Question 5 - XYZ**
+**Play 12.Key Question 5 - What is the average response time and percentile breakdown (percent of requests taking more than 1s, 2s, 4s, and 8s) for the top 10 transactions?**
 
-yyy
+We are using New Relic, which is a performance monitoring tool that can provide these metrics.  We will run the report once we have enough users to generate meaningful report.
+
 
 ***
 
-**Play 12.Key Question 6 - XYZ**
+**Play 12.Key Question 6 - What is the volume of each of your service’s top 10 transactions? What is the percentage of transactions started vs. completed?**
 
-yyy
+Not applicable in prototype phase, due to insufficient data.
+
 
 ***
 
-**Play 12.Key Question 7 - XYZ**
+**Play 12.Key Question 7 - What is your service’s monthly uptime target?**
 
-yyy
+The Bluemix Platform has a runtime of 99.9 percent uptime target, which is stated in the SLO documentation. 
+
 
 ***
 
-**Play 12.Key Question 8 - XYZ**
+**Play 12.Key Question 8 - What is your service’s monthly uptime percentage, including scheduled maintenance? Excluding scheduled maintenance?**
 
-yyy
+Not applicable in prototype phase, due to insufficient historical data.  
+
 
 ***
 
 
 
-**Play 12.Key Question 9 - xxxx**
+**Play 12.Key Question 9 - How does your team receive automated alerts when incidents occur?**
 
-yyy
-
-***
-
-**Play 12.Key Question 10 - xxxx**
-
-yyy
+Not applicable in prototype phase, due to insufficient historical data.
 
 ***
 
-**Play 12.Key Question 11 - xxxx**
+**Play 12.Key Question 10 - How does your team respond to incidents? What is your post-mortem process?**
 
-yyy
+Theoretically we could set up Help Desk procedures for reporting incidents and post-mortem process.
 
-***
-
-**Play 12.Key Question 12 - xxxx**
-
-yyy
 
 ***
 
-**Play 12.Key Question 13 - xxxx**
+**Play 12.Key Question 11 - Which tools are in place to measure user behavior?**
 
-yyy
+Not applicable in prototype phase.
+
+
+***
+
+**Play 12.Key Question 12 - What tools or technologies are used for A/B testing?**
+
+We use InVision tool for A/B testing. (https://www.invisionapp.com/)
+
+***
+
+**Play 12.Key Question 13 - How do you measure customer satisfaction?
+**
+
+We conducted usability and usefulness testing with the users, interviews them and solicit their feedback to understand what worked and what could be improved on the next builds.
+
 
 ***
 
