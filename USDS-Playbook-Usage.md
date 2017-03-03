@@ -746,6 +746,112 @@ The product owner uses Trello to add or remove a feature, and then prioritizes t
 ***
 
 
+## Play 7: Bring in experienced teams
+
+### CHECKLIST
+
+***
+
+**1. Member(s) of the team have experience building popular, high-traffic digital services**
+
+Adam Williams (UX/UI Designer)
+https://www.linkedin.com/in/awilliamsid/
+
+
+Alex Emrie (Developer)
+https://www.linkedin.com/in/alexemrie/
+
+
+Andrew Cahoon (Agile Coach)
+https://www.linkedin.com/in/andrewcahoon/
+
+Andy Nguyen (Developer)
+https://www.linkedin.com/in/andynhi/
+
+
+Erin Dyer (Business and Digital Performance Analyst)
+https://www.linkedin.com/in/erin-dyer-pmp%C2%AE-certified-scrummaster%C2%AE-0508b032/
+
+
+Hobson Vaught (Delivery Manager)
+https://www.linkedin.com/in/htvaught/
+
+
+Kirk Garner (Technical Architect)
+https://www.linkedin.com/in/kirk-garner-93b61413/
+
+Lisa Nemecek (Visual Designer)
+https://www.linkedin.com/in/lisa-nemecek-6724855/
+
+
+Mary-Sara Jones (Writer/Content Designer/Content Strategist)
+https://www.linkedin.com/in/mary-sara-jones196801/
+
+
+Marquis Cabrera (Product Owner/Manager)
+https://www.linkedin.com/in/arerbacm/
+
+
+Pier Dinan
+https://www.linkedin.com/in/pier-dinan-793644/
+
+Rebekah Olsen (UX/UI Designer)
+https://www.linkedin.com/in/rebekah-olsen-96656744/
+
+
+Savannah Worth (Lead Developer)
+https://www.linkedin.com/in/sdworth/
+
+
+***
+
+**2. Member(s) of the team have experience designing mobile and web applications**
+
+The IBM Bluemix garage team, the development team that developed the ADPQ prototype, has extensive experience designing mobile and web applications.
+
+***
+
+**3. Member(s) of the team have experience using automated testing frameworks**
+
+The IBM Bluemix garage team, the development team that developed the ADPQ prototype, has extensive experience using automated testing frameworks.    
+
+
+***
+
+**4. Member(s) of the team have experience with modern development and operations (DevOps) techniques like continuous integration and continuous deployment**
+
+The IBM Bluemix garage team, the development team that developed the ADPQ prototype, has extensive experience with DevOps techniques and using continuous integration and continuous deployment.  
+
+***
+
+**5. Member(s) of the team have experience securing digital services**
+
+The IBM Bluemix garage team, the development team that developed the ADPQ prototype, has members with experience with securing digital services.  
+
+***
+
+**6. A Federal contracting officer is on the internal team if a third party will be used for development work**
+
+The IBM team did not use a third party for any of the development work.  Since we did not use a third party we didn't have the equivalent of a federal contracting officer on the internal team who monitored third party work.  
+
+***
+
+**7. A Federal budget officer is on the internal team or is a partner**
+
+For the IBM prototype we did not have a federal budget officer as a member of our team.  As this prototype relates to the State of California's CMAS (California Multiple Award Schedules) contract, we do have contract support for work done under that agreement.  
+
+
+***
+
+**8. The appropriate privacy, civil liberties, and/or legal advisor for the department or agency is a partner**
+
+Each project undertaken by IBM involves the appropriate privacy, and / or legal advice to verify that projects are conducted with applicable laws, regulations related to the project.  For the prototype project, we engaged our Contracts team to review the procurement to verify that we had no exceptions to the Contract under which work will be performed, the State's CMAS Contract.  
+
+
+***
+
+
+
 
 
 
