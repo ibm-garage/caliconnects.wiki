@@ -9,5 +9,5 @@
 ***
 
 ___<p align="center">Maybe we include the video about___
-___<p align="center">[Garage and PLM Industries](https://www.youtube.com/watch?v=2v0Ur_w-lcI)___
-___<p align="center">[Garage Method](https://www.ibm.com/devops/method)___
+___<p align="center">[Click for video: Garage and PLM Industries](https://www.youtube.com/watch?v=2v0Ur_w-lcI)___
+___<p align="center">[Click for more information on the Garage Method](https://www.ibm.com/devops/method)___
