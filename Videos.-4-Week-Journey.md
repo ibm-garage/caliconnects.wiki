@@ -2,4 +2,4 @@
 
 [Week 1 - Inception](https://vimeo.com/206618976)
 
-[Weeks 2-3](https://vimeo.com/206620656)
+[Weeks 2-4](https://vimeo.com/206620656)
