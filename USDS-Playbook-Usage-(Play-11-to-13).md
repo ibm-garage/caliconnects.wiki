@@ -343,7 +343,7 @@ We are providing API access to the alerts Alan (the Admin) creates, and document
 
 All source codes are published in GitHub. 
 
-LISA:  the link will change (ask Savannah on the final link) 
+LISA:  the link will change (ask Savannah on the final link) (Posted note on SLACK noon central)
 
 ***
 
