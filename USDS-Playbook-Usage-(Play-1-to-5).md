@@ -680,7 +680,7 @@ Week 4- Finalize prototype and document. Complete 100 percent of documentation b
 
 **Play 5.Key Question 3 - What are the performance metrics defined in the contract (e.g., response time, system uptime, time period to address priority issues)?**
 
-The Prototype, Minimum Viable product did not include performance metrics.  Performance metrics would be identified if the prototype were accepted and a decision made to continue to build out the product.  For an application such as an emergency and non-emergency notification system, the system up time should be very high availability, response times would need to be very fast (e.g., < 3 seconds or less), and priority issues would need to be addressed in short time periods.  The specific metrics would be agreed upon with the users, estimates established as to the time required to incorporate the metrics and then built into the application.
+The Prototype, Minimum Viable Product did not include performance metrics.  Performance metrics would be identified if the prototype were accepted and a decision made to continue to build out the product.  For an application such as an emergency and non-emergency notification system, the system up time should be very high availability, response times would need to be very fast (e.g., < 3 seconds or less), and priority issues would need to be addressed in short time periods.  The specific metrics would be agreed upon with the users, estimates established as to the time required to incorporate the metrics and then built into the application.
 
 
 ***
