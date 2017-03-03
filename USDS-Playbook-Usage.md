@@ -84,7 +84,7 @@ We conducted usability and usefulness testing with the users during prototyping.
 ***
 
 
-**1. Who are your primary users?**
+**Play 1.Key Question 1 - Who are your primary users?**
 
 Our primary users are:  California Residents and State Officials (Administrators).
 
@@ -92,7 +92,7 @@ We created these two personas as the composites of what we learned based on inte
 
 ***
 
-**2. What user needs will this service address?**
+**Play 1.Key Question 2 - What user needs will this service address?**
 
 The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:
 
@@ -139,7 +139,7 @@ For Brenda:
 
 ***
 
-**3. Why does the user want or need this service?**
+**Play 1.Key Question 3 - Why does the user want or need this service?**
 
 We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our empathy map, it also represents a group of users or customer segment.  The four quadrants of the empathy map include what the customers say, think, feel, and do.  Each member of the team used sticky notes to identify their perspectives regarding the customer.  Then, the team grouped these into similar categories.
 
@@ -151,13 +151,13 @@ This user needs the service to subscribe to receive alerts from the state based,
 
 ***
 
-**4. Which people will have the most difficulty with the service?**
+**Play 1.Key Question 4 - Which people will have the most difficulty with the service?**
 
 Users who do not have access to a computer or a phone capable of receiving text messages, and users whose devices are offline would have the most difficulty with the service and would not be able to use the service.
 
 ***
 
-**5. Which research methods were used?**
+**Play 1.Key Question 5 - Which research methods were used?**
 
 A variety of research methods were used including  1) In person interviews 2) Surveys 3) Phone interviews with California County emergency management staff and residents.  We engaged users during the design and development of the prototype, and conducted usability and usefulness testing using a clickable prototype.  Using their feedback, we made ongoing adjustments to the prototype.
 
@@ -183,7 +183,7 @@ These methods map to the Garage process as follows:  Understand (1-3), Explore (
 
 ***
 
-**6. What were the key findings?**
+**Play 1.Key Question 6 - What were the key findings?**
 
 We interviewed users from both an administrative and resident perspective to solicit their understanding of what constitutes notifications, emergency & non-emergency, as well as their pain points and opportunities.
 
@@ -195,7 +195,7 @@ Our key findings:
 
 ***
 
-**7. How were the findings documented? Where can future team members access the documentation?**
+**Play 1.Key Question 7 - How were the findings documented? Where can future team members access the documentation?**
 
 We documented our findings in the following format:
 - videos and photos (e.g., of the interviews and workshops)
@@ -206,7 +206,7 @@ This information is posted in GitHub.
 
 ***
 
-**8. How often are you testing with real people?**
+**Play 1.Key Question 8 - How often are you testing with real people?**
 
 We performed the testing with real people during three weeks, once or twice a week.  We interviewed the IBM employee from a different business unit in IBM to get his feedback on our initial prototype, conducted usability testing from people on the street, and regularly have playbacks with manager of an emergency management center in a southern California County as well as with  the IBM employee.
 
@@ -271,7 +271,7 @@ How CA residents feel the safeness by using this system.
 
 ***
 
-**1. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?**
+**Play 2.Key Question 1 - What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?**
 
 From talking with users, we learned that public education is a big deal.  Based on our interview with a California County Emergency Management Center, we learned that some residents do not know who is sending the alerts or why they are receiving them (i.e. Amber alerts).  Many residents learn of emergency and non-emergency from radio, TV, and other news media.  Some users are willing to sign up / opt-in to receiving weather alerts, as well as sign up for MyHazards/Cal Fires apps that send Emergency and Non-Emergency alert.
 
@@ -280,7 +280,8 @@ Currently, the Admin user buys data from wireless telephone companies, receive d
 
 ***
 
-**2. Where are user pain points in the current way people accomplish the task?**
+
+**Play 2.Key Question 2 - Where are user pain points in the current way people accomplish the task?**
 
 For Brenda, the pain points are:
 
@@ -299,14 +300,16 @@ For Alan, the pain points are:
 
 ***
 
-**3. Where does this specific project fit into the larger way people currently obtain the service being offered?**
+
+**Play 2.Key Question 3 - Where does this specific project fit into the larger way people currently obtain the service being offered?**
 
 The state has multiple tools it uses to provide emergency and non-emergency notifications.  For example, EAS (Emergency Alert System), WEA/Wireless Emergency Alerts (IPAWs/Integrated Public Alert & Warning System), Radio, Web, and Phone.  In addition, specific agencies have their own custom tools.  This app is more about public education for resident the user and simplifying the send features for the admin user.  However, the tools the state is currently using are pretty sophisticated.
 
 
 ***
 
-**4. What metrics will best indicate how well the service is working for its users?**
+
+**Play 2.Key Question 4 - What metrics will best indicate how well the service is working for its users?**
 
 Defined metrics as follows (to be monitored after deployment) that would identify how well the service is meeting the user needs at each step.
 
@@ -388,7 +391,8 @@ We are using a Style Guide to keep a consistent language and design throughout t
 
 ***
 
-**1. What primary tasks are the user trying to accomplish?**
+
+**Play 3.Key Question 1 - What primary tasks are the user trying to accomplish?**
 
 We identified the primary tasks based on the personas:
 
@@ -399,27 +403,27 @@ We identified the primary tasks based on the personas:
 
 ***
 
-**2. Is the language as plain and universal as possible?**
+**Play 3.Key Question 2 - Is the language as plain and universal as possible?**
 
 We seek input of the language from the Usability testing and made the adjustment according to users' feedback.
 
 ***
 
-**3. What languages is your service offered in?**
+**Play 3.Key Question 3 - What languages is your service offered in?**
 
 Initially we are using English.  Other languages will be in future releases and prioritized based on demographics in the California population:  Chinese, Russian, Spanish, Vietnamese, Arabic, Armenian, Cambodian, Farsi, Hmong, Korean, Lao, and Tagalog.
 
 
 ***
 
-**4. If a user needs help while using the service, how do they go about getting it?**
+**Play 3.Key Question 4 - If a user needs help while using the service, how do they go about getting it?**
 
 The resident user will be able to send an email, if they have questions about the CaliConnect App.  We tested the help desk feature with users.  When we asked resident users how they would go about getting help, they clicked the "i" (information) icon that displayed on the page.
 
 
 ***
 
-**5. How does the service’s design visually relate to other government services?**
+**Play 3.Key Question 5 - How does the service’s design visually relate to other government services?**
 
 We are using the federal style guide applied to the State of CA brand guidelines to make the system feel like it belongs to State of CA.
 
@@ -496,57 +500,57 @@ Developers performed code reviews during the paired programming session.
 
 ***
 
-**1. How long did it take to ship the MVP? If it hasn't shipped yet, when will it?**
+**Play 4.Key Question 1 - How long did it take to ship the MVP? If it hasn't shipped yet, when will it?**
 
 The prototype was ready in 3 weeks.
 
 ***
 
-**2. How long does it take for a production deployment?**
+**Play 4.Key Question 2 - How long does it take for a production deployment?**
 
 Running test and deploying to Production using Cloud Foundry takes a few minutes.
 
 ***
 
-**3. How many days or weeks are in each iteration/sprint?**
+**Play 4.Key Question 3 - How many days or weeks are in each iteration/sprint?**
 
 We use XP (extreme programming), which is an Agile methodology.  We have daily deployments and IPMs (Iteration Planning Meetings) two times a week.  Therefore, we have new code reveals on a daily basis.
 
 ***
 
-**4. Which version control system is being used?**
+**Play 4.Key Question 4 - Which version control system is being used?**
 
 We are using Git, as the version control system.
 
 ***
 
-**5. How are bugs tracked and tickets issued? What tool is used?**
+**Play 4.Key Question 5 - How are bugs tracked and tickets issued? What tool is used?**
 
 The XP Agile methodology presumes bugs to be fixed immediately when tested, therefore we only track features in Trello, which is the tool for the product backlog.
 
 ***
 
-**6. How is the feature backlog managed? What tool is used?**
+**Play 4.Key Question 6 - How is the feature backlog managed? What tool is used?**
 
 We are using Trello tool, to manage the feature backlog, which are prioritized and groomed by Product Owner frequently.  The team provide status of each of the work item on the backlog accordingly.
 
 ***
 
-**7. How often do you review and reprioritize the feature and bug backlog?**
+**Play 4.Key Question 7 - How often do you review and reprioritize the feature and bug backlog?**
 
 Daily.  Product Owner will add to the backlog on a daily basis; either via accepting stories and/ or creating new stories.  In addition, the product owner is responsible for updating the backlog, and works with the lead developer to ensure prioritization is taking place on a daily basis, not just in the IPMs.  As a result, we don't have a bug backlog because the bugs have to be addressed immediately (product owner will decline stories in real-time, which the development team will fix asap).
 
 
 ***
 
-**8. How do you collect user feedback during development? How is that feedback used to improve the service?**
+**Play 4.Key Question 8 - How do you collect user feedback during development? How is that feedback used to improve the service?**
 
 We conduct usability tests on new wireframes and walk users through the prototype during our playbacks to get feedback from larger team and user testers who are California residents.  One of the testers is from within the company at IBM but work for different business unit (i.e., Podge lives in California and works for Watson Health, which is not our business unit, and he provides weekly feedback on the prototype).
 
 
 ***
 
-**9. At each stage of usability testing, which gaps were identified in addressing user needs?**
+**Play 4.Key Question 9 - At each stage of usability testing, which gaps were identified in addressing user needs?**
 
 We conducted a number of usability testing, with the following results:
 
@@ -640,7 +644,7 @@ Occasionally, IBM contracts include a transition of services period if IBM is as
 
 ***
 
-**1. What is the scope of the project? What are the key deliverables?**
+**Play 5.Key Question 1 - What is the scope of the project? What are the key deliverables?**
 
 The scope of the project was a working software prototype to address the requirements of the Request for Interest # CDT–ADPQ–0117 Pre-Qualified Vendor Pool for Digital Services – Agile Development.  IBM submitted the Working Prototype that demonstrates our agile software development capabilities; including a publicly-available URL to the prototype at the top of a README.md file located in the root directory of your repository.  IBM chose Prototype B as part of our response submission.   Prototype B Requirements including a working prototype will be an application that will allow California residents to establish and manage their profile and receive emergency and non-emergency notifications via email, Short Message Service (SMS), and/or push notification based on the location and contact information provided in their profile and/or the geo-location of their cellphone if they have opted in for this service. In addition, the working prototype will provide the authorized administrative users with the ability to publish notifications and track, and analyze and visualize related data. The working prototype does not need to implement any authentication or authorization against an external directory or authentication mechanism per the RFI.
 
@@ -659,7 +663,7 @@ Key deliverables:
 
 ***
 
-**2. What are the milestones? How frequent are they?**
+**Play 5.Key Question 2 - What are the milestones? How frequent are they?**
 
 Week 1 - Understand requirements of RFP. Define and scope problem.  Conduct a design thinking session. Reach out to potential resident and admin users and set-up meetings.
 
@@ -672,7 +676,7 @@ Week 4- Finalize prototype and document. Complete 100 percent of documentation b
 
 ***
 
-**3. What are the performance metrics defined in the contract (e.g., response time, system uptime, time period to address priority issues)?**
+**Play 5.Key Question 3 - What are the performance metrics defined in the contract (e.g., response time, system uptime, time period to address priority issues)?**
 
 The Prototype, Minimum Viable product did not include performance metrics.  Performance metrics would be identified if the prototype were accepted and a decision made to continue to build out the product.  For an application such as an emergency and non-emergency notification system, the system up time should be very high availability, response times would need to be very fast (e.g., < 3 seconds or less), and priority issues would need to be addressed in short time periods.  The specific metrics would be agreed upon with the users, estimates established as to the time required to incorporate the metrics and then built into the application.
 
@@ -724,21 +728,21 @@ For the prototype project we considered the product owner to be Marquis Cabrera 
 
 ***
 
-**1. Who is the product owner?**
+**Play 6.Key Question 1 - Who is the product owner?**
 
 Marquis Cabrera is the team Product Owner for the ADPQ Prototype.
 
 
 ***
 
-**2. What organizational changes have been made to ensure the product owner has sufficient authority over and support for the project?**
+**Play 6.Key Question 2 - What organizational changes have been made to ensure the product owner has sufficient authority over and support for the project?**
 
 To allow him to focus on the project, we put away his other commitments, co-located him with the development team, added Pier to the team to support with documentation.
 
 
 ***
 
-**3. What does it take for the product owner to add or remove a feature from the service?**
+**Play 6.Key Question 3 - What does it take for the product owner to add or remove a feature from the service?**
 
 The product owner uses Trello to add or remove a feature, and then prioritizes those changes.  If the developers have any questions, they can reach out to the product owner for clarification.  It is a seamless process.
 
@@ -904,14 +908,14 @@ Many of these technologies were conceived of more than five years ago but all ha
 
 ***
 
-**1. What is your development stack and why did you choose it?**
+**Play 8.Key Question 1 - What is your development stack and why did you choose it?**
 
 Stack is primarily on Ruby on Rails, with JQuery on the front end, which are open source and work really well with quick prototyping as well as strong with testing.
 
 
 ***
 
-**2. Which databases are you using and why did you choose them?**
+**Play 8.Key Question 2 - Which databases are you using and why did you choose them?**
 
 We are using PostGres, which is open source and well supported by the community.
 
@@ -921,7 +925,7 @@ We are using PostGres, which is open source and well supported by the community.
 
 ***
 
-**3. How long does it take for a new team member to start developing?**
+**Play 8.Key Question 3 - How long does it take for a new team member to start developing?**
 
 We are using Pair Programming at the Bluemix Garage, in which it allows new team members to start contributing within the first couple of days.
 
@@ -982,7 +986,7 @@ yyy
 
 ***
 
-**1. xxxx**
+**Play X.Key Question 1 - xxxx**
 
 yyy
 
