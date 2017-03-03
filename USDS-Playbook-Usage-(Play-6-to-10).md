@@ -51,7 +51,7 @@ Marquis Cabrera is the team Product Owner for the ADPQ Prototype.
 
 **Play 6.Key Question 2 - What organizational changes have been made to ensure the product owner has sufficient authority over and support for the project?**
 
-To allow him to focus on the project, we put away his other commitments, co-located him with the development team, and added Pier to the team to support with documentation.
+To allow him to focus on the project, we put away his other commitments, co-located him with the development team, and added Pier Dinan to the team to support with documentation.
 
 
 ***
