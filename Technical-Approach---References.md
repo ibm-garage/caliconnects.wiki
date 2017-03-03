@@ -45,7 +45,7 @@ Github repo is set up to document code commits.
 
 **f.    Used Swagger to document the RESTful API, and provided a link to the Swagger API;** 
 
-We are using this library (https://github.com/fotinakis/swagger-blocks) for the swagger documentation, which will generate the documentation for us.  Also we are using this library (https://github.com/d4be4st/swagger-ui_rails) to give us a URL to present that documentation.
+We are using this [library](https://github.com/fotinakis/swagger-blocks) for the swagger documentation, which will generate the documentation for us.  Also we are using this library (https://github.com/d4be4st/swagger-ui_rails) to give us a URL to present that documentation.
 
 **g.    Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0;**
 
