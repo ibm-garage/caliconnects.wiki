@@ -113,7 +113,7 @@ We are monitoring the service using the following tools: New Relic, Bluemix serv
 
 **Play 12.Checklist 2 - Monitor system performance in real-time (e.g. response time, latency, throughput, and error rates)**
 
-We are monitoring system performance using [New Relic](https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Metrics%20and%20Research/Metrics%20Report.pdf), Bluemix service, and ELK stack logging.
+We are monitoring system performance using [New Relic](https://newrelic.com/), Bluemix service, and ELK stack logging.
 
 ***
 
