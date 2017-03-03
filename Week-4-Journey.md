@@ -1,1 +1,6 @@
-![Intro Week 4](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/Journey-Week4.png)
+(https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/W4_title%20copy.jpg)
+(https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/W4-Intro.jpg)
+(https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Wk4a_Metrics.png)
+(https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Wk4b_playback1.jpg)
+(https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Wk4c_play2.jpg)
+(https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Wk4d_play3.jpg)
