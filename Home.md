@@ -1,4 +1,4 @@
-___<p align="center">![](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/general-images/Adobe_PDF_file_icon_32x32.png)[  Click here for Full Journey PDF](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/Playbook-images/CA-ADPQ-Journey)___
+___<p align="center">![](https://github.com/lisanibm/Test_ADPQ/blob/master/evidence/general-images/Adobe_PDF_file_icon_32x32.png)[  Click here for Full Journey PDF](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/CA%20ADPQ%20Journey%20Final.pdf)___
 
 ***
 
