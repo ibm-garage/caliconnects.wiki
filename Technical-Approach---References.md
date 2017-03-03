@@ -45,15 +45,15 @@ Github repo is set up to document code commits.
 
 **f.    Used Swagger to document the RESTful API, and provided a link to the Swagger API;** 
 
-We are using this [library](https://github.com/fotinakis/swagger-blocks) for the swagger documentation, which will generate the documentation for us.  Also we are using this library (https://github.com/d4be4st/swagger-ui_rails) to give us a URL to present that documentation.
+We are using this [library](https://github.com/fotinakis/swagger-blocks) for the swagger documentation, which will generate the documentation for us.  Also we are using this [library] (https://github.com/d4be4st/swagger-ui_rails) to give us a URL to present that documentation.
 
 **g.    Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0;**
 
-To comply with this requirement, we are using the guidelines from this checklist: http://webaim.org/standards/508/checklist , as well as the IBM FED community’s a11y field guide. 
+To comply with this requirement, we are using the guidelines from this [checklist](http://webaim.org/standards/508/checklist) , as well as the IBM FED community’s a11y field guide. 
 
 **h.    Created or used a design style guide and/or a pattern library;** 
 
-We created a design style guide (https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Prototype Design/Prototype_Style_Guide.pdf), and use Web Design Standards ( https://github.com/18F/web-design-standards ) and https://github.com/thoughtbot/bourbon and have already integrated these libraries into the code base. 
+We created a [design style guide](https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Prototype Design/Prototype_Style_Guide.pdf), and use [Web Design Standards]( https://github.com/18F/web-design-standards ) and https://github.com/thoughtbot/bourbon and have already integrated these libraries into the code base. 
 
 **i.    Performed usability tests with people;** 
 
