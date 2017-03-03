@@ -206,8 +206,7 @@ We have set up new relic, Bluemix service, ELK stack logging, and the Bluemix au
 
 ***
 
-**Play 12.Key Question 4 - What is the targeted average response time for your service? What percent of requests take more than 1 second, 2 seconds, 4 seconds, and 8 seconds?
-**
+**Play 12.Key Question 4 - What is the targeted average response time for your service? What percent of requests take more than 1 second, 2 seconds, 4 seconds, and 8 seconds?**
 
 We use new relic tool that can provide the average response time for the service.  Theoretically we could define the targeted average response time for the service requests when deploying the system in production.
 
