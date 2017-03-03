@@ -1,5 +1,4 @@
 ![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/W4_title%20copy.jpg)
-![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-images/W4_title%20copy.jpg)
 ![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/W4-Intro.jpg)
 ![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/W4-Intro.jpg)
 ![](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/W4-Intro.jpg)
