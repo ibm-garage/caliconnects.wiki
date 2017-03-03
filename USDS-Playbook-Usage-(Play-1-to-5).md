@@ -143,7 +143,7 @@ For Brenda:
 
 **Play 1.Key Question 3 - Why does the user want or need this service?**
 
-We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our [empathy map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/EmpathyMap_Brenda.JPG), it also represents a group of users or customer segment.  The four quadrants on the empathy map include what the customers says, thinks, feels and does.  Each member of their team used sticky notes to identify their perspectives regarding the customer.  Then, the team group these into similar categories.  
+We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our [empathy map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG), it also represents a group of users or customer segment.  The four quadrants on the empathy map include what the customers says, thinks, feels and does.  Each member of their team used sticky notes to identify their perspectives regarding the customer.  Then, the team group these into similar categories.  
 
 For Alan:
 This user needs the service to publish concise event based alerts to engage California residents and continuously improve communication for safety and awareness.
