@@ -53,7 +53,7 @@ To comply with this requirement, we are using the guidelines from this checklist
 
 **h.    Created or used a design style guide and/or a pattern library;** 
 
-We created a design style guide (https://ibm.box.com/s/fq8hwgcl2ikratctd5wo70b2z44rxzkt), and use Web Design Standards ( https://github.com/18F/web-design-standards ) and https://github.com/thoughtbot/bourbon and have already integrated these libraries into the code base. 
+We created a design style guide (https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Prototype Design/Prototype_Style_Guide.pdf), and use Web Design Standards ( https://github.com/18F/web-design-standards ) and https://github.com/thoughtbot/bourbon and have already integrated these libraries into the code base. 
 
 **i.    Performed usability tests with people;** 
 
