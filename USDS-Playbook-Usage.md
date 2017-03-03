@@ -940,125 +940,126 @@ We are using Pair Programming at the Bluemix Garage, in which it allows new team
 
 ***
 
-**1. Resources are provisioned on demand**
+**Play 9.Checklist 1 - Resources are provisioned on demand**
 
 yyy
 
 ***
 
-**2. xxxx**
+**Play 9.Checklist 2 - XYZ**
 
 yyy
 
 ***
 
-**3. xxxx**
+**Play 9.Checklist 3 - XYZ**
 
 yyy
 
 ***
 
-**4. xxxx**
+**Play 9.Checklist 4 - XYZ**
 
 yyy
 
 ***
 
-**5. xxxx**
+**Play 9.Checklist 5 - XYZ**
 
 yyy
 
 ***
 
-**6. xxxx**
+**Play 9.Checklist 6 - XYZ**
 
 yyy
 
 ***
 
-**7. xxxx**
+**Play 9.Checklist 7 - XYZ**
 
 yyy
 
 ***
+
+**Play 9.Checklist 8 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 9 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 10 - XYZ**
+
+yyy
+
+***
+
 
 ### KEY QUESTION
 
 ***
 
-**Play X.Key Question 1 - xxxx**
+**Play 9.Key Question 1 - xxxx**
 
 yyy
 
 ***
 
-**2. xxxx**
+**Play 9.Key Question 2 - xxxx**
 
 yyy
 
 ***
 
-**3. xxxx**
+**Play 9.Key Question 3 - xxxx**
 
 yyy
 
 ***
 
-**4. xxxx**
+**Play 9.Key Question 4 - xxxx**
 
 yyy
 
 ***
 
-**5. xxxx**
+**Play 9.Key Question 5 - xxxx**
 
 yyy
 
 ***
 
-**6. xxxx**
+**Play 9.Key Question 6 - xxxx**
 
 yyy
 
 ***
 
-**7. xxxx**
+**Play 9.Key Question 7 - xxxx**
 
 yyy
 
 ***
 
-**8. xxxx**
+**Play 9.Key Question 8 - xxxx**
 
 yyy
 
 ***
 
-**9. xxxx**
+**Play 9.Key Question 9 - xxxx**
 
 yyy
 
 ***
 
-**10. xxxx**
-
-yyy
-
-***
-
-**11. xxxx**
-
-yyy
-
-***
-
-**12. xxxx**
-
-yyy
-
-***
-
-**13. xxxx**
+**Play 9.Key Question 10 - xxxx**
 
 yyy
 
@@ -1066,94 +1067,136 @@ yyy
 
 
 
-## Play #: ABC
+
+## Play ###: ABC
+
+### CHECKLIST
 
 ***
 
-**1. xxxx**
+**Play 9.Checklist 1 - XYZ**
 
 yyy
 
 ***
 
-**2. xxxx**
+**Play 9.Checklist 2 - XYZ**
 
 yyy
 
 ***
 
-**3. xxxx**
+**Play 9.Checklist 3 - XYZ**
 
 yyy
 
 ***
 
-**4. xxxx**
+**Play 9.Checklist 4 - XYZ**
 
 yyy
 
 ***
 
-**5. xxxx**
+**Play 9.Checklist 5 - XYZ**
 
 yyy
 
 ***
 
-**6. xxxx**
+**Play 9.Checklist 6 - XYZ**
 
 yyy
 
 ***
 
-**7. xxxx**
+**Play 9.Checklist 7 - XYZ**
 
 yyy
 
 ***
+
+**Play 9.Checklist 8 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 9 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 10 - XYZ**
+
+yyy
+
+***
+
 
 ### KEY QUESTION
 
 ***
 
-**1. xxxx**
+**Play 9.Key Question 1 - xxxx**
 
 yyy
 
 ***
 
-**2. xxxx**
+**Play 9.Key Question 2 - xxxx**
 
 yyy
 
 ***
 
-**3. xxxx**
+**Play 9.Key Question 3 - xxxx**
 
 yyy
 
 ***
 
-**4. xxxx**
+**Play 9.Key Question 4 - xxxx**
 
 yyy
 
 ***
 
-**5. xxxx**
+**Play 9.Key Question 5 - xxxx**
 
 yyy
 
 ***
 
-**6. xxxx**
+**Play 9.Key Question 6 - xxxx**
 
 yyy
 
 ***
 
-**7. xxxx**
+**Play 9.Key Question 7 - xxxx**
 
 yyy
 
 ***
+
+**Play 9.Key Question 8 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 9 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 10 - xxxx**
+
+yyy
+
+***
+
+
