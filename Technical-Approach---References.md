@@ -81,30 +81,26 @@ We deployed the prototype on IBM Bluemix (Platform as a Service) built on Cloud 
         
 This will be provided by the rspec/capybara libraries. The test framework is already setup and integrated with the ci pipeline, with an example spec located in the spec directory.
 
-**o.    Developed automated security tests for their code**
-        
-Capybara has been set up to provide security testing related to user authorization/authentication, and the Application Security on Cloud Bluemix service has also been set up to run scans for major security vulnerabilities.
-
-**p.    Setup or used a continuous integration system to automate the running of tests and continuously deployed their code to their IaaS or PaaS provider;** 
+**o.    Setup or used a continuous integration system to automate the running of tests and continuously deployed their code to their IaaS or PaaS provider;** 
         
 We have the Bluemix pipeline service set up, with the typical 3 stages (build/test/deploy) set up for both the staging and master environments (Note that the Bluemix pipeline is built on top of Jenkins, which is an open source technology)
 
-**q.    Setup or used configuration management;**
+**p.    Setup or used configuration management;**
         
 We are using three services to manage our application environment: the dotenv ruby gem, cloud foundry’s vcap services, and ruby’s gemfile.
 
-**r.    Setup or used continuous monitoring;** 
+**q.    Setup or used continuous monitoring;** 
         
 We use the new relic, Bluemix service, ELK stack logging, and the Bluemix autoscale service, which are all set up already. 
 
-**s.    Deployed their software in a Docker container (i.e., utilized operating-system-level virtualization);** 
+**r.    Deployed their software in a Docker container (i.e., utilized operating-system-level virtualization);** 
         
 Docker container is setup for development environment, whereas production environment is in Cloud Foundry container. 
 
-**t.    Provided sufficient documentation to install and run their prototype on another machine**
+**s.    Provided sufficient documentation to install and run their prototype on another machine**
         
 Refer to the setup instructions in Readme.
 
-**u.    Prototype and underlying platforms used to create and run the prototype are openly licensed and free of charge.** 
+**t.    Prototype and underlying platforms used to create and run the prototype are openly licensed and free of charge.** 
         
 Most everything we are using aside from Bluemix itself, is free and open source. 
