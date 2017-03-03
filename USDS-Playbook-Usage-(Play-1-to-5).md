@@ -57,7 +57,7 @@ We used clickable prototypes to test and validate [design](https://github.com/ib
 
 **Play 1.Checklist 4 - Document the findings about user goals, needs, behaviors, and preferences**
 
-We posted our findings about user goals, needs, behaviors and preferences on the Github project repository.
+We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufpasuyyc41f5r78qwn https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), needs, behaviors and preferences on the Github project repository. 
 
 ***
 
