@@ -40,6 +40,7 @@ We applied a design thinking methodology to understand the users’ needs and go
 8. MVP (Minimum viable product) Definition
 
 Understand (1-3), Explore (4), and Define (5-8).
+These methods map to the Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
 ***
 
@@ -103,7 +104,7 @@ This user's needs include the ability to control the alerts that she receives, p
 
 
 
-Based on the prioritization, our prototype MVP is as follows (other features will be for the future releases):_
+Based on the prioritization, our prototype MVP is as follows (other features will be for the future releases):
 
 For Alan:
 
@@ -281,11 +282,11 @@ Currently, the Admin user buys data from wireless telephone companies, receive d
 
 **2. Where are user pain points in the current way people accomplish the task?**
 
-For Brenda, the pain points are:_
+For Brenda, the pain points are:
 
 - Need better education on the state alert/notification system.  For example, currently there is a Federal system to send alert/notification through IPAWS (integrated Public Alert and Warning System) for AMBER alert.  However, many users are not aware of what AMBER alert is, why it was sent, and who sent it.  Also, it is not clear what steps that need to be taken upon receiving alert.
 
-_For Alan, the pain points are:
+For Alan, the pain points are:
 
 - Current process of notifications could be simpler
 
@@ -359,7 +360,7 @@ For User 2 (Alan), we use sidebar navigation to help them understand where they 
 
 **4. Follow accessibility best practices to ensure all people can use the service**
 
-We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository
+We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository.
 
 
 ***
@@ -548,7 +549,7 @@ We conduct usability tests on new wireframes and walk users through the prototyp
 
 **9. At each stage of usability testing, which gaps were identified in addressing user needs?**
 
-We conducted a number of usability testing, with the following results:_
+We conducted a number of usability testing, with the following results:
 
 User Test 1 (Podge)
 
@@ -726,21 +727,21 @@ For the prototype project we considered the product owner to be Marquis Cabrera 
 
 **1. Who is the product owner?**
 
-_Marquis Cabrera is the team Product Owner for the ADPQ Prototype._
+Marquis Cabrera is the team Product Owner for the ADPQ Prototype.
 
 
 ***
 
 **2. What organizational changes have been made to ensure the product owner has sufficient authority over and support for the project?**
 
-_To allow him to focus on the project, we put away his other commitments, co-located him with the development team, added Pier to the team to support with documentation._
+To allow him to focus on the project, we put away his other commitments, co-located him with the development team, added Pier to the team to support with documentation.
 
 
 ***
 
 **3. What does it take for the product owner to add or remove a feature from the service?**
 
-_The product owner uses Trello to add or remove a feature, and then prioritizes those changes.  If the developers have any questions, they can reach out to the product owner for clarification.  It is a seamless process._
+The product owner uses Trello to add or remove a feature, and then prioritizes those changes.  If the developers have any questions, they can reach out to the product owner for clarification.  It is a seamless process.
 
 ***
 
