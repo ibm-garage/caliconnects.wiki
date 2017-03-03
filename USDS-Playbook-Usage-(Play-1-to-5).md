@@ -110,7 +110,7 @@ We created these two personas as the composites of what we learned based on inte
 [Persona 1 is "Alan"](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Alan_Admin_Personna.jpg) the System Administrator:
 This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.).
 
-[Persona 2 is "Brenda"] (https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Brenda_CA_Personna.jpg) , a California resident.  
+[Persona 2 is "Brenda"] (https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Brenda_CA_Personna.jpg), a California resident.  
 
 Based on the prioritization, our prototype MVP is as follows (other features will be for the future releases):
 
@@ -149,7 +149,7 @@ For Brenda:
 
 **Play 1.Key Question 3 - Why does the user want or need this service?**
 
-We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our empathy map, it also represents a group of users or customer segment.  The four quadrants of the empathy map include what the customers say, think, feel, and do.  Each member of the team used sticky notes to identify their perspectives regarding the customer.  Then, the team grouped these into similar categories.
+We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our [empathy map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/EmpathyMap_Brenda.JPG), it also represents a group of users or customer segment.  The four quadrants on the empathy map include what the customers says, thinks, feels and does.  Each member of their team used sticky notes to identify their perspectives regarding the customer.  Then, the team group these into similar categories.  
 
 For Alan:
 This user needs the service to publish concise event based alerts to engage California residents and continuously improve communication for safety and awareness.
@@ -207,8 +207,23 @@ Our key findings:
 
 We documented our findings in the following format:
 - videos and photos (e.g., of the interviews and workshops)
-- notes and reporting from the conversation with the California County rep
-- links (e.g., websites, survey, and the survey results)
+
+Videos
+[Video NAME](https://ibm.box.com/s/ehxghlj07b2fyuory9s1ij1cap5lc42w)
+
+[Video NAME](https://ibm.box.com/s/adh1gwzc4u69wdxgi4s1tlwed9zkbjub)
+
+[Video NAME](https://ibm.box.com/s/iz286xfodjtiba5w540r8co2rhxy5rs6)
+
+Photos of Interviewees [Photo 1](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User_Testing_a), [Photo 2](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User_Testing_b), [Photo 3](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User_Testing_c),
+
+- notes and reporting from the conversation with the [California County rep](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User%20Test_Admin_Ventura_County_Notes.pdf)
+
+- links (e.g., of the survey and the survey results)
+
+Survey [Video](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Metrics%20and%20Research/CA_Emergency_AlertSystem_Survey_Video.mp4) and [PDF] (https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Metrics%20and%20Research/CA_Emergency_AlertSystem_Survey.pdf)
+
+[Survey Results](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Metrics%20and%20Research/CA_Emergency_AlertSystem_Survey.pdf)
 
 All documentation was posted in GitHub.
 
@@ -240,17 +255,17 @@ The administrative interaction with the system is through the log-in to the syst
 
 **Play 2.Checklist 2 - Identify pain points in the current way users interact with the service, and prioritize these according to user needs**
 
-The users pain points that we identified are based on our interviews with the users, the Empathy Maps and Vision Statements through our persona Brenda (the resident), and Alan (the administrator).
+The users pain points are based on our interviews with the users, the [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG), and Vision Statements [Brenda](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_VisionStatement_Brenda.JPG) and [Alan]( https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Alan.JPG) for the personas.
 
-For Brenda, the pain points are:
-- Need better education on the state alert/notification system.  For example, currently there is a Federal system to send alert/notification through IPAWS (integrated Public Alert and Warning System) for AMBER alert.  However, many users are not aware of what AMBER alert is, why it was sent, and who sent it.  Also, it is not clear what steps that need to be taken upon receiving alert.
+[For Brenda,](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Brenda_CA_Personna.jpg) and the pain points are:
+- Need better education on the state alert/notification system.  For example, many users are not aware of what an AMBER alert is, why it was sent, or who sent it.  Also, it is not clear what steps need to be taken upon receiving the alert.
 
-For Alan, the pain points are:
-- Current process of notifications could be simpler
-- Number of character limit on the text message, means shorter message may not be as clear as longer ones
-- Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)
-- Time consuming when analyzing penetration rate, since some phone numbers are unreachable
-
+[For Alan,](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Alan_Admin_Personna.jpg)
+the pain points are:
+- Current notification process is complicated
+- Character limit on the text messages can impact the clarity of the message
+- Text messages for mobile phone may be truncated, or may be delivered out of order (as the messages are broken down by the cellular provider)
+- Analyzing penetration rate is time consuming due to the unreachable phone numbers 
 
 ***
 
