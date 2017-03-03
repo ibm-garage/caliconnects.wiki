@@ -8,6 +8,6 @@
 
 ***
 
-Maybe we include the video about [Garage and PLM Industries here?](https://www.youtube.com/watch?v=2v0Ur_w-lcI)
-
-[Garage Method](https://www.ibm.com/devops/method)
+___<p align="center">Maybe we include the video about___
+___<p align="center">[Garage and PLM Industries here?](https://www.youtube.com/watch?v=2v0Ur_w-lcI)___
+___<p align="center">[Garage Method](https://www.ibm.com/devops/method)___
