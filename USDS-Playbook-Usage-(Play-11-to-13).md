@@ -302,45 +302,53 @@ Not applicable at this time, since we are using government datasets, i.e., not p
 
 ***
 
-**Play 13.Checklist 3 - XYZ**
+**Play 13.Checklist 3 - Ensure that data from the service is explicitly in the public domain, and that rights are waived globally via an international public domain dedication, such as the “Creative Commons Zero” waiver**
 
-yyy
+Not applicable in prototype phase, since we are not providing a dataset.
 
-***
-
-**Play 13.Checklist 4 - XYZ**
-
-yyy
 
 ***
 
-**Play 13.Checklist 5 - XYZ**
+**Play 13.Checklist 4 - Catalog data in the agency’s enterprise data inventory and add any public datasets to the agency’s public data listing**
 
-yyy
-
-***
-
-**Play 13.Checklist 6 - XYZ**
-
-yyy
+We did not catalog any data in any agency's enterprise data inventory as part of the prototype application.  Therefore, it was also not necessary to add any public datasets to the agency's public data listing.  If this application were authorized by a government organization to be used in production, there likely would be a number of enterprise data sets that would be used and could be added to the agency's public data listing.  For example, the California Open Data Portal contains a variety of data sets available to the public (https://data.ca.gov/) categorized by function (e.g., buildings, economy and demographics, fleet and transportation) as well as by organization (e.g., Office of Environmental Health Hazards, and California Environmental Protection Agency).
 
 ***
 
-**Play 13.Checklist 7 - XYZ**
+**Play 13.Checklist 5 - Ensure that we maintain the rights to all data developed by third parties in a manner that is releasable and reusable at no cost to the public**
 
-yyy
+This is not applicable to the prototype.  
 
-***
+For any third party, including but not limited to apps, we could require that the data be shared publicly, if compensated or otherwise.
 
-**Play 13.Checklist 8 - XYZ**
-
-yyy
 
 ***
 
-**Play 13.Checklist 9 - XYZ**
+**Play 13.Checklist 6 - Ensure that we maintain contractual rights to all custom software developed by third parties in a manner that is publishable and reusable at no cost**
 
-yyy
+This is not applicable to the prototype as we did not obtain any custom software developed by third parties.  
+
+As part of the prototype, IBM created the source code, it is open for public use on GitHub and reusable at no cost.  
+
+
+***
+
+**Play 13.Checklist 7 - When appropriate, create an API for third parties and internal users to interact with the service directly**
+
+We are providing API access to the alerts Alan (the Admin) creates, and documenting this with Swagger (an open source framework to design, build, document, and consume APIs).
+
+
+***
+
+**Play 13.Checklist 8 - When appropriate, publish source code of projects or components online**
+
+All source codes are published in GitHub.  
+
+***
+
+**Play 13.Checklist 9 - When appropriate, share your development process and progress publicly**
+
+We are using the Twitter hashtag "#adpqrefresh" to  provide information about our development process and progress publicly available.  We have created videos posted on YouTube and provided the committed files in GitHub.  
 
 ***
 
@@ -350,33 +358,41 @@ yyy
 
 ***
 
-**Play 13.Key Question 1 - xxxx**
+**Play 13.Key Question 1 - How are you collecting user feedback for bugs and issues?**
 
-yyy
+In general, the prototyping team used a variety of methods for collecting user feedback including from the interviews, surveys, participation in design sessions, usability testing, and response to user tests.
 
-***
+For any issues we collected from the users, we create new stories or chores/tasks on our Product Backlog in Trello (the tool to manage stories and tasks)
 
-**Play 13.Key Question 2 - xxxx**
-
-yyy
+With respect to software bugs, we fix those immediately until unit test pass 100%.  We are using XP (Extreme Programming) Agile method, where developers do pair-programming (i.e., check each other's code), and write test scripts for fail scenarios.  The tests will run automatically during the build, and the build cannot be released until the bugs are fixed (in other words, the build must pass a series of verification tests to be in a good state).
 
 ***
 
-**Play 13.Key Question 3 - xxxx**
+**Play 13.Key Question 2 - If there is an API, what capabilities does it provide? Who uses it? How is it documented**
 
-yyy
+We are providing API access to the alerts, and it is documented through Swagger (an open source framework that helps in the design, build, document, and consume APIs).
 
-***
-
-**Play 13.Key Question 4 - xxxx**
-
-yyy
 
 ***
 
-**Play 13.Key Question 5 - xxxx**
+**Play 13.Key Question 3 - If the codebase has not been released under an open source license, explain why.**
 
-yyy
+All of our project work/code is released under the Apache 2 open source license.
+
+
+***
+
+**Play 13.Key Question 4 - What components are made available to the public as open source?**
+
+Entire source code repository is available to the public on GitHub.
+
+
+***
+
+**Play 13.Key Question 5 - What datasets are made available to the public?**
+
+We are not making any datasets available as part of the publication of the prototype.  
+
 
 ***
 
