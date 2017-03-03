@@ -1,4 +1,4 @@
-[Go to Play 1 - 8](ibm.com)
+[Go to Play 1 - 8](https://github.com/ibmbluemixgarage/shiny-fawn/wiki/USDS-Playbook-Usage-%28Play-1-to-8%29)
 
 ## Play 9: Deploy in a flexible hosting environment
 
@@ -266,4 +266,4 @@ yyy
 ***
 
 
-
+[Go to Play 1 - 8](https://github.com/ibmbluemixgarage/shiny-fawn/wiki/USDS-Playbook-Usage-%28Play-1-to-8%29)
