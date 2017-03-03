@@ -68,7 +68,7 @@ We had weekly playbacks to share with the larger team how the working prototype 
 
 We shared our notes with the Ventura County program manager who was a user, as well.   Also, the team was very direct with each other if something needed to be addressed immediately. 
 
-Create a prioritized list of tasks the user is trying to accomplish, also known as [“user stores”](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Backlog_Epics.JPG) were created in Trello, and were prioritized during [backlog](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/Product_Backlog.pdf) grooming with the Product Owner.
+Create a prioritized list of tasks the user is trying to accomplish, also known as [“user stores”](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Backlog_Epics.JPG) were created in Trello, and were prioritized during [backlog](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Metrics%20and%20Research/Product_Backlog.pdf) grooming with the Product Owner.
 
 
 ***
