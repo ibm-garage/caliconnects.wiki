@@ -395,7 +395,7 @@ Users are able to complete process (sign up) at a later time.
 
 We used [conversational UI](https://www.fastcodesign.com/3058546/conversational-interfaces-explained), that is easy to understand, to guide the users through the process (sign up).
 
-The first release will be in English only, and future release could be included in other [languages](https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Metrics%20and%20Research/Future_languages_in_Trello.jpg) prioritized by the demographics associated with the California population.  
+The first release will be in English only, and future release could be included in other [languages](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Metrics%20and%20Research/Future_languages_in_Trello.jpg) prioritized by the demographics associated with the California population.  
 
 ***
 
