@@ -205,7 +205,7 @@ We documented our findings in the following format:
 Videos
  https://vimeo.com/206621709
 
-Photos of Interviewees [Photo 1](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User_Testing_a), [Photo 2](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User_Testing_b), [Photo 3](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User_Testing_c),
+Photos of Interviewees [Photo 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Prototype%20Testing/Usability_Testing_a.JPG), [Photo 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Prototype%20Testing/Usability_Testing_b.JPG), [Photo 3](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Prototype%20Testing/Usability_Testing_c.JPG),
 
 - notes and reporting from the conversation with the [California County rep](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User%20Test_Admin_Ventura_County_Notes.pdf)
 
