@@ -470,7 +470,7 @@ We performed build and deploy daily, and did the usability testing (within the t
 
 **Play 4.Checklist 3 - Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
 
-The team ran daily standups, and used [collaboration tools](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Tools.jpg), such as [Slack](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Slack.png), [Sametime](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Sametime.jpg) and [Box]( https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Box.jpg)
+The team ran daily standups, and used [collaboration tools](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Tools.jpg), such as [Slack](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Slack.jpg), [Sametime](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Sametime.jpg) and [Box](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Box.jpg)
 
 ***
 
