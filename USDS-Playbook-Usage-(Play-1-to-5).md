@@ -1,8 +1,3 @@
-### (Delete note before final) NOTE TO TEAM - the links will not work until we push to the final GitHub
-
-***
-
-
 ## Play 1: Understand What People Need
 
 ### CHECKLIST
