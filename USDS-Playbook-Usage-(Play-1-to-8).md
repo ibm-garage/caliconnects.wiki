@@ -1,3 +1,6 @@
+[Go to Play 9 - 13](https://github.com/ibmbluemixgarage/shiny-fawn/wiki/USDS-Playbook-Usage-%28Play-9-to-13%29)
+
+
 ## Play 1: Understand What People Need
 
 ### CHECKLIST
