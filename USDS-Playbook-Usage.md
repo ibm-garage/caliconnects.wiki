@@ -4,7 +4,7 @@
 
 ***
 
-**1. Early in the project, spend time with current and prospective users of the service**
+****Play 1-Checklist 1.** Early in the project, spend time with current and prospective users of the service**
 
 We started interviewing with prospective users early in the project by conducting interviews with various user groups in California.
 Group 1 - The ADPQ prototype team's own experience was our starting point.  After we discussed the application and potential needs, we then contacted other users.
@@ -19,7 +19,7 @@ Group 5 - We interviewed a manager of an emergency management center in a southe
 
 ***
 
-**2. Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
+****Play 1-Checklist 2.** Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
 
 We applied a design thinking methodology to understand the users’ needs and goals, behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops using the following methods:
 
