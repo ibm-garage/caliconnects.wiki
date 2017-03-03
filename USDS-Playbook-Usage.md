@@ -930,7 +930,6 @@ We are using Pair Programming at the Bluemix Garage, in which it allows new team
 ***
 
 
-
 ## Play 9: Deploy in a flexible hosting environment
 
 ### CHECKLIST
