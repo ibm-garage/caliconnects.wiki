@@ -270,8 +270,7 @@ We use InVision tool for A/B testing. (https://www.invisionapp.com/)
 
 ***
 
-**Play 12.Key Question 13 - How do you measure customer satisfaction?
-**
+**Play 12.Key Question 13 - How do you measure customer satisfaction?**
 
 We conducted usability and usefulness testing with the users, interviews them and solicit their feedback to understand what worked and what could be improved on the next builds.
 
