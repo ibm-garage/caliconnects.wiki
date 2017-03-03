@@ -8,5 +8,5 @@
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1m-stories.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1n-storyboard.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1o-wireframe=exercise.jpg)
-![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1p-assumptionsa.jpg)
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1p-assumptions-a.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1q-risks.jpg)
