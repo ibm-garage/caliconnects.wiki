@@ -290,11 +290,11 @@ For Alan, the pain points are:
 
 - Current process of notifications could be simpler
 
-- # of character limit on the text message, means shorter message may not be as clear as longer ones
+- Number of character limit on the text message, means shorter message may not be as clear as longer ones
 
 - Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)
 
-- Time consuming when analyzing penetration rate, since some #s are unreachable due to landlines, which have to be removed
+- Time consuming when analyzing penetration rate, since some #s are unreachable
 
 
 ***
