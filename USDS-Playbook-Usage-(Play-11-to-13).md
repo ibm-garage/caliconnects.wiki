@@ -337,9 +337,7 @@ We are providing API access to the alerts Alan (the Admin) creates, and document
 
 **Play 13.Checklist 8 - When appropriate, publish source code of projects or components online**
 
-All source codes are published in GitHub. 
-
-LISA:  the link will change (ask Savannah on the final link) (Posted note on SLACK noon central)
+All source codes are published in [GitHub](https://github.com/ibmbluemixgarage/caliconnects). 
 
 ***
 
