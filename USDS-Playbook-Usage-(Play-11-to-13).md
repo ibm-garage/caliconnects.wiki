@@ -29,7 +29,7 @@ As part of the production deployment of the notification application, the projec
 
 **Play 11.Checklist 4 - Consider whether the user should be able to access, delete, or remove their information from the service**
 
-The user will be able to add, modify, or delete information from the service.  We have Manage Profile feature for the users, who can access and edit/change their profiles.  Delete account feature from the service will be added into the future release.
+The user will be able to add, modify, or delete information from the service.  We have Manage Profile feature for the users, who can access and edit/change their profiles.  Users can also cancel their account.
 
 
 ***
