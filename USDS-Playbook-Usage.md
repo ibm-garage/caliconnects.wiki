@@ -851,13 +851,219 @@ Each project undertaken by IBM involves the appropriate privacy, and / or legal 
 ***
 
 
-
-
-
-
-## Play #: Abc
+## Play 8: Choose a modern technology stack
 
 ### CHECKLIST
+
+***
+
+**1. Choose software frameworks that are commonly used by private-sector companies creating similar services**
+
+We used a software framework, Ruby on Rails, and used GitHub as the project repository.  This is a commonly used framework by private sector companies that create similar services.  As an example, demonstrating support of this framework, there were 34,000 likes for the Ruby website as of 21-Feb-2017.
+
+***
+
+**2. Whenever possible, ensure that software can be deployed on a variety of commodity hardware types**
+
+The software is deployed on a portable Docker container for portable development.  As well as in Production in Cloud Foundry container, and can be deployed to any Cloud Foundry installation (not just Bluemix).
+
+
+***
+
+**3. Ensure that each project has clear, understandable instructions for setting up a local development environment, and that team members can be quickly added or removed from projects**
+
+We posted the local development set up instruction in GitHub.  
+We also use team members on demand, and have released or added members as needed quickly.
+
+
+***
+
+**4. Consider open source software solutions at every layer of the stack**
+
+We are using the following open-source technologies:
+- ruby rails
+- postgres
+- rspec
+- devise 
+- capybara
+- docker
+- bourbon and neat
+- us web standards
+- jquery
+- bundler
+- dotenv
+- swagger ui
+- cloud foundry
+
+Many of these technologies were conceived of more than five years ago but all have had major releases within five years.  We are using the latest version of these technologies.
+
+***
+
+
+
+### KEY QUESTION
+
+***
+
+**1. What is your development stack and why did you choose it?**
+
+Stack is primarily on Ruby on Rails, with JQuery on the front end, which are open source and work really well with quick prototyping as well as strong with testing.
+
+
+***
+
+**2. Which databases are you using and why did you choose them?**
+
+We are using PostGres, which is open source and well supported by the community.
+
+***
+
+
+
+***
+
+**3. How long does it take for a new team member to start developing?**
+
+We are using Pair Programming at the Bluemix Garage, in which it allows new team members to start contributing within the first couple of days.
+
+
+***
+
+
+
+## Play 9: Deploy in a flexible hosting environment
+
+### CHECKLIST
+
+***
+
+**1. Resources are provisioned on demand**
+
+yyy
+
+***
+
+**2. xxxx**
+
+yyy
+
+***
+
+**3. xxxx**
+
+yyy
+
+***
+
+**4. xxxx**
+
+yyy
+
+***
+
+**5. xxxx**
+
+yyy
+
+***
+
+**6. xxxx**
+
+yyy
+
+***
+
+**7. xxxx**
+
+yyy
+
+***
+
+### KEY QUESTION
+
+***
+
+**1. xxxx**
+
+yyy
+
+***
+
+**2. xxxx**
+
+yyy
+
+***
+
+**3. xxxx**
+
+yyy
+
+***
+
+**4. xxxx**
+
+yyy
+
+***
+
+**5. xxxx**
+
+yyy
+
+***
+
+**6. xxxx**
+
+yyy
+
+***
+
+**7. xxxx**
+
+yyy
+
+***
+
+**8. xxxx**
+
+yyy
+
+***
+
+**9. xxxx**
+
+yyy
+
+***
+
+**10. xxxx**
+
+yyy
+
+***
+
+**11. xxxx**
+
+yyy
+
+***
+
+**12. xxxx**
+
+yyy
+
+***
+
+**13. xxxx**
+
+yyy
+
+***
+
+
+
+## Play #: ABC
 
 ***
 
