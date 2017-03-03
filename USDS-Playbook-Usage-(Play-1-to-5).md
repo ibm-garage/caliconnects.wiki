@@ -23,6 +23,8 @@ Group 4 - We used Survey Monkey to conduct a survey of potential users in Califo
 
 Group 5 - We interviewed a manager of an emergency management center in a southern California County.
 
+Group 6 - We conducted user testing of the final working prototype with two lifelong California residents working at Macys.
+
 ***
 
 **Play 1.Checklist 2 - Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
@@ -58,6 +60,11 @@ We used clickable prototypes to test and validate [design](https://github.com/ib
 **Play 1.Checklist 4 - Document the findings about user goals, needs, behaviors, and preferences**
 
 We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufpasuyyc41f5r78qwn https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), needs, behaviors and preferences on the Github project repository. 
+
+LISA: Add this link:
+
+Notes based on conversation with two California residents:
+https://ibm.ent.box.com/file/142592762396
 
 ***
 
@@ -328,13 +335,15 @@ For Administrative user:
 - The degree to which the notification service reaches residents as measured by penetration metrics targeted by the various geographic areas (such as a street level, zip code level, etc.).  Contacting residents through the Notification system will save time for the administrator and potentially save time and lives for the resident.
 
 For Resident users:
-- Whether Californians feel safer as a result of using the system (for emergency notifications)
+- Whether Californians feel safer as a result of using the system (for emergency notifications):  The admin user currently has the ability to poll the resident using canned responses to gather feedback
 
 - Whether Californians feel the notifications are received in such a manner (timeliness and level of detail) that they are able to receive just the information they need
 
-- Whether Californians have acted on the notifications (percentage of time)
+- Whether Californians have acted on the notifications (i.e., click rate)
 
 - The degree to which notifications were received which enabled the resident to not take any action
+
+- Whether a California resident would recommend signing-up for the CaliConnects app to a friend or family (Net Promoter Score)
 
 
 ***
