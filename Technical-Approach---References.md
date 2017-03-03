@@ -4,20 +4,18 @@ Marquis Cabrera has been assigned to this role.
 
 **b.    Assembled a multidisciplinary and collaborative team that includes, at a minimum, five (5) of the labor categories as identified in Attachment B: ADPQ Vendor Pool Labor Category Descriptions;**
 
-1. Product Manager:  Marquis Cabrera            
-2. Technical Architect:  Kirk Garner            
-3. Interaction Designer/User Researcher/Usability Tester:  Adam Williams, Rebekah Olsen
-4. Writer/Content Designer/Content Strategist:  Mary-Sara Jones
-5. Visual Designer:  Lisa Nemecek
-6. Front End Web Developer:  Savannah Worth, Andy Nguyen, Alex Emrie
-7. Backend Web Developer: Savannah Worth, Andy Nguyen, Alex Emrie
-8. DevOps Engineer : Savannah Worth, Andy Nguyen, Alex Emrie
-9. Security Engineer: Savannah Worth, Andy Nguyen, Alex Emrie
-10. Delivery Manager:  Hobson Vaught
-11. Agile Coach:  Andrew Cahoon
-12. Business Analyst:  Erin Dyer
-13. Digital Performance Analyst:  Erin Dyer
-14. Writer:  Pier Dinan
+* Marquis - Product Manager / Owner
+* Andrew - Agile Coach
+* HT - Delivery Manager
+* Mary-Sara - Business Analyst
+* Kirk - Technical Architect
+* Adam - Interaction Designer
+* Pier - Writer
+* Rebekah and Lisa - Visual Designers
+* Alex - Front-end Web Developer
+* Savannah - DevOps Engineer
+* Andrew - QA
+* Erin - Digital Performance Analyst
 
 **c.    Understood what people needed, by including people in the prototype development and design process;**
 
