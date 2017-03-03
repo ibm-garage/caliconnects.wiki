@@ -60,7 +60,7 @@ To comply with this requirement, we are using the guidelines from this [WebAim S
 
 **h.    Created or used a design style guide and/or a pattern library;** 
 
-We created a [design style guide](https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Prototype Design/Prototype_Style_Guide.pdf), use [Web Design Standards](https://github.com/18F/web-design-standards) and [Bourbon library](https://github.com/thoughtbot/bourbon) and have already integrated these libraries into the code base. 
+We created a [design style guide](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Prototype%20Design/Prototype_Style_Guide.pdf), use [Web Design Standards](https://github.com/18F/web-design-standards) and [Bourbon library](https://github.com/thoughtbot/bourbon) and have already integrated these libraries into the code base. 
 
 **i.    Performed usability tests with people;** 
 
