@@ -162,7 +162,7 @@ There are multiple options for provider services based on Severity issues.  For 
 ***
 
 
-## Play ###: ABC
+## Play 10: Automate testing and deployments
 
 ### CHECKLIST
 
@@ -280,6 +280,100 @@ This is not a live system, therefore it's N/A.
 **Play 10.Key Question 10 - What is your scaling strategy when demand increases suddenly?**
 
 Bluemix allows automatic vertical scaling.
+
+***
+
+
+## Play 11: Manage security and privacy through reusable processes
+
+### CHECKLIST
+
+***
+
+**Play 11.Checklist 1 - Contact the appropriate privacy or legal officer of the department or agency to determine whether a System of Records Notice (SORN), Privacy Impact Assessment, or other review should be conducte**
+
+As part of the Prototype submission, we contacted the privacy/legal officer of IBM and determined that a System of Records Notice is not required.  However, if this work were for a federal government organization, we evaluated the Systems of Records notice published at the Department of Homeland Security for the Federal Emergency Management Agency as guidance for our effort (link:  https://www.dhs.gov/system-records-notices-sorns) .  Per the federal definition, " A system of records is a group of any records under the control of any agency from which information is retrieved by the name of the individual or by some identifying number, symbol, or other identifier assigned to the individual."  There are many scenarios in which FEMA uses person data.  For example,  the primary function of the National Emergency Family Registry 
+and Locator System (NEFRLS) System of Record is to reunify families, anyone who may have trouble locating a family member during a disaster is welcome to register. NEFRLS is a nationally accessible and web-based system that allows adults, including medical patients, who have been displaced by a disaster or emergency to voluntarily enter personal information into a database to assist with the reunification process.
+
+
+***
+
+**Play 11.Checklist 2 - Determine, in consultation with a records officer, what data is collected and why, how it is used or shared, how it is stored and secured, and how long it is kept**
+
+For the prototype project data is collected related to resident location information including street address, zip code and cell phone number for texting.  We did not address this item for the prototype.  However, if this application were used in a production environment, policies would need to be developed regarding privacy protections, the length of time the data is saved and updated.  Because the number of notifications a user may receive may vary, it may be desirable to send a notification on an annual basis or some other period, requesting that users confirm their information used for notification.  
+
+
+***
+
+**Play 11.Checklist 3 - Determine, in consultation with a privacy specialist, whether and how users are notified about how personal information is collected and used, including whether a privacy policy is needed and where it should appear, and how users will be notified in the event of a security breach**
+
+As part of the production deployment of the notification application, the project team would finalize the approach for collection personal information and identifying to users how the information used.  A Privacy Policy would need to be provided. Additionally, policies would need to be identification regarding how users are notified in the event of a security breach.  Presumably, the security breach notification approach would align with the particular organization/government who adopted the notification application.  
+
+
+***
+
+**Play 11.Checklist 4 - Consider whether the user should be able to access, delete, or remove their information from the service**
+
+The user will be able to add, modify, or delete information from the service.  We have Manage Profile feature for the users, who can access and edit/change their profiles.  Delete account feature from the service will be added into the future release.
+
+
+***
+
+**Play 11.Checklist 5 - “Pre-certify” the hosting infrastructure used for the project using FedRAMP**
+
+IBM Bluemix data centers for government workloads were designed and built to meet the strictest standards of the U.S. government. We’ve employed the security and privacy controls, and all IBM Bluemix data centers for government use meet FedRAMP standards and are audited regularly in our SOC 2, Type II reports.
+
+
+***
+
+**Play 11.Checklist 6 - Use deployment scripts to ensure configuration of production environment remains consistent and controllable**
+
+We use the CloudFoundry manifest file to maintain our deployment configuration.
+Cloud Foundry is an open source cloud platform as a service (PaaS) on which developers can build, deploy, run and scale applications on public and private cloud models. VMware originally created Cloud Foundry and it is now part of Pivotal Software.  
+
+
+***
+
+
+
+
+### KEY QUESTION
+
+***
+
+**Play 11.Key Question 1 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 2 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 3 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 4 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 5 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 6 - xxxx**
+
+yyy
 
 ***
 
@@ -416,6 +510,182 @@ yyy
 yyy
 
 ***
+
+
+### KEY QUESTION
+
+***
+
+**Play 11.Key Question 1 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 2 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 3 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 4 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 5 - xxxx**
+
+yyy
+
+***
+
+**Play 11.Key Question 6 - xxxx**
+
+yyy
+
+***
+
+
+
+
+## Play ###: ABC
+
+### CHECKLIST
+
+***
+
+**Play 9.Checklist 1 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 2 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 3 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 4 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 5 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 6 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 7 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 8 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 9 - XYZ**
+
+yyy
+
+***
+
+**Play 9.Checklist 10 - XYZ**
+
+yyy
+
+***
+
+
+### KEY QUESTION
+
+***
+
+**Play 9.Key Question 1 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 2 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 3 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 4 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 5 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 6 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 7 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 8 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 9 - xxxx**
+
+yyy
+
+***
+
+**Play 9.Key Question 10 - xxxx**
+
+yyy
+
+***
+
 
 
 [Go to Play 1 - 8](https://github.com/ibmbluemixgarage/shiny-fawn/wiki/USDS-Playbook-Usage-%28Play-1-to-8%29)
