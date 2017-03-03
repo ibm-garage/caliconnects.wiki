@@ -36,13 +36,13 @@ We are using the following "user-centric design" techniques and/or tools:
 
 4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.jpg) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.jpg)
 
-5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
+5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
 
-6. [Assumptions + Risks](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Assumptions_RiskMap.JPG)
+6. [Assumptions + Risks](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Assumptions_RiskMap.JPG)
 
-7. [Hypothesis](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
+7. [Hypothesis](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
 
-8. [MVP (Minimum viable product) definition](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_MVP.JPG)
+8. [MVP (Minimum viable product) definition](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_MVP.JPG)
 
 These methods map to the IBM Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
