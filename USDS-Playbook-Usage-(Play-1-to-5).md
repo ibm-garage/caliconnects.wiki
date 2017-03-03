@@ -1,5 +1,3 @@
-[Go to Play 9 - 13](https://github.com/ibmbluemixgarage/shiny-fawn/wiki/USDS-Playbook-Usage-%28Play-9-to-13%29)
-
 
 ## Play 1: Understand What People Need
 
@@ -44,7 +42,7 @@ We applied a design thinking methodology to understand the users’ needs and go
 8. MVP (Minimum viable product) Definition
 
 Understand (1-3), Explore (4), and Define (5-8).
-These methods map to the Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
+These methods map to the IBM Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
 ***
 
@@ -183,7 +181,7 @@ We applied our design thinking methodology and conducted workshops using the fol
 
 8. MVP (Minimum viable product) Definition
 
-These methods map to the Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
+These methods map to the IBM Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
 ***
 
