@@ -368,9 +368,9 @@ For Resident users:
 
 **Play 3.Checklist 1 - Create or use an existing, simple, and flexible design style guide for the service**
 
-We used a design style guide in addition to the US Web Design Standards.
-We used a design style guide that we created, in addition to the US Web Design Standards.
+We used a [design style guide](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Design/Prototype_Style_Guide.pdf) that we created, in addition to the US Web Design Standards.
 
+[URL to US Web Design Standards](https://standards.usa.gov/)
 
 ***
 
@@ -391,6 +391,7 @@ For User 2 (Alan), we use sidebar navigation to help them understand where they 
 
 We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository.
 
+We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320) which we posted in our GitHub repository
 
 ***
 
