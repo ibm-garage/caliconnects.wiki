@@ -32,12 +32,12 @@ Group 6 - We conducted user testing of the final working prototype with two life
 We applied design thinking methodology to understand the users’ needs [goals](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops [image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [image 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_2.JPG) using the following research methods:
 
 
-1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://ibm.box.com/s/0d7zss5r16h3il76oa3swcm3s7dp9byq)
-2. [Personna/Admin](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG) [Non-Emergency](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
+1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://ibm.box.com/s/0d7zss5r16h3il76oa3swcm3s7dp9byq)
+2. [Personna/Admin](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG) [Non-Emergency](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
 
 3. Pain Point Identification
 
-4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
+4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
 
 5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
 
@@ -67,7 +67,7 @@ We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufp
 
 **Play 1.Checklist 5 - Share findings with the team and agency leadership**
 
-Retrospectives  [(Image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM2020Design%20Thinking%20Workshop/DesignThinking_Retro_Good.JPG) and [Image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_NotGood.JPG) were conducted periodically throughout the prototype.  We learned what worked and what can be improved.  
+Retrospectives  [(Image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_Good.JPG) and [Image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_NotGood.JPG) were conducted periodically throughout the prototype.  We learned what worked and what can be improved.  
 
 We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used [Slack](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Slack.jpg) and [Sametime](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Sametime.jpg) (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   
 
@@ -106,10 +106,10 @@ We created these two personas as the composites of what we learned based on inte
 
 **Play 1.Key Question 2 - What user needs will this service address?**
 
-[Persona 1 is "Alan"](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Alan_Admin_Personna.jpg) the System Administrator:
+[Persona 1 is "Alan"](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Alan_Admin_Personna.jpg) the System Administrator:
 This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.).
 
-[Persona 2 is "Brenda"] (https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Brenda_CA_Personna.jpg), a California resident.  
+[Persona 2 is "Brenda"] (https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Brenda_CA_Personna.jpg), a California resident.  
 
 Based on the prioritization, our prototype MVP is as follows (other features will be for the future releases):
 
@@ -148,7 +148,7 @@ For Brenda:
 
 **Play 1.Key Question 3 - Why does the user want or need this service?**
 
-We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our [empathy map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/EmpathyMap_Brenda.JPG), it also represents a group of users or customer segment.  The four quadrants on the empathy map include what the customers says, thinks, feels and does.  Each member of their team used sticky notes to identify their perspectives regarding the customer.  Then, the team group these into similar categories.  
+We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our [empathy map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/EmpathyMap_Brenda.JPG), it also represents a group of users or customer segment.  The four quadrants on the empathy map include what the customers says, thinks, feels and does.  Each member of their team used sticky notes to identify their perspectives regarding the customer.  Then, the team group these into similar categories.  
 
 For Alan:
 This user needs the service to publish concise event based alerts to engage California residents and continuously improve communication for safety and awareness.
@@ -168,11 +168,11 @@ Users who do not have access to a computer or a phone capable of receiving text 
 
 A variety of research methods were used including  1) In person interviews 2) Surveys 3) Phone interviews with California County emergency management staff and residents.  We engaged users during the design and development of the prototype, and conducted usability and usefulness testing using a clickable prototype.  Using their feedback, we made ongoing adjustments to the prototype.
 
-We applied design thinking methodology to understand the users’ needs/[goals](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops [(image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_1.JPG) and [image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_2.JPG) using the following research methods:
+We applied design thinking methodology to understand the users’ needs/[goals](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops [(image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_1.JPG) and [image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_2.JPG) using the following research methods:
 
-1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://ibm.box.com/s/0d7zss5r16h3il76oa3swcm3s7dp9byq https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
+1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://ibm.box.com/s/0d7zss5r16h3il76oa3swcm3s7dp9byq https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
 
-2. [Personna/Admin](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG)
+2. [Personna/Admin](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG)
 
 3. Pain Point Identification
 
