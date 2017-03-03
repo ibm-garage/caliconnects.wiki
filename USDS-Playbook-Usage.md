@@ -19,7 +19,7 @@ Group 5 - We interviewed a manager of an emergency management center in a southe
 
 ***
 
-****Play 1-Checklist 2.** Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
+**Play 1.Checklist 2 - Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
 
 We applied a design thinking methodology to understand the users’ needs and goals, behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops using the following methods:
 
@@ -44,19 +44,19 @@ These methods map to the Garage process as follows:  Understand (1-3), Explore (
 
 ***
 
-**3. Test prototypes of solutions with real people, in the field if possible**
+**Play 1.Checklist 3 - Test prototypes of solutions with real people, in the field if possible**
 
 We used clickable prototypes to test and validate design direction with the admin and resident users. This was done through task analysis with 3 users for the Brenda (resident) sign-up flow, and we validated usefulness with an industry expert and a State Administrator for the Alan (admin) side of the application.
 
 ***
 
-**4. Document the findings about user goals, needs, behaviors, and preferences**
+**Play 1.Checklist 4 - Document the findings about user goals, needs, behaviors, and preferences**
 
 We posted our findings about user goals, needs, behaviors and preferences on the Github project repository.
 
 ***
 
-**5. Share findings with the team and agency leadership**
+**Play 1.Checklist 5 - Share findings with the team and agency leadership**
 
 Retrospectives were conducted periodically throughout the prototype.  We learned what worked and what could be improved.
 
@@ -66,13 +66,13 @@ Also, the team was very direct with each other if something needed to be address
 
 ***
 
-**6. Create a prioritized list of tasks the user is trying to accomplish, also known as “user stories”**
+**Play 1.Checklist 6 - Create a prioritized list of tasks the user is trying to accomplish, also known as “user stories”**
 
 User stories were created in Trello, and were prioritized during backlog grooming with the Product Owner.
 
 ***
 
-**7. As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs**
+**Play 1.Checklist 7 - As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs**
 
 We conducted usability and usefulness testing with the users during prototyping.
 
@@ -219,7 +219,7 @@ We performed the testing with real people during three weeks, once or twice a we
 
 ***
 
-**1. Understand the different points at which people will interact with the service – both online and in person**
+**Play 2.Checklist 1 - Understand the different points at which people will interact with the service – both online and in person**
 
 There are various touchpoints in the process for the two types of users; resident, and public officials (administrators).
 
@@ -229,7 +229,7 @@ The administrative interaction with the system is through the log-in to the syst
 
 ***
 
-**2. Identify pain points in the current way users interact with the service, and prioritize these according to user needs**
+**Play 2.Checklist 2 - Identify pain points in the current way users interact with the service, and prioritize these according to user needs**
 
 The users pain points that we identified are based on our interviews with the users, the Empathy Maps and Vision Statements through our persona Brenda (the resident), and Alan (the administrator).
 
@@ -245,7 +245,7 @@ For Alan, the pain points are:
 
 ***
 
-**3. Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service**
+**Play 2.Checklist 3 - Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service**
 
 The prototype is a fully online product and there is no offline capability in the prototype, it is a responsive web application.  The administrative user must be online for access to the web application.  The resident user must be online when using the web application either when signing up for alerts, viewing or alerts or managing or view other information.  The resident user must have a cell phone capable of receiving text alerts.  In the future, the application could be expanded beyond the Minimum Viable Product, so that those users who are not capable of receiving alerts on a cell phone capable of text alerts, through other means, such as a phone call or other notification approach.
 
@@ -254,7 +254,7 @@ We considered a few offline scenarios, such as a user seeing an incident and rep
 
 ***
 
-**4. Develop metrics that will measure how well the service is meeting user needs at each step of the service**
+**Play 2.Checklist 4 - Develop metrics that will measure how well the service is meeting user needs at each step of the service**
 
 Defined metrics are as follows (to be monitored after deployment):
 
@@ -337,7 +337,7 @@ For Resident users:
 
 ***
 
-**1. Create or use an existing, simple, and flexible design style guide for the service**
+**Play 3.Checklist 1 - Create or use an existing, simple, and flexible design style guide for the service**
 
 We used a design style guide in addition to the US Web Design Standards.
 We used a design style guide that we created, in addition to the US Web Design Standards.
@@ -345,40 +345,40 @@ We used a design style guide that we created, in addition to the US Web Design S
 
 ***
 
-**2. Use the design style guide consistently for related digital services**
+**Play 3.Checklist 2 - Use the design style guide consistently for related digital services**
 
 We use the same style guide for both the resident user and the administrator (these were identified by the persona "Brenda" and "Allan").
 
 ***
 
-**3. Give users clear information about where they are in each step of the process**
+**Play 3.Checklist 3 - Give users clear information about where they are in each step of the process**
 
 Our prototypes for User 1 (Brenda) uses breadcrumbs to know where they are on the sign up process.
 For User 2 (Alan), we use sidebar navigation to help them understand where they are in the system.
 
 ***
 
-**4. Follow accessibility best practices to ensure all people can use the service**
+**Play 3.Checklist 4 - Follow accessibility best practices to ensure all people can use the service**
 
 We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository.
 
 
 ***
 
-**5. Provide users with a way to exit and return later to complete the process**
+**Play 3.Checklist 5 - Provide users with a way to exit and return later to complete the process**
 
 Users are able to complete process (sign up) at a later time.
 
 ***
 
-**6. Use language that is familiar to the user and easy to understand**
+**Play 3.Checklist 6 - Use language that is familiar to the user and easy to understand**
 
 We used conversational UI, that is easy to understand, to guide the users through the process (sign up).
 
 The first release will be in English only, and future release could be included in other languages prioritized by the demographics associated with the California population. 
 ***
 
-**7. Use language and design consistently throughout the service, including online and offline touch points**
+**Play 3.Checklist 7 - Use language and design consistently throughout the service, including online and offline touch points**
 
 We are using a Style Guide to keep a consistent language and design throughout the system.
 
@@ -433,61 +433,60 @@ We are using the federal style guide applied to the State of CA brand guidelines
 
 ***
 
-**1. Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed**
+**Play 4.Checklist 1 - Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed**
 
 The initial prototype went live on week 2, with limited features for Alan, the administrator.  We completed the MVP of the prototype in three weeks.
 
 
 ***
 
-**2. Run usability tests frequently to see how well the service works and identify improvements that should be made**
+**Play 4.Checklist 2 - Run usability tests frequently to see how well the service works and identify improvements that should be made**
 
 We performed build and deploy daily, and did the usability testing (within the team and/or with the external users) more than once a week.
 
 
 ***
 
-**3. Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
+**Play 4.Checklist 3 - Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
 
 The team ran daily standups, and used collaboration tools, such as Slack, Box, and Sametime.
 
 ***
 
-**4. Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners**
+**Play 4.Checklist 4 - Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners**
 
 The Product Owner (PO) worked closely with 3 developers and 2 designers on a daily basis.  The PO talked with  them and other team members  on a daily basis.
 
 
 ***
 
-**5. Release features and improvements multiple times each month**
+**Play 4.Checklist 5 - Release features and improvements multiple times each month**
 
 We performed build and deploy daily.
 
 
 ***
 
-**6. Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”**
+**Play 4.Checklist 6 - Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”**
 
 We have feature backlog and listed the priority for each of the features.  We implemented the XP Agile methodology, which presumes bugs to be fixed immediately after testing.  Therefore, we only track features in Trello, which is our Agile tool to manage the product/features backlog.
 
 
 ***
-
-**7. Use a source code version control system**
+**Play 4.Checklist 7 - Use a source code version control system**
 
 We utilized GitHub to control source code versioning.
 
 
 ***
 
-**8. Give the entire project team access to the issue tracker and version control system**
+**Play 4.Checklist 8 - Give the entire project team access to the issue tracker and version control system**
 
 We granted the team access to Git (for version control system) and Trello (for issue tracker).
 
 ***
 
-**9. Use code reviews to ensure quality**
+**Play 4.Checklist 9 - Use code reviews to ensure quality**
 
 Developers performed code reviews during the paired programming session.
 
