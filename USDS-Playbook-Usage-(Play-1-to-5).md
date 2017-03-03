@@ -68,11 +68,14 @@ We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufp
 
 **Play 1.Checklist 5 - Share findings with the team and agency leadership**
 
-Retrospectives were conducted periodically throughout the prototype.  We learned what worked and what could be improved.
+Retrospectives  [(Image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM2020Design%20Thinking%20Workshop/DesignThinking_Retro_Good.JPG) and [Image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_NotGood.JPG) were conducted periodically throughout the prototype.  We learned what worked and what can be improved.  
 
-We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used Slack and SameTime (our online collaboration tools) to share findings with the whole team; then we did daily stands up and team calls.   We shared our notes with the Ventura County program manager who was a user, as well.
+We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used [Slack](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Slack.jpg) and [Sametime](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Sametime.jpg) (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   
 
-Also, the team was very direct with each other if something needed to be addressed immediately.
+We shared our notes with the Ventura County program manager who was a user, as well.   Also, the team was very direct with each other if something needed to be addressed immediately. 
+
+Create a prioritized list of tasks the user is trying to accomplish, also known as [“user stores”](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Backlog_Epics.JPG) were created in Trello, and were prioritized during [backlog](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/Product_Backlog.pdf) grooming with the Product Owner.
+
 
 ***
 
@@ -104,15 +107,10 @@ We created these two personas as the composites of what we learned based on inte
 
 **Play 1.Key Question 2 - What user needs will this service address?**
 
-The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:
+[Persona 1 is "Alan"](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Alan_Admin_Personna.jpg) the System Administrator:
+This user needs include to refine the alert process, create and publish alerts, manage different type/category of alerts, set automatic alerts, and measure notifications (penetration/awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.).
 
-Persona 1 is "Alan", the System Administrator:
-This user's needs include the ability to refine the alert process, create and publish alerts, manage different types or categories of alerts, set automatic alerts, and measure notifications (penetration or awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.).
-
-Persona 2  is "Brenda", a California resident:
-This user's needs include the ability to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts.
-
-
+[Persona 2 is "Brenda"] (https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Brenda_CA_Personna.jpg) , a California resident.  
 
 Based on the prioritization, our prototype MVP is as follows (other features will be for the future releases):
 
