@@ -352,7 +352,7 @@ We used a design style guide that we created, in addition to the US Web Design S
 
 **Play 3.Checklist 2 - Use the design style guide consistently for related digital services**
 
-We use the same style guide for both the resident user and the administrator (these were identified by the persona "Brenda" and "Allan").
+We use the same style guide for both the resident user and the administrator (these were identified by the persona "Brenda" and "Alan").
 
 ***
 
