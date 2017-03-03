@@ -49,11 +49,11 @@ We are using this [library](https://github.com/fotinakis/swagger-blocks) for the
 
 **g.    Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0;**
 
-To comply with this requirement, we are using the guidelines from this [WebAmi Section 508 Checklist(http://webaim.org/standards/508/checklist) , as well as the IBM FED community’s a11y field guide. 
+To comply with this requirement, we are using the guidelines from this [WebAim Section 508 Checklist](http://webaim.org/standards/508/checklist), as well as the IBM FED community’s a11y field guide. 
 
 **h.    Created or used a design style guide and/or a pattern library;** 
 
-We created a [design style guide](https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Prototype Design/Prototype_Style_Guide.pdf), and use [Web Design Standards]( https://github.com/18F/web-design-standards ) and https://github.com/thoughtbot/bourbon and have already integrated these libraries into the code base. 
+We created a [design style guide](https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Prototype Design/Prototype_Style_Guide.pdf), and use [Web Design Standards](https://github.com/18F/web-design-standards) and https://github.com/thoughtbot/bourbon and have already integrated these libraries into the code base. 
 
 **i.    Performed usability tests with people;** 
 
