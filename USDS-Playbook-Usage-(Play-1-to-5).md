@@ -171,7 +171,7 @@ Users who do not have access to a computer or a phone capable of receiving text 
 
 A variety of research methods were used including  1) In person interviews 2) Surveys 3) Phone interviews with California County emergency management staff and residents.  We engaged users during the design and development of the prototype, and conducted usability and usefulness testing using a clickable prototype.  Using their feedback, we made ongoing adjustments to the prototype.
 
-We applied our design thinking methodology and conducted workshops using the following methods:
+We applied design thinking methodology to understand the users’ needs/[goals](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops [(image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_1.JPG) and [image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_2.JPG) using the following research methods:
 
 1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://ibm.box.com/s/0d7zss5r16h3il76oa3swcm3s7dp9byq https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
 
