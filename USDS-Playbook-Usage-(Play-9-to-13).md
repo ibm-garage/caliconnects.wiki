@@ -154,6 +154,136 @@ Examples of features for High Availability and Disaster Recover (DR) Features su
 
 ***
 
+**Play 9.Key Question 13 - How often do you need to contact a person from your hosting provider to get resources or to fix an issue?**
+
+There are multiple options for provider services based on Severity issues.  For Premier service response objectives are 15 minutes to Standard as one hour.  This is a one phone call service available 24x7
+
+
+***
+
+
+## Play ###: ABC
+
+### CHECKLIST
+
+***
+
+**Play 10.Checklist 1 - Create automated tests that verify all user-facing functionality**
+
+The tests were written based on features.  These tests were then automated and applied to the build pipeline using Bluemix DevOps pipeline.
+
+
+***
+
+**Play 10.Checklist 2 - Create unit and integration tests to verify modules and components**
+
+We used rspec and capybara to run our unit testing, and capybara to run integration test
+
+
+***
+
+**Play 10.Checklist 3 - Run tests automatically as part of the build process**
+
+Bluemix build and deploy are being utilized to run the test scripts as part of the build process.
+
+
+***
+
+**Play 10.Checklist 4 - Perform deployments automatically with deployment scripts, continuous delivery services, or similar techniques**
+
+Bluemix build and deploy are being utilized to run the test scripts as part of the build process.  The build and deploy are based on manifest file.
+
+
+***
+
+**Play 10.Checklist 5 - Conduct load and performance tests at regular intervals, including before public launch**
+
+We are currently only monitoring memory, CPUs, and response time for the prototype phase.  Theoretically we could perform load and performance testing at regular intervals when deploying the system in production.
+
+
+***
+
+
+
+
+### KEY QUESTION
+
+***
+
+**Play 10.Key Question 1 - What percentage of the code base is covered by automated tests?**
+
+We used Test Driven Development (TDD) as part of our prototype development effort;  that is, we write test scripts for each feature.  All tests run automatically.
+
+
+***
+
+**Play 10.Key Question 2 - How long does it take to build, test, and deploy a typical bug fix?**
+
+Typically, it is less than a day in the Bluemix garage environment.
+
+
+***
+
+**Play 10.Key Question 3 - How long does it take to build, test, and deploy a new feature into production?**
+
+Typically, it is less than a day in the Bluemix garage environment.
+
+
+***
+
+**Play 10.Key Question 4 - How frequently are builds created?**
+
+Builds are created multiple times a day.
+
+
+***
+
+**Play 10.Key Question 5 - What test tools are used?**
+
+We are using Request Specification (RSpec) and Capybara testing tools for automation and integration test.   
+
+RSpec is a testing tool for Ruby, created for behavior-driven development (BDD). RSpec is the most frequently used testing library for Ruby in production applications. Even though RSpec  has a rich and powerful DSL (domain-specific language), it is a simple tool which can be used quickly.  
+
+Capybara is a web-based test automation software that simulates scenarios for user stories and automates web application testing for behavior-driven software development.   Capybara is part of the Cucumber testing framework written in the Ruby programming language that simulates various aspects of a web browser from the perspective of a real user.
+
+
+***
+
+**Play 10.Key Question 6 - Which deployment automation or continuous integration tools are used?**
+
+Bluemix build and deploy which are based on Jenkins, which is an open source tool.
+
+
+***
+
+**Play 10.Key Question 7 - What is the estimated maximum number of concurrent users who will want to use the system?**
+
+This is not a live system, therefore it's N/A.
+
+
+***
+
+**Play 10.Key Question 8 - How many simultaneous users could the system handle, according to the most recent capacity test?**
+
+
+This is not a live system, therefore it's N/A.
+
+***
+
+**Play 10.Key Question 9 - How does the service perform when you exceed the expected target usage volume? Does it degrade gracefully or catastrophically?**
+
+This is not a live system, therefore it's N/A.
+
+
+***
+
+**Play 10.Key Question 10 - What is your scaling strategy when demand increases suddenly?**
+
+Bluemix allows automatic vertical scaling.
+
+***
+
+
 
 
 ## Play ###: ABC
