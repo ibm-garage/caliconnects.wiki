@@ -29,23 +29,24 @@ Group 6 - We conducted user testing of the final working prototype with two life
 
 **Play 1.Checklist 2 - Use a range of qualitative and quantitative research methods to determine people’s goals, needs, and behaviors; be thoughtful about the time spent**
 
-We applied a design thinking methodology to understand the users’ needs and goals, behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops using the following methods:
+We applied design thinking methodology to understand the users’ needs/[goals](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), behaviors, and pain points.  We conducted interviews with the users, sent surveys, and ran workshops [(image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_1.JPG) and [image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Workshop_Image_2.JPG) using the following research methods:
 
-1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://ibm.box.com/s/0d7zss5r16h3il76oa3swcm3s7dp9byq https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
 
-2. [Personna/Admin](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG)
+1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://ibm.box.com/s/0d7zss5r16h3il76oa3swcm3s7dp9byq https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
+
+2. [Personna/Admin](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG)
 
 3. Pain Point Identification
 
-4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
+4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
 
-5. [Vision Statements](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
+5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
 
-6. [Assumptions + Risks](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Assumptions_RiskMap.JPG)
+6. [Assumptions + Risks](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Assumptions_RiskMap.JPG)
 
-7. [Hypothesis](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
+7. [Hypothesis](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
 
-8. [MVP (Minimum viable product) definition](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_MVP.JPG)
+8. [MVP (Minimum viable product) definition](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_MVP.JPG)
 
 These methods map to the IBM Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
@@ -53,13 +54,13 @@ These methods map to the IBM Garage process as follows:  Understand (1-3), Explo
 
 **Play 1.Checklist 3 - Test prototypes of solutions with real people, in the field if possible**
 
-We used clickable prototypes to test and validate [design](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/playbook-artifacts/Initial_Alan_Landing.png) direction with the admin and [resident users](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/playbook-artifacts/Usability_Testing_Brenda.JPG) [(notes)](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/Prototype%20Testing/Usability_Testing_Brenda_Notes.JPG https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/Prototype%20Testing/Usability_Test_Brenda_Notes.pdf). This was done through task analysis with 3 users for the Brenda (resident) sign-up flow, and we validated usefulness with an industry expert and a State Administrator for the Alan (admin) side of the application.
+We used clickable prototypes to test and validate [design](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-artifacts/Initial_Alan_Landing.png) direction with the admin and [resident users](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/playbook-artifacts/Usability_Testing_Brenda.JPG) [(notes)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Prototype%20Testing/Usability_Testing_Brenda_Notes.JPG https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Prototype%20Testing/Usability_Test_Brenda_Notes.pdf). This was done through task analysis with 3 users for the Brenda (resident) sign-up flow, and we validated usefulness with an industry expert and a State Administrator for the Alan (admin) side of the application.
 
 ***
 
 **Play 1.Checklist 4 - Document the findings about user goals, needs, behaviors, and preferences**
 
-We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufpasuyyc41f5r78qwn https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), needs, behaviors and preferences on the Github project repository. 
+We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufpasuyyc41f5r78qwn https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), needs, behaviors and preferences on the Github project repository. 
 
 LISA: Add this link:
 
