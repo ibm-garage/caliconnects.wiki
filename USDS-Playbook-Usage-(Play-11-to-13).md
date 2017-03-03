@@ -77,7 +77,7 @@ In the application, there is an edit/manage profile feature, where the user (res
 
 **Play 11.Key Question 4 - Will any of the personal information stored in the system be shared with other services, people, or partners?**
 
-The information in the system will not be shared with anyone other than the reviewers of the prototype application.  We are using open source technologies, including Twilio which will also have access to the data, but they will not be able to share stored data.
+The information in the system will not be shared with anyone other than the reviewers of the prototype application and anyone with developer access (i.e., the IBM Bluemix Garage).  We are using open source technologies, including Twilio which will also have access to the data, but they will not be able to share stored data.
 
 
 ***
