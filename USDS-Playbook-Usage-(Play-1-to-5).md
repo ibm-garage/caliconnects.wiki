@@ -193,7 +193,7 @@ Our key findings:
 
 - Brenda (resident user):  would like to be educated more on California alert system (who sends it, why, and what steps to be taken).  For example, some of the users do not know what Amber Alert is, when they get the notification on their phone from the state iPAWS (Integrated Public Alert and Warning System).  Residents would also like to be able to see alerts for their loved ones, who lives separately in other parts of California.  They would like to be able to have the option to opt-in or opt-out on various methods (e.g., opt to receive via email only, via phone numbers only, or both).
 
-- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see maps of all alert types, and maintain historical data of the alerts.  In addition, able to see the penetration rate of the alerts for analysis (e.g.,  confirmation rates, or number of unreachable users due to invalid phone numbers).  Currently, it is hard to get accurate penetration rate, since phone numbers may be landlines, which have to be removed.
+- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see maps of all alert types, and maintain historical data of the alerts.  In addition, able to see the penetration rate of the alerts for analysis (e.g.,  confirmation rates, or number of unreachable users due to invalid phone numbers).  Currently, it is hard to get accurate penetration rate, since phone numbers may be landlines, which have to be removed for analysis purposes.
 
 ***
 
