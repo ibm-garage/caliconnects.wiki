@@ -922,9 +922,6 @@ We are using PostGres, which is open source and well supported by the community.
 ***
 
 
-
-***
-
 **Play 8.Key Question 3 - How long does it take for a new team member to start developing?**
 
 We are using Pair Programming at the Bluemix Garage, in which it allows new team members to start contributing within the first couple of days.
