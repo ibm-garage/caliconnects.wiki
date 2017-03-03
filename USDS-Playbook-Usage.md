@@ -534,37 +534,37 @@ We are using Trello tool, to manage the feature backlog, which are prioritized a
 
 **7. How often do you review and reprioritize the feature and bug backlog?**
 
-_Daily.  Product Owner will add to the backlog on a daily basis; either via accepting stories and/ or creating new stories.  In addition, the product owner is responsible for updating the backlog, and works with the lead developer to ensure prioritization is taking place on a daily basis, not just in the IPMs.  As a result, we don't have a bug backlog because the bugs have to be addressed immediately (product owner will decline stories in real-time, which the development team will fix asap)._
+Daily.  Product Owner will add to the backlog on a daily basis; either via accepting stories and/ or creating new stories.  In addition, the product owner is responsible for updating the backlog, and works with the lead developer to ensure prioritization is taking place on a daily basis, not just in the IPMs.  As a result, we don't have a bug backlog because the bugs have to be addressed immediately (product owner will decline stories in real-time, which the development team will fix asap).
 
 
 ***
 
 **8. How do you collect user feedback during development? How is that feedback used to improve the service?**
 
-_We conduct usability tests on new wireframes and walk users through the prototype during our playbacks to get feedback from larger team and user testers who are California residents.  One of the testers is from within the company at IBM but work for different business unit (i.e., Podge lives in California and works for Watson Health, which is not our business unit, and he provides weekly feedback on the prototype)._
+We conduct usability tests on new wireframes and walk users through the prototype during our playbacks to get feedback from larger team and user testers who are California residents.  One of the testers is from within the company at IBM but work for different business unit (i.e., Podge lives in California and works for Watson Health, which is not our business unit, and he provides weekly feedback on the prototype).
 
 
 ***
 
 **9. At each stage of usability testing, which gaps were identified in addressing user needs?**
 
-_We conducted a number of usability testing, with the following results:_
+We conducted a number of usability testing, with the following results:_
 
-_User Test 1 (Podge)_
+User Test 1 (Podge)
 
-_- Change language for Brenda account, build in help desk, allow for account creation._
+- Change language for Brenda account, build in help desk, allow for account creation.
 
-_User Test 2 (Street users from Galvanize office, we tested three users and each provided new insights):_
+- User Test 2 (Street users from Galvanize office, we tested three users and each provided new insights):
 
-_- Person 1 - Commented on the need for one screen, even though she enjoyed the conversational UI and thought it was pretty standard.  She also said she didn't like long amounts of text and didn't understand how many steps she would have to go through._
+- Person 1 - Commented on the need for one screen, even though she enjoyed the conversational UI and thought it was pretty standard.  She also said she didn't like long amounts of text and didn't understand how many steps she would have to go through.
 
-_- Person 2 - Made comments about social media integration.  Said she would sign-up family members and other loved ones._
+- Person 2 - Made comments about social media integration.  Said she would sign-up family members and other loved ones.
 
-_- Person 3 - Text boxes.  Didn't understand what types of notifications she would receive and the frequency of those notifications._
+- Person 3 - Text boxes.  Didn't understand what types of notifications she would receive and the frequency of those notifications.
 
-_User Test 3 (Ventura County Admin)_
+User Test 3 (Ventura County Admin)
 
-_- Person 1 - change language for alert types, no need to include event types, simplify the UI, ensure there are some visualizations._
+- Person 1 - change language for alert types, no need to include event types, simplify the UI, ensure there are some visualizations.
 
 ***
 
@@ -577,61 +577,61 @@ _- Person 1 - change language for alert types, no need to include event types, s
 
 **1. Budget includes research, discovery, and prototyping activities**
 
-_Our budget for the prototype included time for research, discovery and prototyping activities.  We reviewed our lessons learned regarding the prior submissions and incorporated items for improvement as well.  Our budget for the prototype was completed well in advanced of the release of the Request for Interest so our team was ready to being work immediately upon release of the Request for Interest._   
+Our budget for the prototype included time for research, discovery and prototyping activities.  We reviewed our lessons learned regarding the prior submissions and incorporated items for improvement as well.  Our budget for the prototype was completed well in advanced of the release of the Request for Interest so our team was ready to being work immediately upon release of the Request for Interest.  
 
 
 ***
 
 **2. Contract is structured to request frequent deliverables, not multi-month milestones**
 
-_Our contract with the IBM garage team requires frequent deliverables since that is the way the Garage team works.  So, the team was already experienced with the Agile method which included frequent deliverables so we could assess the project status.  Playbacks were conducted weekly to review the work completed to date and to assess our estimates to complete the prototype by March 3.  In addition, we request an Agile Coach from the IBM Competency Center for Agile Development to be part of our team to also provide another opinion regarding our status and any actions needed for improvement._  
+Our contract with the IBM garage team requires frequent deliverables since that is the way the Garage team works.  So, the team was already experienced with the Agile method which included frequent deliverables so we could assess the project status.  Playbacks were conducted weekly to review the work completed to date and to assess our estimates to complete the prototype by March 3.  In addition, we request an Agile Coach from the IBM Competency Center for Agile Development to be part of our team to also provide another opinion regarding our status and any actions needed for improvement.  
 
 
 ***
 
 **3. Contract is structured to hold vendors accountable to deliverables**
 
-_In this case, there was no external contract since all of the work was performed internally by IBM employees. Our project plan and approach identify responsibilities for the various deliverables so everyone knew who was accountable for the various work products.  When team members identify any ambiguities that may have existed these were cleared and clarified so all team members knew their respective responsibilities._ 
+In this case, there was no external contract since all of the work was performed internally by IBM employees. Our project plan and approach identify responsibilities for the various deliverables so everyone knew who was accountable for the various work products.  When team members identify any ambiguities that may have existed these were cleared and clarified so all team members knew their respective responsibilities. 
 
 ***
 
 **4. Contract gives the government delivery team enough flexibility to adjust feature prioritization and delivery schedule as the project evolves**
 
-_In this case, our contract with the various IBM groups and team gave the team full flexibility and accountability to adjust features, prioritization and delivery schedule as the project evolved.  In retrospect, all members of the team were highly responsible and effective in their jobs._  
+In this case, our contract with the various IBM groups and team gave the team full flexibility and accountability to adjust features, prioritization and delivery schedule as the project evolved.  In retrospect, all members of the team were highly responsible and effective in their jobs.
 
 ***
 
 **5. Contract ensures open source solutions are evaluated when technology choices are made**
 
-_The IBM team working on the prototype included several different groups from within IBM including most importantly the IBM Garage. The Garage team works with many open source solutions and we used open source as our de facto standard in developing the prototype.  Example of open source solutions includes Cloud Foundry, Ruby on Rails, and Trello._ 
+The IBM team working on the prototype included several different groups from within IBM including most importantly the IBM Garage. The Garage team works with many open source solutions and we used open source as our de facto standard in developing the prototype.  Example of open source solutions includes Cloud Foundry, Ruby on Rails, and Trello. 
 
 ***
 
 **6. Contract specifies that software and data generated by third parties remains under our control, and can be reused and released to the public as appropriate and in accordance with the law**
 
-_There was no software generated by third parties.  The data sources that were included in our prototype were those identified by the State for use in the prototype (in IBM's case, we selected Prototype B).   We have used the data sources in accordance with the applicable laws as it relates to this prototype._ 
+There was no software generated by third parties.  The data sources that were included in our prototype were those identified by the State for use in the prototype (in IBM's case, we selected Prototype B).   We have used the data sources in accordance with the applicable laws as it relates to this prototype. 
 
 ***
 
 **7. Contract allows us to use tools, services, and hosting from vendors with a variety of pricing models, including fixed fees and variable models like “pay-for-what-you-use” services**
 
-_This item is not applicable to the ADPQ prototype.  Many of the tools we used were open source such or free, such as Trello._
+This item is not applicable to the ADPQ prototype.  Many of the tools we used were open source such or free, such as Trello.
 
-_For any tools that required payment, these were handled through IBM company agreements; no specific fees were paid as it relates to the ADPQ prototype._   
+For any tools that required payment, these were handled through IBM company agreements; no specific fees were paid as it relates to the ADPQ prototype. 
 
 
 ***
 
 **8. Contract specifies a warranty period where defects uncovered by the public are addressed by the vendor at no additional cost to the government**
 
-_Typically, IBM contracts include a warranty period.  The ADPQ prototype was provided to enable the State to select a vendor pool and therefore does not include a warrant period; no contract is signed as part of the ADPQ submission.  Contracts awarded through the ADPQ vendor pool will, of course, include a contract that specifies a warranty period._
+Typically, IBM contracts include a warranty period.  The ADPQ prototype was provided to enable the State to select a vendor pool and therefore does not include a warrant period; no contract is signed as part of the ADPQ submission.  Contracts awarded through the ADPQ vendor pool will, of course, include a contract that specifies a warranty period.
 
 
 ***
 
 **9. Contract includes a transition of services period and transition-out plan**
 
-_Occasionally, IBM contracts include a transition of services period if IBM is assuming responsibility from an existing, incumbent vendor.  In other cases, IBM transitions our services to other companies as well.  So, IBM has valuable experience with transitional services periods that are sometimes required.  In this case, we envision our Emergency and Non-Emergency Notification system as a new service and no particular transition is required because we are not replacing a system with the prototype submission.  However, if the notification system similar to the prototype were ever implemented, we would envision that some County or even State notification systems may be transition to the new system._ 
+Occasionally, IBM contracts include a transition of services period if IBM is assuming responsibility from an existing, incumbent vendor.  In other cases, IBM transitions our services to other companies as well.  So, IBM has valuable experience with transitional services periods that are sometimes required.  In this case, we envision our Emergency and Non-Emergency Notification system as a new service and no particular transition is required because we are not replacing a system with the prototype submission.  However, if the notification system similar to the prototype were ever implemented, we would envision that some County or even State notification systems may be transition to the new system.
 
 
 ***
@@ -642,39 +642,39 @@ _Occasionally, IBM contracts include a transition of services period if IBM is a
 
 **1. What is the scope of the project? What are the key deliverables?**
 
-_The scope of the project was a working software prototype to address the requirements of the Request for Interest # CDT–ADPQ–0117 Pre-Qualified Vendor Pool for Digital Services – Agile Development.  IBM submitted the Working Prototype that demonstrates our agile software development capabilities; including a publicly-available URL to the prototype at the top of a README.md file located in the root directory of your repository.  IBM chose Prototype B as part of our response submission.   Prototype B Requirements including a working prototype will be an application that will allow California residents to establish and manage their profile and receive emergency and non-emergency notifications via email, Short Message Service (SMS), and/or push notification based on the location and contact information provided in their profile and/or the geo-location of their cellphone if they have opted in for this service. In addition, the working prototype will provide the authorized administrative users with the ability to publish notifications and track, and analyze and visualize related data. The working prototype does not need to implement any authentication or authorization against an external directory or authentication mechanism per the RFI._
+The scope of the project was a working software prototype to address the requirements of the Request for Interest # CDT–ADPQ–0117 Pre-Qualified Vendor Pool for Digital Services – Agile Development.  IBM submitted the Working Prototype that demonstrates our agile software development capabilities; including a publicly-available URL to the prototype at the top of a README.md file located in the root directory of your repository.  IBM chose Prototype B as part of our response submission.   Prototype B Requirements including a working prototype will be an application that will allow California residents to establish and manage their profile and receive emergency and non-emergency notifications via email, Short Message Service (SMS), and/or push notification based on the location and contact information provided in their profile and/or the geo-location of their cellphone if they have opted in for this service. In addition, the working prototype will provide the authorized administrative users with the ability to publish notifications and track, and analyze and visualize related data. The working prototype does not need to implement any authentication or authorization against an external directory or authentication mechanism per the RFI.
 
-_Key deliverables:_
+Key deliverables:
 
-_1. Working prototype B_
+1. Working prototype B
 
-_2. Brief description/narrative, no greater than 2,000 words, of the Technical Approach used to create the Working Prototype and placed this description/narrative in the README.md file located in the root directory of its GitHub repository.   The Documentation shows code flow from client UI, to JavaScript library, to REST service to database, pointing to code in the GitHub repository._
+2. Brief description/narrative, no greater than 2,000 words, of the Technical Approach used to create the Working Prototype and placed this description/narrative in the README.md file located in the root directory of its GitHub repository.   The Documentation shows code flow from client UI, to JavaScript library, to REST service to database, pointing to code in the GitHub repository.
 
-_3.  References as listed in the RFI for the Technical Approach._
+3.  References as listed in the RFI for the Technical Approach.
 
-_4. We also demonstrated we followed  the US Digital Services Playbook by providing actions taken and answers, including applicable evidence in the repository._
+4. We also demonstrated we followed  the US Digital Services Playbook by providing actions taken and answers, including applicable evidence in the repository.
 
-_5. Coding and design assets created for the prototype._
+5. Coding and design assets created for the prototype.
 
 
 ***
 
 **2. What are the milestones? How frequent are they?**
 
-_Week 1 - Understand requirements of RFP. Define and scope problem.  Conduct a design thinking session. Reach out to potential resident and admin users and set-up meetings._
+Week 1 - Understand requirements of RFP. Define and scope problem.  Conduct a design thinking session. Reach out to potential resident and admin users and set-up meetings.
 
-_Week 2 - Spike out maps data provided by states and visualization. Develop some back wireframes for the resident user (Brenda).  Develop code for initial feature of the admin (Alan), specifically around creating a campaign. Learn from potential resident and admin users, by having conversations with California County rep and residents living in California._
+Week 2 - Spike out maps data provided by states and visualization. Develop some back wireframes for the resident user (Brenda).  Develop code for initial feature of the admin (Alan), specifically around creating a campaign. Learn from potential resident and admin users, by having conversations with California County rep and residents living in California.
 
-_Week 3 - Finalize Alan functionality; develop Alan wireframes; assemble Twilio and Swagger and Devise integrations. User test InVision wireframes and prototypes with resident and Admin users. Develop a sign-up page for Brenda.  Do playbacks and retrospectives. Complete 50+ percent of documentation._
+Week 3 - Finalize Alan functionality; develop Alan wireframes; assemble Twilio and Swagger and Devise integrations. User test InVision wireframes and prototypes with resident and Admin users. Develop a sign-up page for Brenda.  Do playbacks and retrospectives. Complete 50+ percent of documentation.
 
-_Week 4- Finalize prototype and document. Complete 100 percent of documentation by mid-week._
+Week 4- Finalize prototype and document. Complete 100 percent of documentation by mid-week.
 
 
 ***
 
 **3. What are the performance metrics defined in the contract (e.g., response time, system uptime, time period to address priority issues)?**
 
-_The Prototype, Minimum Viable product did not include performance metrics.  Performance metrics would be identified if the prototype were accepted and a decision made to continue to build out the product.  For an application such as an emergency and non-emergency notification system, the system up time should be very high availability, response times would need to be very fast (e.g., < 3 seconds or less), and priority issues would need to be addressed in short time periods.  The specific metrics would be agreed upon with the users, estimates established as to the time required to incorporate the metrics and then built into the application._
+The Prototype, Minimum Viable product did not include performance metrics.  Performance metrics would be identified if the prototype were accepted and a decision made to continue to build out the product.  For an application such as an emergency and non-emergency notification system, the system up time should be very high availability, response times would need to be very fast (e.g., < 3 seconds or less), and priority issues would need to be addressed in short time periods.  The specific metrics would be agreed upon with the users, estimates established as to the time required to incorporate the metrics and then built into the application.
 
 
 ***
@@ -688,32 +688,32 @@ _The Prototype, Minimum Viable product did not include performance metrics.  Per
 
 **1. A product owner has been identified**
 
-_Marquis Cabrera is the team Product Owner for the ADPQ Prototype._
+Marquis Cabrera is the team Product Owner for the ADPQ Prototype.
 
 ***
 
 **2. All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details**
 
-_The stakeholders all agreed that the product owner has the authority described in the question. The stakeholders for the prototype included IBM executives, managers for the prototype project as well as stakeholders were the users of the application including the administrator and the resident user._
+The stakeholders all agreed that the product owner has the authority described in the question. The stakeholders for the prototype included IBM executives, managers for the prototype project as well as stakeholders were the users of the application including the administrator and the resident user.
 
 
 ***
 
 **3. The product owner has a product management background with technical experience to assess alternatives and weigh tradeoffs**
 
-_The product owner has the necessary product management background and extensive technical experience required for this project._
+The product owner has the necessary product management background and extensive technical experience required for this project.
 
 ***
 
 **4. The product owner has a work plan that includes budget estimates and identifies funding sources**
 
-_The product owner had a work plan with the budget estimated as well as funding sources to develop the prototype.  The prototype funding sources were provided from three organizational units within IBM.  The three units worked together to share the funding for the prototype._  
+The product owner had a work plan with the budget estimated as well as funding sources to develop the prototype.  The prototype funding sources were provided from three organizational units within IBM.  The three units worked together to share the funding for the prototype. 
 
 ***
 
 **5. The product owner has a strong relationship with the contracting officer**
 
-_For the prototype project we considered the product owner to be Marquis Cabrera and the contracting officer to be H.T. Vaught, the Engagement Partner; both are IBM employees.  The Product owner has a strong relationship with the partner and worked closely together in planning for the prototype prior to the RFI release and after the RFI was released and the schedule determined._ 
+For the prototype project we considered the product owner to be Marquis Cabrera and the contracting officer to be H.T. Vaught, the Engagement Partner; both are IBM employees.  The Product owner has a strong relationship with the partner and worked closely together in planning for the prototype prior to the RFI release and after the RFI was released and the schedule determined.
 
 
 ***
