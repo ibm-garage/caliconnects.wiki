@@ -187,13 +187,13 @@ These methods map to the IBM Garage process as follows:  Understand (1-3), Explo
 
 **Play 1.Key Question 6 - What were the key findings?**
 
-We interviewed users from both an administrative and resident perspective to solicit their understanding of what constitutes notifications, emergency & non-emergency, as well as their pain points and opportunities.
+We interviewed users from both an administrative and resident perspective to solicit their understanding of what constitutes notifications, emergency and non-emergency, as well as their pain points and opportunities.
 
 Our key findings:
 
-- Brenda (resident user):  would like to be educated more on California alert system (who sends it, why, and what steps to be taken).  For example, some of the users do not know what Amber Alert is, when they get the notification on their phone from the state iPAWS (Integrated Public Alert and Warning System).  Residents would also like to be able to see alerts for their loved ones, who lives separately in other parts of California.  They would like to be able to have the option to opt-in or opt-out on various methods (e.g., opt to receive via email only, via phone numbers only, or both).
+- Brenda (resident user):  would like to be educated more on the California alert system (who sends it, why, and what steps should be taken).  For example, some of the users do not know what an Amber Alert is, when they get the notification on their phone from the state iPAWS (Integrated Public Alert and Warning System).  Residents would also like to be able to see alerts for their loved ones, who lives separately in other parts of California.  They would like to be able to have the option to opt-in or opt-out of different alert methods (e.g., email, text, or both).
 
-- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see maps of all alert types, and maintain historical data of the alerts.  In addition, able to see the penetration rate of the alerts for analysis (e.g.,  confirmation rates, or number of unreachable users due to invalid phone numbers).  Currently, it is hard to get accurate penetration rate, since phone numbers may be landlines, which have to be removed for analysis purposes.
+- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see a map of all alert types, and maintain historical alert data.  He would also like to see the alert penetration rate for analysis (e.g.,  confirmation rates, or invalid phone numbers).  Currently, it is hard to get accurate penetration rates, since some phone numbers may be landlines.
 
 ***
 
@@ -204,13 +204,14 @@ We documented our findings in the following format:
 - notes and reporting from the conversation with the California County rep
 - links (e.g., websites, survey, and the survey results)
 
-This information is posted in GitHub.
+All documentation was posted in GitHub.
 
 ***
 
 **Play 1.Key Question 8 - How often are you testing with real people?**
 
-We performed the testing with real people during three weeks, once or twice a week.  We interviewed the IBM employee from a different business unit in IBM to get his feedback on our initial prototype, conducted usability testing from people on the street, and regularly have playbacks with manager of an emergency management center in a southern California County as well as with  the IBM employee.
+We performed testing with real people once or twice a week for three weeks.  We interviewed an IBM employee not involved with the project, to get his feedback on our initial prototype, conducted usability testing with people on the street, and regularly had playbacks with the manager of an emergency management center in a southern California County as well as with the IBM employee.    
+
 
 ***
 
