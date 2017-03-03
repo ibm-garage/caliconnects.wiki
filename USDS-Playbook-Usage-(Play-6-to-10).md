@@ -73,54 +73,38 @@ The product owner uses Trello to add or remove a feature, and then prioritizes t
 
 **Play 7.Checklist 1 - Member(s) of the team have experience building popular, high-traffic digital services**
 
-Adam Williams (UX/UI Designer)
-https://www.linkedin.com/in/awilliamsid/
+[Adam Williams (UX/UI Designer)](https://www.linkedin.com/in/awilliamsid/)
+
+[Alex Emrie (Developer)](https://www.linkedin.com/in/alexemrie/)
 
 
-Alex Emrie (Developer)
-https://www.linkedin.com/in/alexemrie/
+[Andrew Cahoon (Agile Coach)](https://www.linkedin.com/in/andrewcahoon/)
+
+[Andy Nguyen (Developer)](https://www.linkedin.com/in/andynhi/)
 
 
-Andrew Cahoon (Agile Coach)
-https://www.linkedin.com/in/andrewcahoon/
-
-Andy Nguyen (Developer)
-https://www.linkedin.com/in/andynhi/
+[Erin Dyer (Business and Digital Performance Analyst)](https://www.linkedin.com/in/erin-dyer-pmp%C2%AE-certified-scrummaster%C2%AE-0508b032/)
 
 
-Erin Dyer (Business and Digital Performance Analyst)
-https://www.linkedin.com/in/erin-dyer-pmp%C2%AE-certified-scrummaster%C2%AE-0508b032/
+[Hobson Vaught (Delivery Manager)](https://www.linkedin.com/in/htvaught/)
 
 
-Hobson Vaught (Delivery Manager)
-https://www.linkedin.com/in/htvaught/
+[Kirk Garner (Technical Architect)](https://www.linkedin.com/in/kirk-garner-93b61413/)
+
+[Lisa Nemecek (Visual Designer)](https://www.linkedin.com/in/lisa-nemecek-6724855/)
+
+[Mary-Sara Jones (Writer/Content Designer/Content Strategist)](https://www.linkedin.com/in/mary-sara-jones196801/)
 
 
-Kirk Garner (Technical Architect)
-https://www.linkedin.com/in/kirk-garner-93b61413/
-
-Lisa Nemecek (Visual Designer)
-https://www.linkedin.com/in/lisa-nemecek-6724855/
+[Marquis Cabrera (Product Owner/Manager)](https://www.linkedin.com/in/arerbacm/)
 
 
-Mary-Sara Jones (Writer/Content Designer/Content Strategist)
-https://www.linkedin.com/in/mary-sara-jones196801/
+[Pier Dinan]https://www.linkedin.com/in/pier-dinan-793644/)
+
+[Rebekah Olsen (UX/UI Designer)](https://www.linkedin.com/in/rebekah-olsen-96656744/)
 
 
-Marquis Cabrera (Product Owner/Manager)
-https://www.linkedin.com/in/arerbacm/
-
-
-Pier Dinan
-https://www.linkedin.com/in/pier-dinan-793644/
-
-Rebekah Olsen (UX/UI Designer)
-https://www.linkedin.com/in/rebekah-olsen-96656744/
-
-
-Savannah Worth (Lead Developer)
-https://www.linkedin.com/in/sdworth/
-
+[Savannah Worth (Lead Developer)](https://www.linkedin.com/in/sdworth/)
 
 ***
 
@@ -178,7 +162,7 @@ Each project undertaken by IBM involves the appropriate privacy, and / or legal 
 
 **Play 8.Checklist 1 - Choose software frameworks that are commonly used by private-sector companies creating similar services**
 
-We used a software framework, Ruby on Rails, and used GitHub as the project repository.  This is a commonly used framework by private sector companies that create similar services.  As an example, demonstrating support of this framework, there were 34,000 likes for the Ruby website as of 21-Feb-2017.
+We used a software framework, [Ruby on Rails](https://github.com/rails/rails), and used GitHub as the project repository.  This is a framework commonly used by private sector companies to create similar services. Demonstrating support of this framework, there were 34,000 likes for the Ruby website as of 21-Feb-2017.
 
 ***
 
@@ -193,7 +177,6 @@ The software is deployed on a portable Docker container for portable development
 
 We posted the local development set up instruction in GitHub.  
 We also use team members on demand, and have released or added members as needed quickly.
-
 
 ***
 
@@ -322,7 +305,7 @@ PureApplication System on POWER® are cloud-in-a-box configurations. They are fu
 
 **Play 9.Key Question 3 - What is the demand or usage pattern for your service?**
 
-Bluemix provides services such as AutoScaling which allow for dynamic scalability both vertically and horizontally across multiple instances. 
+Bluemix provides services such as [AutoScaling](https://console.ng.Bluemix.net/catalog/services/auto-scaling) which allow for dynamic scalability both vertically and horizontally across multiple instances. 
 
 
 ***
