@@ -49,7 +49,7 @@ We are using this [library](https://github.com/fotinakis/swagger-blocks) for the
 
 **g.    Complied with Section 508 of the Americans with Disabilities Act and WCAG 2.0;**
 
-To comply with this requirement, we are using the guidelines from this [checklist](http://webaim.org/standards/508/checklist) , as well as the IBM FED community’s a11y field guide. 
+To comply with this requirement, we are using the guidelines from this [WebAmi Section 508 Checklist(http://webaim.org/standards/508/checklist) , as well as the IBM FED community’s a11y field guide. 
 
 **h.    Created or used a design style guide and/or a pattern library;** 
 
