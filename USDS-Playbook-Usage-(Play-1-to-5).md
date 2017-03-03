@@ -1,3 +1,7 @@
+### (Delete note before final) NOTE TO TEAM - the links will not work until we push to the final GitHub
+
+***
+
 
 ## Play 1: Understand What People Need
 
@@ -31,17 +35,18 @@ We applied a design thinking methodology to understand the users’ needs and go
 
 3. Pain Point Identification
 
-4. To-Be Storyboards
+4. [To-Be Storyboards](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) 
 
-5. Vision Statements
+[2nd To-Be Storyboard](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
 
-6. Assumptions + Risks
+5. [Vision Statements](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
 
-7. Hypothesis
+6. [Assumptions + Risks](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Assumptions_RiskMap.JPG)
+
+7. [Hypothesis](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
 
 8. MVP (Minimum viable product) Definition
 
-Understand (1-3), Explore (4), and Define (5-8).
 These methods map to the IBM Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
 ***
