@@ -12,4 +12,9 @@
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W2k-Playback2.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W2l-Playback3.jpg)
 
+***
+
+___<p align="center">[Link to Survey Video](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/Playbook-videos/SurveyMonkeyVideo.mp4)___
+
+
 
