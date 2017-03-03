@@ -37,15 +37,15 @@ We applied design thinking methodology to understand the users’ needs [goals](
 
 3. Pain Point Identification
 
-4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
+4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
 
-5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
+5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
 
-6. [Assumptions + Risks](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Assumptions_RiskMap.JPG)
+6. [Assumptions + Risks](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Assumptions_RiskMap.JPG)
 
-7. [Hypothesis](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
+7. [Hypothesis](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
 
-8. [MVP (Minimum viable product) definition](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_MVP.JPG)
+8. [MVP (Minimum viable product) definition](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_MVP.JPG)
 
 These methods map to the IBM Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
@@ -59,7 +59,7 @@ We used clickable prototypes to test and validate [design](https://github.com/ib
 
 **Play 1.Checklist 4 - Document the findings about user goals, needs, behaviors, and preferences**
 
-We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufpasuyyc41f5r78qwn https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), needs, behaviors and preferences on the Github project repository. 
+We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufpasuyyc41f5r78qwn https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), needs, behaviors and preferences on the Github project repository. 
 
 [Notes based on conversation with two California residents](https://github.com/ibmbluemixgarage/caliconnects/blob/staging/documentation/Prototype%20Testing/UserTest_WorkingPrototype-MLC-Notes.pdf)
 
@@ -67,13 +67,13 @@ We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufp
 
 **Play 1.Checklist 5 - Share findings with the team and agency leadership**
 
-Retrospectives  [(Image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM2020Design%20Thinking%20Workshop/DesignThinking_Retro_Good.JPG) and [Image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_NotGood.JPG) were conducted periodically throughout the prototype.  We learned what worked and what can be improved.  
+Retrospectives  [(Image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM2020Design%20Thinking%20Workshop/DesignThinking_Retro_Good.JPG) and [Image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_NotGood.JPG) were conducted periodically throughout the prototype.  We learned what worked and what can be improved.  
 
 We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used [Slack](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Slack.jpg) and [Sametime](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Sametime.jpg) (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   
 
 We shared our notes with the Ventura County program manager who was a user, as well.   Also, the team was very direct with each other if something needed to be addressed immediately. 
 
-Create a prioritized list of tasks the user is trying to accomplish, also known as [“user stores”](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Backlog_Epics.JPG) were created in Trello, and were prioritized during [backlog](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/Product_Backlog.pdf) grooming with the Product Owner.
+Create a prioritized list of tasks the user is trying to accomplish, also known as [“user stores”](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Backlog_Epics.JPG) were created in Trello, and were prioritized during [backlog](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/Product_Backlog.pdf) grooming with the Product Owner.
 
 
 ***
