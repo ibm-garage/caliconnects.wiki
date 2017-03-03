@@ -32,7 +32,7 @@ We applied design thinking methodology to understand the users’ needs [goals](
 
 3. Pain Point Identification
 
-4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
+4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.jpg) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.jpg)
 
 5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
 
