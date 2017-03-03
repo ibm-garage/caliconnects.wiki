@@ -389,7 +389,7 @@ For User 2 (Alan), we use sidebar navigation to help them understand where they 
 
 **Play 3.Checklist 4 - Follow accessibility best practices to ensure all people can use the service**
 
-We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository.
+We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a [Technology Accessibility Playbook](https://www.section508.gov/node/320)  which we have posted in our GitHub repository.
 
 We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for guidance and for a [Technology Accessibility Playbook](https://www.section508.gov/node/320) which we posted in our [GitHub repository](https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Prototype%20Design/Technology%20Accessibility%20Playbook%20Version%201%20(last%20updated%206_2_2016.pdf).
 
