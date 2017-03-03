@@ -1,5 +1,6 @@
 https://github.com/ekalinin/github-markdown-toc/blob/master/README.md
-This one above looks better
+
+The one above looks better
 
 ##### Table of Contents  
 [Play 1](#play 1)  
