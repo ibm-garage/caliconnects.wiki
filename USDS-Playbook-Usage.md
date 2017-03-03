@@ -938,7 +938,7 @@ We are using Pair Programming at the Bluemix Garage, in which it allows new team
 
 **Play 9.Checklist 1 - Resources are provisioned on demand**
 
-yyy
+1234567890
 
 ***
 
