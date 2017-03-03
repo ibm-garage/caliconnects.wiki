@@ -1,5 +1,5 @@
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/general-images/W1-Workshop-H.jpg)
-![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1f-agenda.jpg)
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1g-agenda.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1h-EmergencyAlerts.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1i-Non-EmergencyAlerts.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1j-CA-User-Personna.jpg)
