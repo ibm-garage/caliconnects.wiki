@@ -29,7 +29,7 @@ As part of the production deployment of the notification application, the projec
 
 **Play 11.Checklist 4 - Consider whether the user should be able to access, delete, or remove their information from the service**
 
-The user will be able to add, modify, or delete information from the service.  We have Manage Profile feature for the users, who can access and edit/change their profiles.  Users can also cancel their account.
+The user will be able to add, modify, or delete information from the service.  We have Manage Profile feature for the users, who can access and edit/change their profiles.  Users (residents) can also cancel their account.
 
 
 ***
@@ -71,7 +71,7 @@ We plan to only collect phone number, home address and other addresses of intere
 
 **Play 11.Key Question 3 - How does a user access, correct, delete, or remove personal information?**
 
-In the application, there is an edit/manage profile feature, where the user can access, correct, delete, or remove their personal information.  They can also cancel their account from the service.
+In the application, there is an edit/manage profile feature, where the user (residents) can access, correct, delete, or remove their personal information.  They can also cancel their account from the service.
 
 ***
 
