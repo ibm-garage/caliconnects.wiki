@@ -99,7 +99,7 @@ The product owner uses Trello to add or remove a feature, and then prioritizes t
 [Marquis Cabrera (Product Owner/Manager)](https://www.linkedin.com/in/arerbacm/)
 
 
-[Pier Dinan]https://www.linkedin.com/in/pier-dinan-793644/)
+[Pier Dinan](https://www.linkedin.com/in/pier-dinan-793644/)
 
 [Rebekah Olsen (UX/UI Designer)](https://www.linkedin.com/in/rebekah-olsen-96656744/)
 
