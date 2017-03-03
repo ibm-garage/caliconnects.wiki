@@ -14,7 +14,7 @@
 
 ***
 
-___<p align="center">[Link to Survey Video](https://github.com/ibmbluemixgarage/caliconnects/blob/staging/documentation/Playbook-videos/SurveyMonkeyVideo.mp4)___
+___<p align="center">[Link to Survey Video](https://vimeo.com/206618305)___
 
 
 
