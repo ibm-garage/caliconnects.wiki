@@ -30,11 +30,11 @@ We are using the following "user-centric design" techniques and/or tools:
 
 1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
 
-2. [Personna/Admin](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG)
+2. [Personna/Admin](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG)
 
 3. Pain Point Identification
 
-4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
+4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.jpg) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.jpg)
 
 5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
 
