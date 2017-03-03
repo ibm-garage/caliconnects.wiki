@@ -1,3 +1,4 @@
+![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/general-images/W1-Schedule-H.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1Sa-overview.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1Sb-garage1.jpg)
 ![](https://github.com/ibmbluemixgarage/shiny-fawn/blob/staging/documentation/playbook-images/W1Sc-garage2.jpg)
