@@ -277,180 +277,106 @@ We conducted usability and usefulness testing with the users, interviews them an
 ***
 
 
-### KEY QUESTION
-
-***
-
-**Play 11.Key Question 1 - xxxx**
-
-yyy
-
-***
-
-**Play 11.Key Question 2 - xxxx**
-
-yyy
-
-***
-
-**Play 11.Key Question 3 - xxxx**
-
-yyy
-
-***
-
-**Play 11.Key Question 4 - xxxx**
-
-yyy
-
-***
-
-**Play 11.Key Question 5 - xxxx**
-
-yyy
-
-***
-
-**Play 11.Key Question 6 - xxxx**
-
-yyy
-
-***
 
 
-
-
-## Play ###: ABC
+## Play 13: Default to open
 
 ### CHECKLIST
 
 ***
 
-**Play 9.Checklist 1 - XYZ**
+**Play 13.Checklist 1 - Offer users a mechanism to report bugs and issues, and be responsive to these reports**
+
+Currently, we capture feedback from the users, and create new stories or chores/tasks on our Product Backlog in Trello (the tool to manage stories and tasks) for issues reported by them.  
+
+With XP (Extreme Programming) Agile method, written test scripts run automatically.  We fix the bugs immediately until the build is clean (i.e., no errors when running and testing the build).
+
+Theoretically we could activate the email link under 'i' icon, for the users to report bugs and issues, when deploying the system in production.  We could also create a FAQ (Frequently Asked Questions) page and/or community page for users to search for solution and collaborate with other users with similar issue.
+
+
+***
+
+**Play 13.Checklist 2 - Provide datasets to the public, in their entirety, through bulk downloads and APIs (application programming interfaces)**
+
+Not applicable at this time, since we are using government datasets, i.e., not providing our own.   All data used are public and pulled from NOAA (National Oceanic and Atmospheric Administration).
+
+***
+
+**Play 13.Checklist 3 - XYZ**
 
 yyy
 
 ***
 
-**Play 9.Checklist 2 - XYZ**
+**Play 13.Checklist 4 - XYZ**
 
 yyy
 
 ***
 
-**Play 9.Checklist 3 - XYZ**
+**Play 13.Checklist 5 - XYZ**
 
 yyy
 
 ***
 
-**Play 9.Checklist 4 - XYZ**
+**Play 13.Checklist 6 - XYZ**
 
 yyy
 
 ***
 
-**Play 9.Checklist 5 - XYZ**
+**Play 13.Checklist 7 - XYZ**
 
 yyy
 
 ***
 
-**Play 9.Checklist 6 - XYZ**
+**Play 13.Checklist 8 - XYZ**
 
 yyy
 
 ***
 
-**Play 9.Checklist 7 - XYZ**
+**Play 13.Checklist 9 - XYZ**
 
 yyy
 
 ***
 
-**Play 9.Checklist 8 - XYZ**
-
-yyy
-
-***
-
-**Play 9.Checklist 9 - XYZ**
-
-yyy
-
-***
-
-**Play 9.Checklist 10 - XYZ**
-
-yyy
-
-***
 
 
 ### KEY QUESTION
 
 ***
 
-**Play 9.Key Question 1 - xxxx**
+**Play 13.Key Question 1 - xxxx**
 
 yyy
 
 ***
 
-**Play 9.Key Question 2 - xxxx**
+**Play 13.Key Question 2 - xxxx**
 
 yyy
 
 ***
 
-**Play 9.Key Question 3 - xxxx**
+**Play 13.Key Question 3 - xxxx**
 
 yyy
 
 ***
 
-**Play 9.Key Question 4 - xxxx**
+**Play 13.Key Question 4 - xxxx**
 
 yyy
 
 ***
 
-**Play 9.Key Question 5 - xxxx**
+**Play 13.Key Question 5 - xxxx**
 
 yyy
 
 ***
 
-**Play 9.Key Question 6 - xxxx**
-
-yyy
-
-***
-
-**Play 9.Key Question 7 - xxxx**
-
-yyy
-
-***
-
-**Play 9.Key Question 8 - xxxx**
-
-yyy
-
-***
-
-**Play 9.Key Question 9 - xxxx**
-
-yyy
-
-***
-
-**Play 9.Key Question 10 - xxxx**
-
-yyy
-
-***
-
-
-
-[Go to Play 1 - 8](https://github.com/ibmbluemixgarage/shiny-fawn/wiki/USDS-Playbook-Usage-%28Play-1-to-8%29)
