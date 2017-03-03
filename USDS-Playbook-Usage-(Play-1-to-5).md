@@ -62,9 +62,9 @@ We posted our findings about user [goals](https://github.com/ibmbluemixgarage/ca
 
 **Play 1.Checklist 5 - Share findings with the team and agency leadership**
 
-Retrospectives  [(Image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_Good.JPG) and [Image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_NotGood.JPG) were conducted periodically throughout the prototype.  We learned what worked and what can be improved.  
+Retrospectives  [(Image 1](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_Good.JPG) and [Image 2)](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/IBM%20Design%20Thinking%20Workshop/DesignThinking_Retro_Not_Good.JPG) were conducted periodically throughout the prototype.  We learned what worked and what can be improved.  
 
-We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used [Slack](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Slack.jpg) and [Sametime](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Sametime.jpg) (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   
+We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used [Slack](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Slack.jpg) and [Sametime](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Sametime.jpg) (our online collaboration tools) to share findings with whole team; then daily stands up and team calls.   
 
 We shared our notes with the Ventura County program manager who was a user, as well.   Also, the team was very direct with each other if something needed to be addressed immediately. 
 
