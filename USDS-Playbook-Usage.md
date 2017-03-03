@@ -51,29 +51,29 @@ We used clickable prototypes to test and validate design direction with the admi
 
 **4. Document the findings about user goals, needs, behaviors, and preferences**
 
-_We posted our findings about user goals, needs, behaviors and preferences on the Github project repository._
+We posted our findings about user goals, needs, behaviors and preferences on the Github project repository.
 
 ***
 
 **5. Share findings with the team and agency leadership**
 
-_Retrospectives were conducted periodically throughout the prototype.  We learned what worked and what could be improved._
+Retrospectives were conducted periodically throughout the prototype.  We learned what worked and what could be improved.
 
-_We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used Slack and SameTime (our online collaboration tools) to share findings with the whole team; then we did daily stands up and team calls.   We shared our notes with the Ventura County program manager who was a user, as well._
+We had weekly playbacks to share with the larger team how the working prototype was being developed. In addition, we used Slack and SameTime (our online collaboration tools) to share findings with the whole team; then we did daily stands up and team calls.   We shared our notes with the Ventura County program manager who was a user, as well.
 
-_Also, the team was very direct with each other if something needed to be addressed immediately._
+Also, the team was very direct with each other if something needed to be addressed immediately.
 
 ***
 
 **6. Create a prioritized list of tasks the user is trying to accomplish, also known as “user stories”**
 
-_User stories were created in Trello, and were prioritized during backlog grooming with the Product Owner._
+User stories were created in Trello, and were prioritized during backlog grooming with the Product Owner.
 
 ***
 
 **7. As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs**
 
-_We conducted usability and usefulness testing with the users during prototyping._
+We conducted usability and usefulness testing with the users during prototyping.
 
 ***
 
@@ -85,53 +85,53 @@ _We conducted usability and usefulness testing with the users during prototyping
 
 **1. Who are your primary users?**
 
-_Our primary users are:  California Residents and State Officials (Administrators)._
+Our primary users are:  California Residents and State Officials (Administrators).
 
-_We created these two personas as the composites of what we learned based on interviews with users who are California residents, including a California County employee in a role similar to the Admin in Prototype B (Ventura County Admin)._
+We created these two personas as the composites of what we learned based on interviews with users who are California residents, including a California County employee in a role similar to the Admin in Prototype B (Ventura County Admin).
 
 ***
 
 **2. What user needs will this service address?**
 
-_The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:_
+The user needs were identified based on the set of activities the team conducted (surveys, and interviews) for the two personas:
 
-_Persona 1 is "Alan", the System Administrator:_
-_This user's needs include the ability to refine the alert process, create and publish alerts, manage different types or categories of alerts, set automatic alerts, and measure notifications (penetration or awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.)._
+Persona 1 is "Alan", the System Administrator:
+This user's needs include the ability to refine the alert process, create and publish alerts, manage different types or categories of alerts, set automatic alerts, and measure notifications (penetration or awareness).  Additionally, the service needs to have improved visualization (able to map an area), analytics (can drill down per street, zip code, city, county, etc.).
 
-_Persona 2  is "Brenda", a California resident:_
-_This user's needs include the ability to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts._
+Persona 2  is "Brenda", a California resident:
+This user's needs include the ability to control the alerts that she receives, provide additional phone numbers or emails, add family network (be able to track multiple locations), and utilize social media to provide feedback and share alerts.
 
 
 
-_Based on the prioritization, our prototype MVP is as follows (other features will be for the future releases):_
+Based on the prioritization, our prototype MVP is as follows (other features will be for the future releases):_
 
-_For Alan:_
+For Alan:
 
-_- Login using a valid credential_
+- Login using a valid credential
 
-_- Create new alert notification (we call it 'Campaign')_
+- Create new alert notification (we call it 'Campaign')
 
-_- Send notification for an area (using street, zip, or city level)_
+- Send notification for an area (using street, zip, or city level)
 
-_- View created alerts (message, date & time, and recipients)_
+- View created alerts (message, date & time, and recipients)
 
-_- View alerts events based on alert category_
+- View alerts events based on alert category
 
-_For Brenda:_
+For Brenda:
 
-_- Sign up or Login (if user has signed up)_
+- Sign up or Login (if user has signed up)
 
-_- Password setting is validated_
+- Password setting is validated
 
-_- Enter profile info (phone, email, and address)_
+- Enter profile info (phone, email, and address)
 
-_- Manage profile (edit phone, email, and address)_
+- Manage profile (edit phone, email, and address)
 
-_- Receive alerts via email and phone (based on provided address)_
+- Receive alerts via email and phone (based on provided address)
 
-_- Can view the alert and click the link provided in email or text_
+- Can view the alert and click the link provided in email or text
 
-_- Cancel account_
+- Cancel account
 
 
 
@@ -140,74 +140,74 @@ _- Cancel account_
 
 **3. Why does the user want or need this service?**
 
-_We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our empathy map, it also represents a group of users or customer segment.  The four quadrants of the empathy map include what the customers say, think, feel, and do.  Each member of the team used sticky notes to identify their perspectives regarding the customer.  Then, the team grouped these into similar categories._
+We created an empathy map that was used to gain insight into our customers.  In this instance, while we used individuals for our empathy map, it also represents a group of users or customer segment.  The four quadrants of the empathy map include what the customers say, think, feel, and do.  Each member of the team used sticky notes to identify their perspectives regarding the customer.  Then, the team grouped these into similar categories.
 
-_For Alan:_
-_This user needs the service to publish concise event based alerts to engage California residents and continuously improve communication for safety and awareness._
+For Alan:
+This user needs the service to publish concise event based alerts to engage California residents and continuously improve communication for safety and awareness.
 
-_For Brenda:_
-_This user needs the service to subscribe to receive alerts from the state based, on the location that she cares about and appropriately act on the alerts._
+For Brenda:
+This user needs the service to subscribe to receive alerts from the state based, on the location that she cares about and appropriately act on the alerts.
 
 ***
 
 **4. Which people will have the most difficulty with the service?**
 
-_Users who do not have access to a computer or a phone capable of receiving text messages, and users whose devices are offline would have the most difficulty with the service and would not be able to use the service._
+Users who do not have access to a computer or a phone capable of receiving text messages, and users whose devices are offline would have the most difficulty with the service and would not be able to use the service.
 
 ***
 
 **5. Which research methods were used?**
 
-_A variety of research methods were used including  1) In person interviews 2) Surveys 3) Phone interviews with California County emergency management staff and residents.  We engaged users during the design and development of the prototype, and conducted usability and usefulness testing using a clickable prototype.  Using their feedback, we made ongoing adjustments to the prototype._
+A variety of research methods were used including  1) In person interviews 2) Surveys 3) Phone interviews with California County emergency management staff and residents.  We engaged users during the design and development of the prototype, and conducted usability and usefulness testing using a clickable prototype.  Using their feedback, we made ongoing adjustments to the prototype.
 
-_We applied our design thinking methodology and conducted workshops using the following methods:_
+We applied our design thinking methodology and conducted workshops using the following methods:
 
-_1. Ideation of Alert types (Emergency and Non-Emergency)_
+1. Ideation of Alert types (Emergency and Non-Emergency)
 
-_2. Personas + Empathy Maps_
+2. Personas + Empathy Maps
 
-_3. Pain Point Identification_
+3. Pain Point Identification
 
-_4. To-Be Storyboards_
+4. To-Be Storyboards
 
-_5. Vision Statements_
+5. Vision Statements
 
-_6. Assumptions + Risks_
+6. Assumptions + Risks
 
-_7. Hypothesis_
+7. Hypothesis
 
-_8. MVP (Minimum viable product) Definition_
+8. MVP (Minimum viable product) Definition
 
-_These methods map to the Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8)._
+These methods map to the Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
 ***
 
 **6. What were the key findings?**
 
-_We interviewed users from both an administrative and resident perspective to solicit their understanding of what constitutes notifications, emergency & non-emergency, as well as their pain points and opportunities._
+We interviewed users from both an administrative and resident perspective to solicit their understanding of what constitutes notifications, emergency & non-emergency, as well as their pain points and opportunities.
 
-_Our key findings:_
+Our key findings:
 
-_- Brenda (resident user):  would like to be educated more on California alert system (who sends it, why, and what steps to be taken).  For example, some of the users do not know what Amber Alert is, when they get the notification on their phone from the state iPAWS (Integrated Public Alert and Warning System).  Residents would also like to be able to see alerts for their loved ones, who lives separately in other parts of California.  They would like to be able to have the option to opt-in or opt-out on various methods (e.g., opt to receive via email only, via phone numbers only, or both)._
+- Brenda (resident user):  would like to be educated more on California alert system (who sends it, why, and what steps to be taken).  For example, some of the users do not know what Amber Alert is, when they get the notification on their phone from the state iPAWS (Integrated Public Alert and Warning System).  Residents would also like to be able to see alerts for their loved ones, who lives separately in other parts of California.  They would like to be able to have the option to opt-in or opt-out on various methods (e.g., opt to receive via email only, via phone numbers only, or both).
 
-_- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see maps of all alert types, and maintain historical data of the alerts.  In addition, able to see the penetration rate of the alerts for analysis (e.g.,  confirmation rates, or number of unreachable users due to invalid phone numbers).  Currently, it is hard to get accurate penetration rate, since phone numbers may be landlines, which have to be removed._ 
+- Alan (admin user): would like to able to create and send alerts based on location proximity of the users addresses, see maps of all alert types, and maintain historical data of the alerts.  In addition, able to see the penetration rate of the alerts for analysis (e.g.,  confirmation rates, or number of unreachable users due to invalid phone numbers).  Currently, it is hard to get accurate penetration rate, since phone numbers may be landlines, which have to be removed.
 
 ***
 
 **7. How were the findings documented? Where can future team members access the documentation?**
 
-_We documented our findings in the following format:_
-_- videos and photos (e.g., of the interviews and workshops)_
-_- notes and reporting from the conversation with the California County rep_
-_- links (e.g., websites, survey, and the survey results)_
+We documented our findings in the following format:
+- videos and photos (e.g., of the interviews and workshops)
+- notes and reporting from the conversation with the California County rep
+- links (e.g., websites, survey, and the survey results)
 
-_This information is posted in GitHub._
+This information is posted in GitHub.
 
 ***
 
 **8. How often are you testing with real people?**
 
-_We performed the testing with real people during three weeks, once or twice a week.  We interviewed the IBM employee from a different business unit in IBM to get his feedback on our initial prototype, conducted usability testing from people on the street, and regularly have playbacks with manager of an emergency management center in a southern California County as well as with  the IBM employee._
+We performed the testing with real people during three weeks, once or twice a week.  We interviewed the IBM employee from a different business unit in IBM to get his feedback on our initial prototype, conducted usability testing from people on the street, and regularly have playbacks with manager of an emergency management center in a southern California County as well as with  the IBM employee.
 
 ***
 
@@ -220,48 +220,48 @@ _We performed the testing with real people during three weeks, once or twice a w
 
 **1. Understand the different points at which people will interact with the service – both online and in person**
 
-_There are various touchpoints in the process for the two types of users; resident, and public officials (administrators)._
+There are various touchpoints in the process for the two types of users; resident, and public officials (administrators).
 
-_The resident interacts in the following ways: signing-up (after receiving notice of the application via public education or word of mouth or advertising), managing profile(s), testing SMS alerts, and, ultimately, receiving SMS alerts when the administrator user pushes a notification using our system._
+The resident interacts in the following ways: signing-up (after receiving notice of the application via public education or word of mouth or advertising), managing profile(s), testing SMS alerts, and, ultimately, receiving SMS alerts when the administrator user pushes a notification using our system.
 
-_The administrative interaction with the system is through the log-in to the system when actions may be created:  create alert, view active campaigns, end a campaign, etc._
+The administrative interaction with the system is through the log-in to the system when actions may be created:  create alert, view active campaigns, end a campaign, etc.
 
 ***
 
 **2. Identify pain points in the current way users interact with the service, and prioritize these according to user needs**
 
-_The users pain points that we identified are based on our interviews with the users, the Empathy Maps and Vision Statements through our persona Brenda (the resident), and Alan (the administrator)._
+The users pain points that we identified are based on our interviews with the users, the Empathy Maps and Vision Statements through our persona Brenda (the resident), and Alan (the administrator).
 
-_For Brenda, the pain points are:_
-_- Need better education on the state alert/notification system.  For example, currently there is a Federal system to send alert/notification through IPAWS (integrated Public Alert and Warning System) for AMBER alert.  However, many users are not aware of what AMBER alert is, why it was sent, and who sent it.  Also, it is not clear what steps that need to be taken upon receiving alert._
+For Brenda, the pain points are:
+- Need better education on the state alert/notification system.  For example, currently there is a Federal system to send alert/notification through IPAWS (integrated Public Alert and Warning System) for AMBER alert.  However, many users are not aware of what AMBER alert is, why it was sent, and who sent it.  Also, it is not clear what steps that need to be taken upon receiving alert.
 
-_For Alan, the pain points are:_
-_- Current process of notifications could be simpler_
-_- Number of character limit on the text message, means shorter message may not be as clear as longer ones_
-_- Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)_
-_- Time consuming when analyzing penetration rate, since some #s are unreachable due to landlines, which have to be removed_
+For Alan, the pain points are:
+- Current process of notifications could be simpler
+- Number of character limit on the text message, means shorter message may not be as clear as longer ones_
+- Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)
+- Time consuming when analyzing penetration rate, since some #s are unreachable due to landlines, which have to be removed
 
 
 ***
 
 **3. Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service**
 
-_The prototype is a fully online product and there is no offline capability in the prototype, it is a responsive web application.  The administrative user must be online for access to the web application.  The resident user must be online when using the web application either when signing up for alerts, viewing or alerts or managing or view other information.  The resident user must have a cell phone capable of receiving text alerts.  In the future, the application could be expanded beyond the Minimum Viable Product, so that those users who are not capable of receiving alerts on a cell phone capable of text alerts, through other means, such as a phone call or other notification approach._
+The prototype is a fully online product and there is no offline capability in the prototype, it is a responsive web application.  The administrative user must be online for access to the web application.  The resident user must be online when using the web application either when signing up for alerts, viewing or alerts or managing or view other information.  The resident user must have a cell phone capable of receiving text alerts.  In the future, the application could be expanded beyond the Minimum Viable Product, so that those users who are not capable of receiving alerts on a cell phone capable of text alerts, through other means, such as a phone call or other notification approach.
 
-_We considered a few offline scenarios, such as a user seeing an incident and reporting it through our application for a System Administrator to be able to draft alerts or analyze data offline.  These offline scenarios are a nice-to-haves, but due to time constraints we are not implementing offline features at this time in the Minimum Viable Product (MVP)._
+We considered a few offline scenarios, such as a user seeing an incident and reporting it through our application for a System Administrator to be able to draft alerts or analyze data offline.  These offline scenarios are a nice-to-haves, but due to time constraints we are not implementing offline features at this time in the Minimum Viable Product (MVP).
 
 
 ***
 
 **4. Develop metrics that will measure how well the service is meeting user needs at each step of the service**
 
-_Defined metrics are as follows (to be monitored after deployment):_
+Defined metrics are as follows (to be monitored after deployment):
 
-_Quantitatively:_
-_Saved time for admin user.  Penetration metrics for admin user (% of user response)._
+Quantitatively:
+Saved time for admin user.  Penetration metrics for admin user (% of user response).
 
-_Qualitatively:_
-_How CA residents feel the safeness by using this system._
+Qualitatively:
+How CA residents feel the safeness by using this system.
 
 
 ***
@@ -272,59 +272,59 @@ _How CA residents feel the safeness by using this system._
 
 **1. What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?**
 
-_From talking with users, we learned that public education is a big deal.  Based on our interview with a California County Emergency Management Center, we learned that some residents do not know who is sending the alerts or why they are receiving them (i.e. Amber alerts).  Many residents learn of emergency and non-emergency from radio, TV, and other news media.  Some users are willing to sign up / opt-in to receiving weather alerts, as well as sign up for MyHazards/Cal Fires apps that send Emergency and Non-Emergency alert._
+From talking with users, we learned that public education is a big deal.  Based on our interview with a California County Emergency Management Center, we learned that some residents do not know who is sending the alerts or why they are receiving them (i.e. Amber alerts).  Many residents learn of emergency and non-emergency from radio, TV, and other news media.  Some users are willing to sign up / opt-in to receiving weather alerts, as well as sign up for MyHazards/Cal Fires apps that send Emergency and Non-Emergency alert.
 
-_Currently, the Admin user buys data from wireless telephone companies, receive data from white pages and yellow pages, then they send notifications.  The admin users have the ability to use Everbridge / Nixle (Emergency Notification System focusing on public safety), EAS (Emergency Alert System), IPAWS (Integrated Public Alert and Warning System), and other custom systems._
+Currently, the Admin user buys data from wireless telephone companies, receive data from white pages and yellow pages, then they send notifications.  The admin users have the ability to use Everbridge / Nixle (Emergency Notification System focusing on public safety), EAS (Emergency Alert System), IPAWS (Integrated Public Alert and Warning System), and other custom systems.
 
 
 ***
 
 **2. Where are user pain points in the current way people accomplish the task?**
 
-_For Brenda, the pain points are:_
+For Brenda, the pain points are:_
 
-_- Need better education on the state alert/notification system.  For example, currently there is a Federal system to send alert/notification through IPAWS (integrated Public Alert and Warning System) for AMBER alert.  However, many users are not aware of what AMBER alert is, why it was sent, and who sent it.  Also, it is not clear what steps that need to be taken upon receiving alert._
+- Need better education on the state alert/notification system.  For example, currently there is a Federal system to send alert/notification through IPAWS (integrated Public Alert and Warning System) for AMBER alert.  However, many users are not aware of what AMBER alert is, why it was sent, and who sent it.  Also, it is not clear what steps that need to be taken upon receiving alert.
 
-_For Alan, the pain points are:_
+_For Alan, the pain points are:
 
-_- Current process of notifications could be simpler_
+- Current process of notifications could be simpler
 
-_- # of character limit on the text message, means shorter message may not be as clear as longer ones_
+- # of character limit on the text message, means shorter message may not be as clear as longer ones
 
-_- Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)_
+- Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)
 
-_- Time consuming when analyzing penetration rate, since some #s are unreachable due to landlines, which have to be removed_
+- Time consuming when analyzing penetration rate, since some #s are unreachable due to landlines, which have to be removed
 
 
 ***
 
 **3. Where does this specific project fit into the larger way people currently obtain the service being offered?**
 
-_The state has multiple tools it uses to provide emergency and non-emergency notifications.  For example, EAS (Emergency Alert System), WEA/Wireless Emergency Alerts (IPAWs/Integrated Public Alert & Warning System), Radio, Web, and Phone.  In addition, specific agencies have their own custom tools.  This app is more about public education for resident the user and simplifying the send features for the admin user.  However, the tools the state is currently using are pretty sophisticated._
+The state has multiple tools it uses to provide emergency and non-emergency notifications.  For example, EAS (Emergency Alert System), WEA/Wireless Emergency Alerts (IPAWs/Integrated Public Alert & Warning System), Radio, Web, and Phone.  In addition, specific agencies have their own custom tools.  This app is more about public education for resident the user and simplifying the send features for the admin user.  However, the tools the state is currently using are pretty sophisticated.
 
 
 ***
 
 **4. What metrics will best indicate how well the service is working for its users?**
 
-_Defined metrics as follows (to be monitored after deployment) that would identify how well the service is meeting the user needs at each step._
+Defined metrics as follows (to be monitored after deployment) that would identify how well the service is meeting the user needs at each step.
 
-_For Administrative user:_
+For Administrative user:
 
-_- The amount of time saved by the administrative user (as a result of having an electronic means of notification and relying on that as a primary means of notification)_
+- The amount of time saved by the administrative user (as a result of having an electronic means of notification and relying on that as a primary means of notification)
 
-_- The number of notifications that did not reach the intended users (failed delivery attempts)_
+- The number of notifications that did not reach the intended users (failed delivery attempts)
 
-_- The degree to which the notification service reaches residents as measured by penetration metrics targeted by the various geographic areas (such as a street level, zip code level, etc.).  Contacting residents through the Notification system will save time for the administrator and potentially save time and lives for the resident._
+- The degree to which the notification service reaches residents as measured by penetration metrics targeted by the various geographic areas (such as a street level, zip code level, etc.).  Contacting residents through the Notification system will save time for the administrator and potentially save time and lives for the resident.
 
-_For Resident users:_
-_- Whether Californians feel safer as a result of using the system (for emergency notifications)_
+For Resident users:
+- Whether Californians feel safer as a result of using the system (for emergency notifications)
 
-_- Whether Californians feel the notifications are received in such a manner (timeliness and level of detail) that they are able to receive just the information they need_
+- Whether Californians feel the notifications are received in such a manner (timeliness and level of detail) that they are able to receive just the information they need
 
-_- Whether Californians have acted on the notifications (percentage of time)_
+- Whether Californians have acted on the notifications (percentage of time)
 
-_- The degree to which notifications were received which enabled the resident to not take any action_
+- The degree to which notifications were received which enabled the resident to not take any action
 
 
 ***
@@ -338,49 +338,48 @@ _- The degree to which notifications were received which enabled the resident to
 
 **1. Create or use an existing, simple, and flexible design style guide for the service**
 
-_We used a design style guide in addition to the US Web Design Standards._
-_We used a design style guide that we created, in addition to the US Web Design Standards._
+We used a design style guide in addition to the US Web Design Standards.
+We used a design style guide that we created, in addition to the US Web Design Standards.
 
 
 ***
 
 **2. Use the design style guide consistently for related digital services**
 
-_We use the same style guide for both the resident user and the administrator (these were identified by the persona "Brenda" and "Allan")._
+We use the same style guide for both the resident user and the administrator (these were identified by the persona "Brenda" and "Allan").
 
 ***
 
 **3. Give users clear information about where they are in each step of the process**
 
-_Our prototypes for User 1 (Brenda) uses breadcrumbs to know where they are on the sign up process._
-_For User 2 (Alan), we use sidebar navigation to help them understand where they are in the system._
+Our prototypes for User 1 (Brenda) uses breadcrumbs to know where they are on the sign up process.
+For User 2 (Alan), we use sidebar navigation to help them understand where they are in the system.
 
 ***
 
 **4. Follow accessibility best practices to ensure all people can use the service**
 
-_We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository_
+We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository
 
 
 ***
 
 **5. Provide users with a way to exit and return later to complete the process**
 
-_Users are able to complete process (sign up) at a later time._
+Users are able to complete process (sign up) at a later time.
 
 ***
 
 **6. Use language that is familiar to the user and easy to understand**
 
-_We used conversational UI, that is easy to understand, to guide the users through the process (sign up)._
+We used conversational UI, that is easy to understand, to guide the users through the process (sign up).
 
-_The first release will be in English only, and future release could be included in other languages prioritized by the demographics associated with the California population._ 
-
+The first release will be in English only, and future release could be included in other languages prioritized by the demographics associated with the California population. 
 ***
 
 **7. Use language and design consistently throughout the service, including online and offline touch points**
 
-_We are using a Style Guide to keep a consistent language and design throughout the system._
+We are using a Style Guide to keep a consistent language and design throughout the system.
 
 ***
 
@@ -390,38 +389,38 @@ _We are using a Style Guide to keep a consistent language and design throughout 
 
 **1. What primary tasks are the user trying to accomplish?**
 
-_We identified the primary tasks based on the personas:_
+We identified the primary tasks based on the personas:
 
-_1 - Brenda (the resident user), needs to be able to create her profile, receive alerts, and click more info links on the alerts_
+1 - Brenda (the resident user), needs to be able to create her profile, receive alerts, and click more info links on the alerts
 
-_2 - Alan (the admin user) needs to be able to publish alerts, manage and update alerts, track metrics of alert penetration, and use existing data to inform publishing of alerts._
+2 - Alan (the admin user) needs to be able to publish alerts, manage and update alerts, track metrics of alert penetration, and use existing data to inform publishing of alerts.
 
 
 ***
 
 **2. Is the language as plain and universal as possible?**
 
-_We seek input of the language from the Usability testing and made the adjustment according to users' feedback._
+We seek input of the language from the Usability testing and made the adjustment according to users' feedback.
 
 ***
 
 **3. What languages is your service offered in?**
 
-_Initially we are using English.  Other languages will be in future releases and prioritized based on demographics in the California population:  Chinese, Russian, Spanish, Vietnamese, Arabic, Armenian, Cambodian, Farsi, Hmong, Korean, Lao, and Tagalog._
+Initially we are using English.  Other languages will be in future releases and prioritized based on demographics in the California population:  Chinese, Russian, Spanish, Vietnamese, Arabic, Armenian, Cambodian, Farsi, Hmong, Korean, Lao, and Tagalog.
 
 
 ***
 
 **4. If a user needs help while using the service, how do they go about getting it?**
 
-_The resident user will be able to send an email, if they have questions about the CaliConnect App.  We tested the help desk feature with users.  When we asked resident users how they would go about getting help, they clicked the "i" (information) icon that displayed on the page._
+The resident user will be able to send an email, if they have questions about the CaliConnect App.  We tested the help desk feature with users.  When we asked resident users how they would go about getting help, they clicked the "i" (information) icon that displayed on the page.
 
 
 ***
 
 **5. How does the service’s design visually relate to other government services?**
 
-_We are using the federal style guide applied to the State of CA brand guidelines to make the system feel like it belongs to State of CA._
+We are using the federal style guide applied to the State of CA brand guidelines to make the system feel like it belongs to State of CA.
 
 
 ***
@@ -435,61 +434,61 @@ _We are using the federal style guide applied to the State of CA brand guideline
 
 **1. Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed**
 
-_The initial prototype went live on week 2, with limited features for Alan, the administrator.  We completed the MVP of the prototype in three weeks._
+The initial prototype went live on week 2, with limited features for Alan, the administrator.  We completed the MVP of the prototype in three weeks.
 
 
 ***
 
 **2. Run usability tests frequently to see how well the service works and identify improvements that should be made**
 
-_We performed build and deploy daily, and did the usability testing (within the team and/or with the external users) more than once a week._
+We performed build and deploy daily, and did the usability testing (within the team and/or with the external users) more than once a week.
 
 
 ***
 
 **3. Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
 
-_The team ran daily standups, and used collaboration tools, such as Slack, Box, and Sametime._
+The team ran daily standups, and used collaboration tools, such as Slack, Box, and Sametime.
 
 ***
 
 **4. Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners**
 
-_The Product Owner (PO) worked closely with 3 developers and 2 designers on a daily basis.  The PO talked with  them and other team members  on a daily basis._
+The Product Owner (PO) worked closely with 3 developers and 2 designers on a daily basis.  The PO talked with  them and other team members  on a daily basis.
 
 
 ***
 
 **5. Release features and improvements multiple times each month**
 
-_We performed build and deploy daily._
+We performed build and deploy daily.
 
 
 ***
 
 **6. Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”**
 
-_We have feature backlog and listed the priority for each of the features.  We implemented the XP Agile methodology, which presumes bugs to be fixed immediately after testing.  Therefore, we only track features in Trello, which is our Agile tool to manage the product/features backlog._
+We have feature backlog and listed the priority for each of the features.  We implemented the XP Agile methodology, which presumes bugs to be fixed immediately after testing.  Therefore, we only track features in Trello, which is our Agile tool to manage the product/features backlog.
 
 
 ***
 
 **7. Use a source code version control system**
 
-_We utilized GitHub to control source code versioning._
+We utilized GitHub to control source code versioning.
 
 
 ***
 
 **8. Give the entire project team access to the issue tracker and version control system**
 
-_We granted the team access to Git (for version control system) and Trello (for issue tracker)._
+We granted the team access to Git (for version control system) and Trello (for issue tracker).
 
 ***
 
 **9. Use code reviews to ensure quality**
 
-_Developers performed code reviews during the paired programming session._
+Developers performed code reviews during the paired programming session.
 
 ***
 
@@ -499,38 +498,37 @@ _Developers performed code reviews during the paired programming session._
 
 **1. How long did it take to ship the MVP? If it hasn't shipped yet, when will it?**
 
-_The prototype was ready in 3 weeks._
+The prototype was ready in 3 weeks.
 
 ***
 
 **2. How long does it take for a production deployment?**
 
-_Running test and deploying to Production using Cloud Foundry takes a few minutes._
+Running test and deploying to Production using Cloud Foundry takes a few minutes.
 
 ***
 
 **3. How many days or weeks are in each iteration/sprint?**
 
-_We use XP (extreme programming), which is an Agile methodology.  We have daily deployments and IPMs (Iteration Planning Meetings) two times a week.  Therefore, we have new code reveals on a daily basis._
+We use XP (extreme programming), which is an Agile methodology.  We have daily deployments and IPMs (Iteration Planning Meetings) two times a week.  Therefore, we have new code reveals on a daily basis.
 
 ***
 
 **4. Which version control system is being used?**
 
-_We are using Git, as the version control system._
+We are using Git, as the version control system.
 
 ***
 
 **5. How are bugs tracked and tickets issued? What tool is used?**
 
-_The XP Agile methodology presumes bugs to be fixed immediately when tested, therefore we only track features in Trello, which is the tool for the product backlog._
+The XP Agile methodology presumes bugs to be fixed immediately when tested, therefore we only track features in Trello, which is the tool for the product backlog.
 
 ***
 
 **6. How is the feature backlog managed? What tool is used?**
 
-_We are using Trello tool, to manage the feature backlog, which are prioritized and groomed by Product Owner frequently.  The team provide status of each of the work item on the backlog accordingly._
-
+We are using Trello tool, to manage the feature backlog, which are prioritized and groomed by Product Owner frequently.  The team provide status of each of the work item on the backlog accordingly.
 
 ***
 
