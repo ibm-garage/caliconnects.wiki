@@ -5,6 +5,7 @@
 ***
 
 **Play 1-Checklist 1. 
+
 Early in the project, spend time with current and prospective users of the service**
 
 We started interviewing with prospective users early in the project by conducting interviews with various user groups in California.
