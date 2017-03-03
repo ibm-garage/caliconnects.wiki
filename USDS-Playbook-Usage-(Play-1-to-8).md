@@ -929,5 +929,5 @@ We are using Pair Programming at the Bluemix Garage, in which it allows new team
 
 ***
 
-[Go to Play 9 - 13](ibm.com)
+[Go to Play 9 - 13](https://github.com/ibmbluemixgarage/shiny-fawn/wiki/USDS-Playbook-Usage-%28Play-9-to-13%29)
 
