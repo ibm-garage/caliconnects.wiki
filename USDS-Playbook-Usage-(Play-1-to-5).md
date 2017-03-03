@@ -62,10 +62,7 @@ We used clickable prototypes to test and validate [design](https://github.com/ib
 
 We posted our findings about user [goals](https://ibm.box.com/s/xuwcllo3vlbv1ufpasuyyc41f5r78qwn https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Goals_FutureGoals.JPG), needs, behaviors and preferences on the Github project repository. 
 
-LISA: Add this link:
-
-Notes based on conversation with two California residents:
-https://ibm.ent.box.com/file/142592762396
+[Notes based on conversation with two California residents](https://github.com/ibmbluemixgarage/caliconnects/blob/staging/documentation/Prototype%20Testing/UserTest_WorkingPrototype-MLC-Notes.pdf)
 
 ***
 
@@ -176,21 +173,21 @@ A variety of research methods were used including  1) In person interviews 2) Su
 
 We applied our design thinking methodology and conducted workshops using the following methods:
 
-1. Ideation of Alert types (Emergency and Non-Emergency)
+1. Ideation of Alert Types [Emergency Alerts](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_Emergency.JPG) and [Non Emergency Alerts](https://ibm.box.com/s/0d7zss5r16h3il76oa3swcm3s7dp9byq https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Ideation_Alerts_NonEmergency.JPG)
 
-2. Personas + Empathy Maps
+2. [Personna/Admin](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Alan_Admin_Personna.jpg), [Personna/CA Resident](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_DesignThinking_Brenda_CA_Personna.jpg), + [Empathy Map](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_EmpathyMap_Brenda.JPG)
 
 3. Pain Point Identification
 
-4. To-Be Storyboards
+4. [To-Be Storyboard 1](https://github.com/ibmbluemixgarage/CaliConnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_1.JPG) and [To-Be Storyboard 2](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_To_Be_2.JPG)
 
-5. Vision Statements
+5. [Vision Statements](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Vision_Statement_Brenda.JPG)
 
-6. Assumptions + Risks
+6. [Assumptions + Risks](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Assumptions_RiskMap.JPG)
 
-7. Hypothesis
+7. [Hypothesis](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_Hypothesis.JPG)
 
-8. MVP (Minimum viable product) Definition
+8. [MVP (Minimum viable product) definition](https://github.com/ibmbluemixgarage/caliconnects/blob/master/documentation/ IBM%20Design%20Thinking%20Workshop/DesignThinking_MVP.JPG)
 
 These methods map to the IBM Garage process as follows:  Understand (1-3), Explore (4), and Define (5-8).
 
