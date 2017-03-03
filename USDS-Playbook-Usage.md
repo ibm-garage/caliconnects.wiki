@@ -1,4 +1,4 @@
-## Play 1: Understand What People NeeXYZ
+## Play 1: Understand What People Need
 
 ### CHECKLIST
 
