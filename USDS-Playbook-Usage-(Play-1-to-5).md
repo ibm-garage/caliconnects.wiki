@@ -547,7 +547,7 @@ Daily.  Product Owner will add to the backlog on a daily basis; either via accep
 
 **Play 4.Key Question 8 - How do you collect user feedback during development? How is that feedback used to improve the service?**
 
-We conduct usability tests on new wireframes and walk users through the prototype during our playbacks to get feedback from larger team and user testers who are California residents.  One of the testers is from within the company at IBM but work for different business unit (i.e., Podge lives in California and works for Watson Health, which is not our business unit, and he provides weekly feedback on the prototype).
+We conduct usability tests on new wireframes and walk users through the prototype during our playbacks to get feedback from larger team and user testers who are California residents.  One of the testers is from within the company at IBM but work for a different business unit (i.e., Podge lives in California and works for Watson Health, which is not our business unit, and he provides weekly feedback on the prototype).
 
 
 ***
