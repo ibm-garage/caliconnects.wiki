@@ -391,7 +391,7 @@ For User 2 (Alan), we use sidebar navigation to help them understand where they 
 
 We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for recent guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320)  which we have posted in our GitHub repository.
 
-We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for guidance and for a Technology Accessibility Playbook (https://www.section508.gov/node/320) which we posted in our GitHub repository
+We use the Section 508 of the Rehabilitation Act of 1973 checklist to ensure compliance: http://webaim.org/standards/508/checklist, as well as the IBM FED community’s a11y field guide.   We also searched for guidance and for a [Technology Accessibility Playbook](https://www.section508.gov/node/320) which we posted in our [GitHub repository](https://github.com/ibmbluemixgarage/caliconnects/blob/documentation/Prototype%20Design/Technology%20Accessibility%20Playbook%20Version%201%20(last%20updated%206_2_2016.pdf).
 
 ***
 
@@ -403,14 +403,15 @@ Users are able to complete process (sign up) at a later time.
 
 **Play 3.Checklist 6 - Use language that is familiar to the user and easy to understand**
 
-We used conversational UI, that is easy to understand, to guide the users through the process (sign up).
+We used [conversational UI](https://www.fastcodesign.com/3058546/conversational-interfaces-explained), that is easy to understand, to guide the users through the process (sign up).
 
-The first release will be in English only, and future release could be included in other languages prioritized by the demographics associated with the California population. 
+The first release will be in English only, and future release could be included in other [languages](https://github.com/ibmbluemixgarage/caliconnects/blob//documentation/Metrics%20and%20Research/Future_languages_in_Trello.jpg) prioritized by the demographics associated with the California population.  
+
 ***
 
 **Play 3.Checklist 7 - Use language and design consistently throughout the service, including online and offline touch points**
 
-We are using a Style Guide to keep a consistent language and design throughout the system.
+We are using a [Style Guide](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Design/Prototype_Style_Guide.pdf) to maintain consistent language and design throughout the system.
 
 ***
 
@@ -433,6 +434,7 @@ We identified the primary tasks based on the personas:
 **Play 3.Key Question 2 - Is the language as plain and universal as possible?**
 
 We seek input of the language from the Usability testing and made the adjustment according to users' feedback.
+[Usability testing](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/Usability_Testing_Experience.jpg) - [lesson learned] https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Prototype%20Testing/User_Test_Lessons_Learned.pdf)
 
 ***
 
@@ -480,7 +482,7 @@ We performed build and deploy daily, and did the usability testing (within the t
 
 **Play 4.Checklist 3 - Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools**
 
-The team ran daily standups, and used collaboration tools, such as Slack, Box, and Sametime.
+The team ran daily standups, and used (collaboration tools](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Collaboration_Tools.jpg) , such as [Slack](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Slack.png), [Sametime](https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Sametime.jpg) and [Box]( https://github.com/ibmbluemixgarage/Caliconnects/blob/master/documentation/Collaboration%20Tools/Box.jpg)
 
 ***
 
