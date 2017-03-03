@@ -294,7 +294,7 @@ For Alan, the pain points are:
 
 - Text messages for mobile phone may be truncated, or may be delivered out of order (as message being broken down by provider)
 
-- Time consuming when analyzing penetration rate, since some #s are unreachable
+- Time consuming when analyzing penetration rate, since some phone numbers are unreachable
 
 
 ***
